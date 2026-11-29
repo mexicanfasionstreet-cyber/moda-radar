@@ -1,30 +1,30 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "edition": "latam",
- "duration": 44.9,
+ "duration": 46.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "La moda textil argentina alerta y Honduras se prepara para recibir marcas",
+ "hook": "Moda, cultura y comercio digital marcan la agenda iberoamericana de hoy",
  "items": [
   {
-   "title": "Alerta textil en Argentina",
-   "headline": "PROTEXTIL 2026: La cadena agroindustrial textil advirtió sobre la caída de la actividad y reclamó igualdad para producir",
-   "source": "Textiles Panam.",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/protextil-2026-la-cadena-agroindustrial-textil-advirtio-sobre-la-caida-de-la-actividad-y-reclamo-igualdad-para-producir/",
-   "photo_credit": "Foto: Prayitno / Thank you for (12 millions +) view · CC BY 2.0"
-  },
-  {
-   "title": "Honduras reúne a marcas líderes",
-   "headline": "Marcas Líderes de Indumentaria Confirmaron su Participación en SOURCE: Honduras 2027 de AAPN",
-   "source": "Textiles Panam.",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/marcas-lideres-de-indumentaria-confirmaron-su-participacion-en-source-honduras-2027-de-aapn/",
-   "photo_credit": "Foto: BarbieFantasies · CC BY 2.0"
-  },
-  {
-   "title": "Adiós a Fátima Bosch",
-   "headline": "Así fue la última pasarela de Fátima Bosch como Miss Universo",
-   "source": "MUNDIARIO",
-   "link": "https://www.mundiario.com/gente/fatima-bosch-despide-miss-universo-emotivo-mensaje/20261125185529454901.html",
+   "title": "Juana Viale y su look etéreo",
+   "headline": "Juana Viale deslumbró con un look etéreo compuesto por un diseño de volados en celeste pastel",
+   "source": "Para Ti",
+   "link": "https://www.parati.com.ar/moda/juana-viale-deslumbro-con-un-look-etereo-compuesto-por-un-diseno-de-volados-en-celeste-pastel/",
    "photo_credit": null
+  },
+  {
+   "title": "Baricco y la música clásica",
+   "headline": "Alessandro Baricco: “la música clásica ha muerto, pero su belleza no”",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/arteseideas/alessandro-baricco-musica-clasica-muerto-belleza-20261129-846382.html",
+   "photo_credit": null
+  },
+  {
+   "title": "Cuatro países lideran comercio digital",
+   "headline": "Brasil, España, México y Argentina concentran el 68 % de la atención digital del comercio iberoamericano",
+   "source": "FashionNetwork España",
+   "link": "https://es.fashionnetwork.com/news/Brasil-espana-mexico-y-argentina-concentran-el-68-de-la-atencion-digital-del-comercio-iberoamericano,1888549.html",
+   "photo_credit": "Foto: bittermelon · CC BY-NC 2.0"
   }
  ]
 }
