@@ -1,12 +1,223 @@
 {
- "generated": "2026-11-28T19:44:02.048485Z",
+ "generated": "2026-11-29T02:00:05.466796Z",
  "days": 4,
- "count": 248,
- "sources_ok": 57,
+ "count": 235,
+ "sources_ok": 56,
  "sources_failed": [
+  "The Industry",
   "Hypebeast"
  ],
  "items": [
+  {
+   "title": "La Laguna pierde a un gigante de la industria textil: Fallece José Juan Marcos Issa, referente empresarial de 7 Leguas",
+   "link": "https://oem.com.mx/elsoldelalaguna/local/la-laguna-pierde-a-un-gigante-de-la-industria-textil-fallece-jose-juan-marcos-issa-referente-empresarial-de-7-leguas-33353443",
+   "excerpt": "Publicado por El Sol de México.",
+   "image": "",
+   "published": "2026-11-29T01:22:13Z",
+   "source": "Textil MX",
+   "source_name": "Industria textil México",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 3.4,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "personas"
+   ],
+   "via": "El Sol de México",
+   "also": [],
+   "id": "2eab47ce917c",
+   "score": 6.88
+  },
+  {
+   "title": "Mientras KFC mantiene a Las Chicas Superpoderosas en sus paquetes, Puma apuesta por una colección de ropa y accesorios que despierta nostalgia",
+   "link": "https://www.merca20.com/mientras-kfc-mantiene-a-las-chicas-superpoderosas-en-sus-paquetes-puma-apuesta-por-una-coleccion-de-ropa-y-accesorios-que-despierta-nostalgia/",
+   "excerpt": "Imagen generada con ChatGPT Las Chicas Superpoderosas regresaron al consumo mexicano a través de dos categorías muy distintas. KFC mantiene a Bombón, Burbuja y Bellota dentro de su oferta infantil, mientras Puma llevó a las…",
+   "image": "https://files.merca20.com/uploads/2026/11/KFC-PUMA-CHIOAS-SUPERPODEROSAS-CHATGPT.jpg",
+   "published": "2026-11-28T23:58:42Z",
+   "source": "Merca2.0",
+   "source_name": "Merca2.0",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 3.0,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "",
+   "also": [],
+   "id": "43b3736f501e",
+   "score": 6.45
+  },
+  {
+   "title": "Dos estilos, un mismo conjunto: así llevaron Sofía Jujuy y Eva Bargiela la tendencia del denim floral",
+   "link": "https://www.parati.com.ar/moda/dos-estilos-un-mismo-conjunto-asi-llevaron-sofia-jujuy-y-eva-bargiela-la-tendencia-del-denim-floral/",
+   "excerpt": "En plena cuenta regresiva para la llegada del verano, Sofía Jujuy y Eva Bargiela sorprendieron al lucir el mismo conjunto y anticiparon una de las apuestas de la temporada. Ambas eligieron un dos piezas de denim celeste con…",
+   "image": "https://www.parati.com.ar/wp-content/uploads/2026/11/sofia-jujuy-destacada-1-545x415.png",
+   "published": "2026-11-28T23:14:33Z",
+   "source": "Para Ti",
+   "source_name": "Para Ti",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 3.0,
+   "lang": "es",
+   "region": "ar",
+   "tags": [
+    "diseno"
+   ],
+   "via": "",
+   "also": [],
+   "id": "340e5d8b11cf",
+   "score": 6.4
+  },
+  {
+   "title": "Sneakers Salomon al Black Friday 2026: il modello trail amato dalle modelle che rende cool il look più basic",
+   "link": "https://www.vogue.it/article/sneakers-salomon-donna-black-friday-2026",
+   "excerpt": "Le Salomon sono l'acquisto da fare al Black Friday 2026: dai saluti di fine sfilata di Jonathan Anderson allo street style delle modelle, le scarpe da trail hanno trovato il loro posto",
+   "image": "https://compass-media.vogue.it/photos/6b093d674fa82a355934d2b7/master/pass/Salomon%20al%20Black%20Friday%202026.jpg",
+   "published": "2026-11-28T22:12:46Z",
+   "source": "Vogue IT",
+   "source_name": "Vogue Italia",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 4.1,
+   "lang": "it",
+   "region": "it",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "feccf4f7e87f",
+   "score": 8.62
+  },
+  {
+   "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
+   "link": "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/",
+   "excerpt": "The authentic Birkin and Kelly bags are part of Amazon's Luxury Stores collection of gently-owned designer pieces.",
+   "image": "",
+   "published": "2026-11-28T22:04:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "1be546e9c83d",
+   "score": 9.35
+  },
+  {
+   "title": "Claire Foy Hops on the Curved Heels Trend En Route to a Press Event for New Film “Ink”",
+   "link": "https://wwd.com/footwear-news/shoe-trends/claire-foy-curved-heels-london-ink-press-event-1239468156/",
+   "excerpt": "The actress walked through London’s Fleet Street wrapped in a large trench coat wearing a pair of curved heels.",
+   "image": "",
+   "published": "2026-11-28T20:55:39Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "calzado"
+   ],
+   "via": "",
+   "also": [],
+   "id": "7b750500aa21",
+   "score": 8.55
+  },
+  {
+   "title": "Blumarine e David Kona si salutano di comune accordo dopo due anni",
+   "link": "https://www.pambianconews.com/2026/11/28/blumarine-e-david-kona-si-salutano-di-comune-accordo-dopo-due-anni-502339/",
+   "excerpt": "Il valzer delle direzioni create non sembra rallentare. Blumarine ha deciso di comune accordo con David Koma la conclusione della loro collaborazione. Lo stilista georgiano e la maison della società Exelite si salutano dopo…",
+   "image": "",
+   "published": "2026-11-28T20:09:47Z",
+   "source": "Pambianco",
+   "source_name": "Pambianco News",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.0,
+   "lang": "it",
+   "region": "it",
+   "tags": [
+    "diseno"
+   ],
+   "via": "",
+   "also": [],
+   "id": "bb29e9f80ebc",
+   "score": 7.25
+  },
+  {
+   "title": "Macy’s Is Selling a $60 Hermès Gift Set That Includes Four Luxury ‘Objets’ Inside the Iconic Orange Box",
+   "link": "https://wwd.com/shop/shop-beauty/macys-hermes-perfume-fragrance-gift-set-collection-2026-buy-1239298354/",
+   "excerpt": "This Hermès Fragrance Miniatures Gift Set arrives just in time for the holidays.",
+   "image": "",
+   "published": "2026-11-28T20:05:37Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "belleza"
+   ],
+   "via": "",
+   "also": [],
+   "id": "03331423ae86",
+   "score": 8.45
+  },
+  {
+   "title": "Dyson Black Friday Deals 2026: Save $150 Off Airwrap, Supersonic Hair Dryer and More All Weekend",
+   "link": "https://wwd.com/shop/shop-beauty/best-dyson-black-friday-deals-1234995949/",
+   "excerpt": "Spoiler alert: The Airwrap is finally on sale for Black Friday.",
+   "image": "",
+   "published": "2026-11-28T19:51:28Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "036714825a04",
+   "score": 8.75
+  },
+  {
+   "title": "20+ Huckberry Black Friday 2026 Deals to Help You Get Outside",
+   "link": "https://www.gq.com/story/huckberry-black-friday-sale-11-28-2026",
+   "excerpt": "For a limited time, score the adventure store's best deals of the year and kit yourself out like a champ.",
+   "image": "https://media.gq.com/photos/6b0716adf9acffa4026859ee/master/pass/huckberry%20v1.png",
+   "published": "2026-11-28T19:41:28Z",
+   "source": "GQ",
+   "source_name": "GQ",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 3.4,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "50db154d05c2",
+   "score": 7.18
+  },
   {
    "title": "All the Best Black Friday 2026 Beauty Deals to Shop Now",
    "link": "https://www.harpersbazaar.com/beauty/skin-care/a74423213/best-black-friday-beauty-skincare-deals-2026/",
@@ -28,7 +239,7 @@
     "GQ"
    ],
    "id": "092833b5ba31",
-   "score": 8.53
+   "score": 7.93
   },
   {
    "title": "Hurry, These 17 Quince Black Friday Fashion Deals Won't Last",
@@ -49,7 +260,7 @@
    "via": "",
    "also": [],
    "id": "5d08f843b18b",
-   "score": 7.42
+   "score": 6.82
   },
   {
    "title": "These K-Beauty Deals Are Too Good to Pass Up This Cyber Monday",
@@ -70,7 +281,7 @@
    "via": "",
    "also": [],
    "id": "c445e9dd49ca",
-   "score": 7.78
+   "score": 7.18
   },
   {
    "title": "70+ GQ-Approved Black Friday 2026 Deals to Shop Right Now",
@@ -93,7 +304,7 @@
     "Harper's Bazaar"
    ],
    "id": "fdfd22e14443",
-   "score": 8.53
+   "score": 7.93
   },
   {
    "title": "Amy Poehler Hangs with Pal Tina Fey in Adidas Stan Smith Sneakers on ‘Late Night With Seth Meyers’",
@@ -114,7 +325,7 @@
    "via": "",
    "also": [],
    "id": "4552d2e72671",
-   "score": 8.55
+   "score": 7.95
   },
   {
    "title": "The 50 Best Black Friday 2026 Fragrance Deals to Round Out Your Collection",
@@ -135,7 +346,7 @@
    "via": "",
    "also": [],
    "id": "582f94ecf342",
-   "score": 7.78
+   "score": 7.18
   },
   {
    "title": "Le borse DeMellier scontate al Black Friday 2026: sono le più desiderate da fashioniste e star (incluse le royal)",
@@ -156,28 +367,7 @@
    "via": "",
    "also": [],
    "id": "6bdd3ab549ee",
-   "score": 8.62
-  },
-  {
-   "title": "\"La cosa no va bien\": Emiliano Pinsón contó por qué deja España y regresa a la Argentina",
-   "link": "https://www.parati.com.ar/news/la-cosa-no-va-bien-emiliano-pinson-conto-por-que-deja-espana-y-regresa-a-la-argentina/",
-   "excerpt": "Emiliano Pinsón anunció que regresará a la Argentina después de permanecer en España, donde viajó para participar de un tratamiento experimental contra el Parkinson . El periodista compartió la noticia a través de un video en sus…",
-   "image": "https://www.parati.com.ar/wp-content/uploads/2024/07/PLANTILLA-PORTADA-2024-07-01T183852.584.jpg.webp",
-   "published": "2026-11-28T16:42:09Z",
-   "source": "Para Ti",
-   "source_name": "Para Ti",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "ar",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "ad3a0326440e",
-   "score": 6.9
+   "score": 8.02
   },
   {
    "title": "Monica Bellucci Upgrades the LBD in Sparkling Slinky Off-The-Shoulder Fendi Gown at the 23rd Marrakech International Film Festival",
@@ -198,7 +388,7 @@
    "via": "",
    "also": [],
    "id": "b7380712834c",
-   "score": 8.2
+   "score": 7.6
   },
   {
    "title": "Lo stick al collagene Medicube è il segreto per avere subito la pelle luminosa effetto dewy (anche per le più pigre) e ora è scontato al Black Friday 2026",
@@ -219,7 +409,7 @@
    "via": "",
    "also": [],
    "id": "6b229a7feccb",
-   "score": 8.47
+   "score": 7.87
   },
   {
    "title": "Hailey Bieber Shares a Cute New Look at Son Jack Channeling Justin’s Signature Style",
@@ -240,7 +430,7 @@
    "via": "",
    "also": [],
    "id": "6a33404193a5",
-   "score": 7.78
+   "score": 7.18
   },
   {
    "title": "Kate Middleton Masters Layering in Oversized Barbour x Alexa Chung Coat & Cozy Cashmere Sweater While Visiting Scotland",
@@ -261,10 +451,10 @@
    "via": "",
    "also": [],
    "id": "a865130a935f",
-   "score": 8.6
+   "score": 8.0
   },
   {
-   "title": "Lindsay Lohan Shares Her Top Gifting Picks From Marshalls Holiday Gift Guides",
+   "title": "Lindsay Lohan Shares Her Top Gifting Picks From Marshalls",
    "link": "https://www.whowhatwear.com/fashion/shopping/lindsay-lohan-marshalls-gift-guide-2026",
    "excerpt": "Tis the season for gifting. If you've been trying to decide what to get your loved ones, you're not alone. Here at WWW, we've curated an array of gift guides , including options that are affordable and low-cost. However, today…",
    "image": "https://cdn.mos.cms.futurecdn.net/kDDTRVxCHrHtDcu5YoDnmZ.jpg",
@@ -282,7 +472,7 @@
    "via": "",
    "also": [],
    "id": "d07d9b509381",
-   "score": 7.62
+   "score": 7.02
   },
   {
    "title": "Cut Through The Noise: Shop These 21 Anthropologie Black Friday Deals Before It's Too Late",
@@ -303,7 +493,7 @@
    "via": "",
    "also": [],
    "id": "47dfdd564281",
-   "score": 7.42
+   "score": 6.82
   },
   {
    "title": "It Girls Will Shop These 3 Chic Denim, Shoe, and Coat Trends From the Black Friday Sales",
@@ -324,7 +514,7 @@
    "via": "",
    "also": [],
    "id": "7bb4bf12f176",
-   "score": 7.62
+   "score": 7.02
   },
   {
    "title": "The Black Friday Perfume Deals To Shop This Weekend",
@@ -345,7 +535,7 @@
    "via": "",
    "also": [],
    "id": "10acbb257b07",
-   "score": 8.62
+   "score": 8.02
   },
   {
    "title": "This Currentbody Black Friday Bundle Deal Has Caught Our Attention",
@@ -642,27 +832,6 @@
    "score": 7.06
   },
   {
-   "title": "EXCLUSIVE: Blumarine and David Koma Part Ways",
-   "link": "https://wwd.com/fashion-news/designer-luxury/blumarine-david-koma-creative-director-designer-exit-brand-1239395298/",
-   "excerpt": "The Georgian-born designer wraps up his two-year creative tenure with the pre-fall 2027 and fall 2027 collections to be presented jointly in January.",
-   "image": "",
-   "published": "2026-11-28T09:15:35Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "",
-   "also": [],
-   "id": "251075cc4480",
-   "score": 8.05
-  },
-  {
    "title": "NikeSKIMS al Black Friday 2026: 16 pezzi di tendenza e come abbinarli (non soltanto per fare sport)",
    "link": "https://www.vogue.it/article/nike-skims-black-friday-2026-must-have-scontati",
    "excerpt": "Dai completi sportivi con cui fare mix & match ai pantaloni della tuta da indossare con cappotto e ballerine: i nostri pezzi preferiti di NikeSKIMS, in promozione fino al 1° dicembre.",
@@ -872,7 +1041,7 @@
    "via": "",
    "also": [],
    "id": "b7fd24c78165",
-   "score": 8.02
+   "score": 7.52
   },
   {
    "title": "Sézane Isn’t Doing Black Friday, But My French BFF and I Are Still Eyeing Up These Elegant Buys",
@@ -893,7 +1062,7 @@
    "via": "",
    "also": [],
    "id": "f035f72f6a4d",
-   "score": 6.82
+   "score": 6.32
   },
   {
    "title": "Il Venice Sustainable Fashion Forum 2026 è stato una riflessione sul capitale umano: «Quando parliamo del bello, del ben fatto, devi trasmettere emozione, e l'emozione, non può che passare dalle persone»",
@@ -914,7 +1083,7 @@
    "via": "",
    "also": [],
    "id": "f7b56049ce0f",
-   "score": 7.67
+   "score": 7.17
   },
   {
    "title": "Swiss innovation meets India’s textile industry ambitions",
@@ -935,28 +1104,7 @@
    "via": "",
    "also": [],
    "id": "c7864811b0fb",
-   "score": 5.86
-  },
-  {
-   "title": "Cozy Winter Shoe Styling Inspiration From Jennifer Lawrence, Timothée Chalamet and More Celebrities",
-   "link": "https://wwd.com/footwear-news/shoe-trends/cozy-winter-shoe-inspiration-celebrity-style-1239464883/",
-   "excerpt": "From Jennifer Lawrence in The Row velvet slippers to Timothée Chalamet in Uggs, find styling inspiration for cozy winter shoes.",
-   "image": "",
-   "published": "2026-11-28T07:00:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "calzado"
-   ],
-   "via": "",
-   "also": [],
-   "id": "fd422400f258",
-   "score": 7.95
+   "score": 5.36
   },
   {
    "title": "This Is Not a Drill—I've Just Found Sienna Miller's Go-To Perfume in the Black Friday Sale",
@@ -977,7 +1125,7 @@
    "via": "",
    "also": [],
    "id": "5ef17739021c",
-   "score": 6.82
+   "score": 6.32
   },
   {
    "title": "I’m In Shock—Sienna Miller’s Favourite High-Street Coat Just Went on Sale for Black Friday",
@@ -998,7 +1146,7 @@
    "via": "",
    "also": [],
    "id": "f37a08c1b5e8",
-   "score": 6.82
+   "score": 6.32
   },
   {
    "title": "I Always Buy Christmas Gifts When They’re On Sale—27 Black Friday Deals Worth Seeing",
@@ -1019,7 +1167,7 @@
    "via": "",
    "also": [],
    "id": "f0c04624adbc",
-   "score": 6.82
+   "score": 6.32
   },
   {
    "title": "Fashion for Good launches a footwear project to improve carbon data",
@@ -1040,28 +1188,7 @@
    "via": "",
    "also": [],
    "id": "1896df83d95f",
-   "score": 6.26
-  },
-  {
-   "title": "‘The Secret Lives of Mormon Wives’ Beauty Evolution: From Utah Curls to Bouncy Blowouts",
-   "link": "https://wwd.com/pop-culture/celebrity-news/the-secret-lives-of-mormon-wives-beauty-evolution-1239405032/",
-   "excerpt": "takes a deeper look at the hair and glam of Hulu's hit reality show.",
-   "image": "",
-   "published": "2026-11-28T06:00:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "belleza"
-   ],
-   "via": "",
-   "also": [],
-   "id": "d46a9613b99e",
-   "score": 7.85
+   "score": 5.76
   },
   {
    "title": "Il contorno occhi coreano, composto per il 46% da collagene marino, che (per il Black Friday) viene meno di 15 euro",
@@ -1082,7 +1209,7 @@
    "via": "",
    "also": [],
    "id": "d4af1682332e",
-   "score": 8.02
+   "score": 7.52
   },
   {
    "title": "Crema capelli anticrespo Bed Head by TIGI, disciplina e lucida anche con l’umidità invernale: ultime ore in sconto su Amazon Black Friday 2026",
@@ -1103,7 +1230,7 @@
    "via": "",
    "also": [],
    "id": "ecd7d967a830",
-   "score": 7.87
+   "score": 7.37
   },
   {
    "title": "30+ regali di Natale da fare al Black Friday 2026, per giocare d'anticipo. La wishlist di Vogue tra moda, beauty e lifestyle",
@@ -1124,7 +1251,7 @@
    "via": "",
    "also": [],
    "id": "02659d64a99a",
-   "score": 7.87
+   "score": 7.37
   },
   {
    "title": "EU’s 2030 textile vision raises sustainability expectations for Sri Lanka’s apparel industry",
@@ -1145,7 +1272,7 @@
    "via": "",
    "also": [],
    "id": "e65738031f9a",
-   "score": 6.26
+   "score": 5.76
   },
   {
    "title": "Cabinet committee approves electricity tariffs for Payra and Rampal power plants",
@@ -1166,7 +1293,7 @@
    "via": "",
    "also": [],
    "id": "19c7b16f3149",
-   "score": 5.86
+   "score": 5.36
   },
   {
    "title": "From Merit to Dyson: The Best Cyber Monday Beauty Deals Are Almost Too Good to Be True",
@@ -1187,7 +1314,7 @@
    "via": "",
    "also": [],
    "id": "1fda7e7332a6",
-   "score": 6.82
+   "score": 6.32
   },
   {
    "title": "Proposed US tariff puts $7.74b Bangladesh apparel exports under pressure",
@@ -1208,7 +1335,7 @@
    "via": "",
    "also": [],
    "id": "cbec2251b54a",
-   "score": 6.66
+   "score": 6.16
   },
   {
    "title": "The Best Black Friday Sneaker Deals of 2026, According to a Thankful Sneakerhead",
@@ -1253,27 +1380,6 @@
    "score": 6.32
   },
   {
-   "title": "The Best Black Friday Fashion Deals, According to My Most Stylish Colleagues",
-   "link": "https://wwd.com/shop/shop-fashion/black-friday-cyber-monday-2026-clothing-deals-editor-picks-1239467857/",
-   "excerpt": "From life-changing Uggs to perfectly fitting Levi's, my fellow commerce editors and I reveal the fashion finds worthy of our own Black Friday shopping carts.",
-   "image": "",
-   "published": "2026-11-27T23:06:53Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "5bcb321733a4",
-   "score": 8.25
-  },
-  {
    "title": "The Gap Black Friday Sale Is a Holiday Miracle",
    "link": "https://www.gq.com/gallery/gap-black-friday-sale-11-27-2026",
    "excerpt": "Savings on great denim, flannels, outerwear and more up to 60% off.",
@@ -1314,27 +1420,6 @@
    "also": [],
    "id": "d5582a2c83c9",
    "score": 5.73
-  },
-  {
-   "title": "What to Know About Macy’s Viral Black Friday Diamonds Sale, With Bracelets, Rings & Earrings Up to 80% Off",
-   "link": "https://wwd.com/shop/shop-fashion/macys-diamond-tennis-bracelet-ring-jewelry-black-friday-sale-1239467774/",
-   "excerpt": "The promotion highlights Macy's customer-favorite line of lab-grown diamonds, which promise the same quality and clarity as natural diamonds, at a much more attractive price point.",
-   "image": "",
-   "published": "2026-11-27T22:15:35Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "724174dcc9a4",
-   "score": 8.25
   },
   {
    "title": "Best Black Friday Clothing Deals 2026—Net-a-Porter, Nordstrom & More",
@@ -1442,6 +1527,27 @@
    "also": [],
    "id": "e64c89b6e9c4",
    "score": 6.68
+  },
+  {
+   "title": "Puig compra el 75% de Marly e Initio por 1.200 millones de euros",
+   "link": "https://www.modaes.com/empresas/puig-compra-el-75-de-marly-e-initio-por-1200-millones-de-euros",
+   "excerpt": "Controlada hasta ahora por Advent International, la compañía adquirida refuerza el negocio de las fragancias premium de Puig. La compañía española…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTMyNzE3OTd9/files/2026/15-redaccion-empresas/escaparate-tienda-perfumes-parfums-de-marly-paris-1200.jpg",
+   "published": "2026-11-27T20:41:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "negocio"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "b5c8bbf40465",
+   "score": 7.6
   },
   {
    "title": "Katy Perry Shares Personal Photos of Her and Justin Trudeau’s Europe Trip",
@@ -1822,27 +1928,6 @@
    "also": [],
    "id": "635dbe66ee03",
    "score": 6.68
-  },
-  {
-   "title": "6 profumi al Black Friday da provare, ricomprare o regalare a Natale",
-   "link": "https://www.vogue.it/article/profumi-black-friday-2026",
-   "excerpt": "Dalle fragranze gourmand ai grandi classici della profumeria, passando per i profumi semplici e che sanno di “pulito”: quali vale la pena provare (o ricomprare)",
-   "image": "https://compass-media.vogue.it/photos/6b09c0157a77c24c283cdc35/master/pass/GettyImages-609308456.jpg",
-   "published": "2026-11-27T17:47:47Z",
-   "source": "Vogue IT",
-   "source_name": "Vogue Italia",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 4.1,
-   "lang": "it",
-   "region": "it",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "e6d6f2063cc3",
-   "score": 7.52
   },
   {
    "title": "El perfume árabe que huele tan rico La Vie est Belle de Lancôme y solo cuesta 519 pesos: dura horas y deja estela al pasar",
@@ -2472,7 +2557,7 @@
    "via": "",
    "also": [],
    "id": "86f8ad2b7065",
-   "score": 6.2
+   "score": 5.7
   },
   {
    "title": "I Scrolled Through Over 6347 Black Friday Deals—These Are Hands Down the Best Basics",
@@ -2493,7 +2578,7 @@
    "via": "",
    "also": [],
    "id": "0abebd021c96",
-   "score": 6.32
+   "score": 5.82
   },
   {
    "title": "The Best Nike Sneakers Releasing in December",
@@ -2514,7 +2599,7 @@
    "via": "",
    "also": [],
    "id": "9cace8699ead",
-   "score": 6.01
+   "score": 5.51
   },
   {
    "title": "Mientras Liverpool convierte el desfile navideño Bolo Fest en un escaparate para LEGO, Mattel y Disney, El Palacio de Hierro apuesta por su Mercado de Navidad europeo",
@@ -2535,7 +2620,7 @@
    "via": "",
    "also": [],
    "id": "19255b07d606",
-   "score": 5.35
+   "score": 4.85
   },
   {
    "title": "20 Anti-Trend Black Friday Buys My 59-Year-Old Mum and I Would Actually Spend Our Money On",
@@ -2556,7 +2641,7 @@
    "via": "",
    "also": [],
    "id": "68dc4b9b7644",
-   "score": 6.32
+   "score": 5.82
   },
   {
    "title": "M&S invests in local communities with charity partnerships",
@@ -2577,7 +2662,7 @@
    "via": "",
    "also": [],
    "id": "e58ff5713882",
-   "score": 7.49
+   "score": 6.99
   },
   {
    "title": "Vogue’s Definitive Guide To The Best Dyson Black Friday Deals",
@@ -2598,7 +2683,7 @@
    "via": "",
    "also": [],
    "id": "1d74aa01e8ae",
-   "score": 7.52
+   "score": 7.02
   },
   {
    "title": "Estos son los ‘best sellers’ de belleza que no dejaremos escapar en el Black Friday",
@@ -2619,7 +2704,7 @@
    "via": "",
    "also": [],
    "id": "8120afd2f5e8",
-   "score": 7.4
+   "score": 6.9
   },
   {
    "title": "17 fichajes de El Corte Inglés para invertir en Black Friday (y llevar siempre)",
@@ -2640,7 +2725,7 @@
    "via": "",
    "also": [],
    "id": "6b4e7b79de41",
-   "score": 7.4
+   "score": 6.9
   },
   {
    "title": "Kiehl´s convierte un error de Black Friday en su mejor campaña: el culpable, un duende rebelde",
@@ -2661,7 +2746,7 @@
    "via": "",
    "also": [],
    "id": "1517cea8ef9d",
-   "score": 6.68
+   "score": 6.18
   },
   {
    "title": "Estas son las botas (y botines) en las que merece la pena invertir este Black Friday",
@@ -2682,51 +2767,7 @@
    "via": "",
    "also": [],
    "id": "1058aab6492a",
-   "score": 7.4
-  },
-  {
-   "title": "Jo Jenkins takes up CEO role at The White Company",
-   "link": "https://www.theindustry.fashion/jo-jenkins-takes-up-ceo-role-at-the-white-company/",
-   "excerpt": "Former White Stuff CEO Jo Jenkins has taken up the Chief Executive role at The White Company , where she will work with founder Chrissie Rucker. Announcing her appointment on LinkedIn, Jenkins said: “I am delighted to announce my…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2025/09/The-White-Company-xx-150x150.jpg",
-   "published": "2026-11-27T10:32:38Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "fdeb5887c670",
-   "score": 7.24
-  },
-  {
-   "title": "In Pictures: Mulberry opens Liverpool ONE store under turnaround plan",
-   "link": "https://www.theindustry.fashion/mulberry-liverpool-one-store-opening/",
-   "excerpt": "Mulberry has opened its first store under the ‘Back to the Mulberry Spirit’ turnaround strategy at Liverpool ONE. The 979 sq ft shop opened in Keys Court on Peter’s Lane on Thursday 26 November. Landlord Landsec announced the…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Liverpool_Store_9326_cropped-150x150.jpg",
-   "published": "2026-11-27T10:20:33Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [
-    "Drapers"
-   ],
-   "id": "a1b6087eedca",
-   "score": 8.39
+   "score": 6.9
   },
   {
    "title": "Editor’s comment: Let Black Friday insanity give way to a full-price December",
@@ -2747,28 +2788,7 @@
    "via": "",
    "also": [],
    "id": "38db6051d3c9",
-   "score": 7.29
-  },
-  {
-   "title": "Editors' Top Reads: News from Duke + Dexter, Nicole Farhi, Harvey Nichols and more...",
-   "link": "https://www.theindustry.fashion/editors-top-reads-news-from-duke-dexter-nicole-farhi-harvey-nichols-and-more/",
-   "excerpt": "Here are some of this week’s news and features highlights handpicked by TheIndustry.fashion team. How I started in fashion: Duke + Dexter Creative Director, Connor Boon British footwear and lifestyle brand Duke + Dexter continues…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-2-150x150.png",
-   "published": "2026-11-27T10:10:52Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "calzado"
-   ],
-   "via": "",
-   "also": [],
-   "id": "7699325a5c1c",
-   "score": 6.84
+   "score": 6.79
   },
   {
    "title": "The Korean Skincare Mist That Gives You Glass Skin In Seconds Is On Sale This Black Friday",
@@ -2789,28 +2809,28 @@
    "via": "",
    "also": [],
    "id": "e79b2588fa14",
-   "score": 7.52
+   "score": 7.02
   },
   {
-   "title": "Rag & Bone opens Regent Street pop-up ahead of permanent store at same address",
-   "link": "https://www.theindustry.fashion/rag-bone-opens-regent-street-pop-up-ahead-of-permanent-store-at-same-address/",
-   "excerpt": "New York-based fashion brand Rag & Bone has opened a ‘holiday pop-up’ at 106 Regent Street, set to run until late January 2027. It will act as a precursor to a Rag & Bone permanent store launching at the same address in late…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/RagBone_Regent_Street-6_cropped-150x150.jpeg",
-   "published": "2026-11-27T10:00:43Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Grandes almacenes e ‘hipers’ abren negociaciones: los sindicatos piden subida salarial del 16%",
+   "link": "https://www.modaes.com/empresas/grandes-almacenes-e-hipers-abren-negociaciones-los-sindicatos-piden-subida-salarial-del-16",
+   "excerpt": "La Asociación Nacional de Grandes Empresas de Distribución, Anged, inicia las conversaciones sobre el nuevo convenio del sector. Fetico, sindicato…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU3NzMyNzd9/files/2026/15-redaccion-empresas/el-corte-ingles/el-corte-ingles-interior-1200.jpg",
+   "published": "2026-11-27T09:54:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
    "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
    "tags": [
-    "retail"
+    "industria"
    ],
-   "via": "",
+   "via": "Modaes",
    "also": [],
-   "id": "28b817f73e47",
-   "score": 7.64
+   "id": "981277de6c01",
+   "score": 6.3
   },
   {
    "title": "Black Friday 2026: 44 productos que una editora de Vogue incorporará a su cesta de la compra",
@@ -2831,28 +2851,28 @@
    "via": "",
    "also": [],
    "id": "df9476f3f474",
-   "score": 7.6
+   "score": 7.1
   },
   {
-   "title": "Valentino unveils expanded boutique in Harrods with new space for private appointments",
-   "link": "https://www.theindustry.fashion/valentino-unveils-expanded-boutique-in-harrods-with-new-space-for-private-appointments/",
-   "excerpt": "Valentino has opened its expanded boutique at Harrods in London’s Knightsbridge, now spanning 2,583 sq ft with womenswear on the first floor and accessories on the ground floor. The space “celebrates the brand’s iconic codes and…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/VALENTINO_BOUTIQUE_AT_HARRODS_cropped-150x150.jpg",
-   "published": "2026-11-27T09:30:37Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Perfumería y cosmética pactan un nuevo convenio y desconvocan la huelga del Black Friday",
+   "link": "https://www.modaes.com/cosmetica/perfumeria-y-cosmetica-pactan-un-nuevo-convenio-y-desconvocan-la-huelga-del-black-friday",
+   "excerpt": "La Asociación Nacional de Perfumería y Cosmética y los sindicatos CCOO y UGT cierran un acuerdo sobre la negociación colectiva estatal que prevé…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU3NzI1MTd9/files/2026/17-redaccion-recursos/cosmetica/perfumes-gucci-1200.jpg",
+   "published": "2026-11-27T09:42:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
    "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
    "tags": [
     "retail"
    ],
-   "via": "",
+   "via": "Modaes",
    "also": [],
-   "id": "0c7d3392f885",
-   "score": 7.64
+   "id": "d9637fff83c9",
+   "score": 6.9
   },
   {
    "title": "Ni North Face ni Columbia: la mejor parka acolchada de mujer ha bajado su precio de 179 a 29 euros y es desde ya la mejor oferta de Black Friday de la historia",
@@ -2873,7 +2893,7 @@
    "via": "",
    "also": [],
    "id": "eeed86434a4f",
-   "score": 6.53
+   "score": 6.03
   },
   {
    "title": "The Best Black Friday Jewelry Deals 2026, Handpicked by Vogue Editors",
@@ -2894,28 +2914,7 @@
    "via": "",
    "also": [],
    "id": "22b6e3dbbb98",
-   "score": 7.64
-  },
-  {
-   "title": "MPs urge ban on fake discounts before Black Friday 2027",
-   "link": "https://www.theindustry.fashion/black-friday-fake-discount-ban/",
-   "excerpt": "A Commons committee has urged ministers to explicitly ban fake discounts, invented savings and false recommended retail prices (RRPs) in time for Black Friday 2027, and to clarify when retailers can use a higher price to…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2025/12/Black-Friday_-150x150.jpg",
-   "published": "2026-11-27T09:00:55Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3d9b9141cc7c",
-   "score": 7.64
+   "score": 7.14
   },
   {
    "title": "The White Company names new CEO",
@@ -2936,7 +2935,28 @@
    "via": "",
    "also": [],
    "id": "50cdf2fc8240",
-   "score": 6.89
+   "score": 6.39
+  },
+  {
+   "title": "Francia, al borde de la recesión: el PIB galo cae un 0,2% en el tercer trimestre",
+   "link": "https://www.modaes.com/entorno/francia-al-borde-de-la-recesion-el-pib-galo-cae-un-02-en-el-tercer-trimestre",
+   "excerpt": "El Producto Interior Bruto de la economía francesa se ha contraído un 0,2% entre julio y septiembre, arrastrado por el retroceso del 0,9% de la…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU3NjkwMjZ9/files/2026/16-redaccion-personas/macron-francia-1200.jpg",
+   "published": "2026-11-27T08:44:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "103a772c3ef6",
+   "score": 6.3
   },
   {
    "title": "Il tessile d’artista della collezione Canclini in mostra al Museo Bagatti Valsecchi",
@@ -2957,7 +2977,7 @@
    "via": "",
    "also": [],
    "id": "06cb3ccee4b2",
-   "score": 6.05
+   "score": 5.55
   },
   {
    "title": "Las mejores compras de moda en las que invertir en el Black Friday (palabra de una ‘shopping editor’)",
@@ -2978,7 +2998,7 @@
    "via": "",
    "also": [],
    "id": "3553bafef599",
-   "score": 7.4
+   "score": 6.9
   },
   {
    "title": "Drapers daily news 27/11/2026",
@@ -2999,13 +3019,13 @@
    "via": "",
    "also": [],
    "id": "f46ca210f338",
-   "score": 7.14
+   "score": 6.64
   },
   {
    "title": "Regatta appoints marketing director",
    "link": "https://www.drapersonline.com/news/regatta-appoints-marketing-director",
    "excerpt": "Regatta has appointed former JD Sports Fashion marketing lead Emma Harnett as its marketing director, effective last month. The post Regatta appoints marketing director appeared first on Drapers .",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-21-150x150.png",
+   "image": "",
    "published": "2026-11-27T07:59:52Z",
    "source": "Drapers",
    "source_name": "Drapers",
@@ -3018,11 +3038,9 @@
     "personas"
    ],
    "via": "",
-   "also": [
-    "The Industry"
-   ],
+   "also": [],
    "id": "f3bb4b14656f",
-   "score": 7.99
+   "score": 6.39
   },
   {
    "title": "Gráfica del día: ¿Qué ropa usar para una entrevista de trabajo?",
@@ -3043,7 +3061,7 @@
    "via": "",
    "also": [],
    "id": "d70a35bc4792",
-   "score": 6.4
+   "score": 5.9
   },
   {
    "title": "Black Friday 2026: los mejores descuentos de Mango, H&M y Massimo Dutti que no dejaremos escapar",
@@ -3064,7 +3082,7 @@
    "via": "",
    "also": [],
    "id": "4f68fd6229bb",
-   "score": 7.4
+   "score": 6.9
   },
   {
    "title": "Primark unveils latest Sustainability and Ethics Progress report",
@@ -3086,6 +3104,27 @@
    "also": [],
    "id": "a333befd818c",
    "score": 6.59
+  },
+  {
+   "title": "In pictures: Mulberry opens in Liverpool One",
+   "link": "https://www.drapersonline.com/news/in-pictures-mulberry-opens-in-liverpool-one",
+   "excerpt": "Mulberry opened a new store at Liverpool One on 26 November, its first since launching its turnaround strategy. The post In pictures: Mulberry opens in Liverpool One appeared first on Drapers .",
+   "image": "",
+   "published": "2026-11-27T07:31:51Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "e0e21df40f37",
+   "score": 6.79
   },
   {
    "title": "Watch: Drapers reports from Oxford Street on Black Friday",
@@ -3256,6 +3295,27 @@
    "score": 5.26
   },
   {
+   "title": "De Tokio al armario global: Zara lleva el universo creativo de Kolor a mujer, hombre y niño",
+   "link": "https://www.modaes.com/look/de-tokio-al-armario-global-zara-lleva-el-universo-creativo-de-kolor-a-mujer-hombre-y-nino",
+   "excerpt": "El buque insignia de Inditex suma a la marca japonesa a su cartera de colaboraciones con diseñadores internacionales. Dirigida por Taro Horiuchi,…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU2OTYzOTV9/files/2026/15-redaccion-empresas/zara/coleccion-moda-zara-y-kolor-1200.jpg",
+   "published": "2026-11-27T04:00:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "8e90f48c668a",
+   "score": 6.3
+  },
+  {
    "title": "Coolway los sneakers españoles en México: De un flechazo en Madrid a conquistar los pies de CDMX",
    "link": "https://grupoanimal.mx/estilo-de-vida/coolway-llega-a-mexico-entrevista-sneakers-valencia-modelos-2027",
    "excerpt": "Hoy los tenis dejaron de ser exclusivos del gimnasio para colarse en la oficina, las galerías y hasta en las cenas más formales. En medio de esa revolución cotidiana, la firma valenciana Coolway desem",
@@ -3340,25 +3400,46 @@
    "score": 4.75
   },
   {
-   "title": "Jaeger-LeCoultre Reverso Classic Monoface Small Seconds: El reloj de oro rosa que recupera un elegante diseño de 1931",
-   "link": "https://www.gq.com.mx/articulo/reloj-jaeger-lecoultre-reverso-classic-monoface-small-seconds-q3862520-precio-disponibilidad-26-11-2026",
-   "excerpt": "El Jaeger-LeCoultre Reverso Classic Monoface Small Seconds confirma que el oro rosa y las líneas clásicas siguen siendo sinónimo de sofisticación.",
-   "image": "https://media.gq.com.mx/photos/6b086a160b6ab84654d1150a/master/pass/01_Uhren-jaeger-LeColutre-reverso-classic-monoface-smallseconds-pg-levitation-srgb-16-91.jpg",
-   "published": "2026-11-26T20:09:01Z",
-   "source": "GQ MX",
-   "source_name": "GQ México",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.2,
+   "title": "Invitan a pasarela Ecos Runway: Nexo con motivo del Día Mundial contra el Sida",
+   "link": "https://terceravia.mx/2026/11/invitan-a-pasarela-ecos-runway-nexo-con-motivo-del-dia-mundial-contra-el-sida/",
+   "excerpt": "Publicado por Tercera Vía.",
+   "image": "",
+   "published": "2026-11-26T18:34:01Z",
+   "source": "Fashion shows",
+   "source_name": "Fashion shows México",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 3.0,
    "lang": "es",
    "region": "mx",
    "tags": [
-    "diseno"
+    "pasarela"
    ],
-   "via": "",
+   "via": "Tercera Vía",
    "also": [],
-   "id": "1e886ab8a9e2",
-   "score": 4.89
+   "id": "ffd107c0d6d1",
+   "score": 4.65
+  },
+  {
+   "title": "Bangladesh mantiene 360 fábricas textiles cerradas pese a la subida salarial",
+   "link": "https://www.modaes.com/entorno/bangladesh-mantiene-360-fabricas-textiles-cerradas-pese-a-la-subida-salarial",
+   "excerpt": "La actividad industrial continúa interrumpida en las zonas industriales de Gazipur y Savar un día después de aprobarse el aumento salarial del 36%. La…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU3MTQ1MDB9/files/2026/17-redaccion-recursos/fabrica-bangladesh-cerrada-huelga-1200.jpg",
+   "published": "2026-11-26T17:31:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "70c28a05ddd7",
+   "score": 6.3
   },
   {
    "title": "Amazon remata papel higiénico Kleenex Cottonelle Elegance; Regio Just 1, Luxury Almond y Suspiros de Lavanda; Pétalo Maxi Resist y Elite Cuidado Clásico de 12, 18 y 32 rollos",
@@ -3380,27 +3461,6 @@
    "also": [],
    "id": "5b500aa23abb",
    "score": 5.55
-  },
-  {
-   "title": "Nike’s Black Friday 2026 Sale Is a Layup",
-   "link": "https://www.gq.com/story/nike-black-friday-sale-11-26-2026",
-   "excerpt": "For Black Friday, the Swoosh is slashing prices on a treasure trove of its most iconic kicks—along with the jackets, shorts, and gym gear you should wear with 'em.",
-   "image": "https://media.gq.com/photos/6b085e4172b1a33f875f630a/master/pass/GQ-CW26-BG-3-hb.jpg",
-   "published": "2026-11-26T16:50:50Z",
-   "source": "GQ",
-   "source_name": "GQ",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.4,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "fe0deadb2413",
-   "score": 6.18
   },
   {
    "title": "Denim Première Vision cambia format: dal 2027 un evento annuale dedicato all’intera filiera",
@@ -3741,6 +3801,27 @@
    "score": 6.1
   },
   {
+   "title": "Bruselas multa con 471,9 millones a Givaudan, Firmenich e IFF por un cártel de fragancias",
+   "link": "https://www.modaes.com/cosmetica/bruselas-multa-con-4719-millones-a-givaudan-firmenich-e-iff-por-un-cartel-de-fragancias",
+   "excerpt": "La sanción más alta recae en Givaudan, con 252,4 millones de euros. Las tres mayores productoras de fragancias del mundo intercambiaron datos sobre…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU2OTIxMzB9/files/2026/17-redaccion-recursos/comision-europea-1200.jpg",
+   "published": "2026-11-26T11:18:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "negocio"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "c11a134ad31b",
+   "score": 7.1
+  },
+  {
    "title": "Le tassazioni extra Ue sui pacchi pesano sul Q3 di Shein: ricavi a 10,3 mld $ (-5,9%)",
    "link": "https://www.pambianconews.com/2026/11/26/le-tassazioni-extra-ue-sui-pacchi-pesano-sul-q3-di-shein-ricavi-a-103-mld-59-502183/",
    "excerpt": "Shein chiude il terzo trimestre col segno meno con ricavi netti pari 10,3 miliardi di dollari (circa 9,4 miliardi di euro), in flessione del 5,9% su base annua, mentre l’utile netto rettificato sale del 27% a 790 milioni di…",
@@ -3760,6 +3841,27 @@
    "also": [],
    "id": "61f167dbd042",
    "score": 6.75
+  },
+  {
+   "title": "Puma se vuelca en los mercados emergentes y pone al frente a un exdirectivo de Adidas",
+   "link": "https://www.modaes.com/empresas/puma-se-vuelca-en-los-mercados-emergentes-y-pone-al-frente-a-un-exdirectivo-de-adidas",
+   "excerpt": "La compañía alemana agrupa el Sudeste Asiático, Oceanía, Sudáfrica, Turquía y el Golfo bajo una nueva estructura regional cuya sede se instalará en…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3ODI2NjM0MTJ9/files/2026/15-redaccion-empresas/puma/puma-suede-classic-zapatillas-1200.jpg",
+   "published": "2026-11-26T11:10:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "diseno"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "8b895ee670d1",
+   "score": 6.0
   },
   {
    "title": "Ermenegildo Zegna Group Unveils New Footwear, Leather Goods Facility in Italy",
@@ -3825,27 +3927,6 @@
    "score": 6.8
   },
   {
-   "title": "How I started in fashion: Duke + Dexter Creative Director, Connor Boon",
-   "link": "https://www.theindustry.fashion/how-i-started-in-fashion-duke-dexter-creative-director-connor-boon/",
-   "excerpt": "British footwear and lifestyle brand Duke + Dexter continues to evolve beyond its footwear roots, with Connor Boon now leading its creative direction. Having joined the business as an intern in 2018, Boon spent almost seven years…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-2026-11-19T162350.089-150x150.png",
-   "published": "2026-11-26T09:45:04Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "e2db4dcd17a5",
-   "score": 6.74
-  },
-  {
    "title": "Lvmh, Bernard Arnault posticipa l’uscita di scena: guiderà la holding fino a 95 anni",
    "link": "https://www.pambianconews.com/2026/11/26/lvmh-bernard-arnault-posticipa-luscita-di-scena-guidera-la-holding-fino-a-95-anni-502167/",
    "excerpt": "Bernard Arnault potrà restare alla guida di Agache , la holding di famiglia che controlla Lvmh , fino a 95 anni. Come riporta Ouest-France , che cita le anticipazioni di Bloomberg e Le Figaro di ieri, a stabilirlo sono i progetti…",
@@ -3909,27 +3990,6 @@
    "score": 7.1
   },
   {
-   "title": "JD Sports Fashion appoints new Senior Independent Director",
-   "link": "https://www.theindustry.fashion/jd-sports-fashion-appoints-new-senior-independent-director/",
-   "excerpt": "JD Sports Fashion has appointed Angela Luger as Senior Independent Director, effective as of 20 January 2027, following Kath Smith stepping down from the board and as Senior Independent Director on 19 January 2027. Additionally…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2025/11/JD-XOXO-150x150.jpg",
-   "published": "2026-11-26T09:20:01Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "99e180f99b21",
-   "score": 6.74
-  },
-  {
    "title": "Looking ahead to ITMA 2027 Hannover and ITMA Asia 2029 Singapore",
    "link": "https://textiletoday.com.bd/over-60-italian-companies-showcase-technologies-at-itma-asia-citme-2026",
    "excerpt": "Following the conclusion of ITMA ASIA + CITME 2026, held in Shanghai from 20 to 24 November, ACIMIT, the Association of Italian Textile Machinery Manufacturers, highlights the strong participation of the Italian textile machinery…",
@@ -3949,6 +4009,27 @@
    "also": [],
    "id": "02f7dfb4665b",
    "score": 4.46
+  },
+  {
+   "title": "Gap introduce Inteligencia Artificial para evitar problemas durante las compras navideñas",
+   "link": "https://www.modaes.com/empresas/gap-introduce-inteligencia-artificial-para-evitar-problemas-durante-las-compras-navidenas",
+   "excerpt": "La compañía estadounidense utilizará Devin, un agente de ingeniería de software de IA desarrollado por Cognition, para ayudar a sus equipos de…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU2ODMyNzh9/files/2026/15-redaccion-empresas/gap/gap-tienda-interior-navidad-1200.jpg",
+   "published": "2026-11-26T09:12:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "8f4f96fa374b",
+   "score": 6.3
   },
   {
    "title": "È morto Alain Silberstein, l’architetto che portò il Bauhaus nell’orologeria",
@@ -3972,27 +4053,6 @@
    "score": 5.65
   },
   {
-   "title": "Harvey Nichols reportedly cuts more than 100 head office roles since Frasers takeover",
-   "link": "https://www.theindustry.fashion/harvey-nichols-reportedly-cuts-more-than-100-head-office-roles-since-frasers-takeover/",
-   "excerpt": "More than 100 roles at Harvey Nichols' head office have reportedly been cut following Frasers Group’s acquisition of the luxury department store in August. The cuts are said to have affected every head-office function over the…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/08/W8GXF0_cropped-150x150.jpg",
-   "published": "2026-11-26T08:50:37Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "aeef9dc418db",
-   "score": 7.34
-  },
-  {
    "title": "A 87 anni si è spenta la celebre top model Veruschka",
    "link": "https://www.pambianconews.com/2026/11/26/a-87-anni-si-e-spenta-la-celebre-top-model-veruschka-502106/",
    "excerpt": "Si è spenta a 87 anni la top model Vera von Lehndorff , in arte Veruschka . Nata il 14 maggio 1939 nell’antica Königsberg, figlia della nobiltà prussiana, il padre fu tra i membri chiave della resistenza al nazismo durante la…",
@@ -4012,69 +4072,6 @@
    "also": [],
    "id": "e7f860b8e1e3",
    "score": 5.95
-  },
-  {
-   "title": "K-Way appoints former The North Face exec as new Chief Product Officer",
-   "link": "https://www.theindustry.fashion/k-way-appoints-former-the-north-face-exec-as-new-chief-product-officer/",
-   "excerpt": "K-Way has appointed Edouard Gros as its new Chief Product Officer “to drive its next phase of growth”. Gros joins K-Way from The North Face, part of VF Corporation, where he spent over a decade in increasingly senior product…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-17-150x150.png",
-   "published": "2026-11-26T08:15:54Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "958cfa9346b1",
-   "score": 6.74
-  },
-  {
-   "title": "Umbro targets Gen Z and Gen Alpha with ‘mobile-first’ relaunched website",
-   "link": "https://www.theindustry.fashion/umbro-targets-gen-z-and-gen-alpha-with-mobile-first-relaunched-website/",
-   "excerpt": "Manchester-based sportswear brand Umbro has relaunched its website to target younger shoppers. The brand has revamped its ‘global’ online platform, focusing on how Gen Z and Gen Alpha browse social media and how younger audiences…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-150x150.png",
-   "published": "2026-11-26T08:00:21Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "430d53237a61",
-   "score": 7.14
-  },
-  {
-   "title": "Moss expands retail presence in Scotland with new store at Glasgow Fort",
-   "link": "https://www.theindustry.fashion/moss-expands-retail-presence-in-scotland-with-new-store-at-glasgow-fort/",
-   "excerpt": "British menswear retailer Moss has opened a new 3,750 sq ft store at the Glasgow Fort open-air shopping and leisure park on the outskirts of Glasgow. It marks Moss’ third location in Scotland, adding to its stores at St James…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-16-150x150.png",
-   "published": "2026-11-26T08:00:09Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "6e975b28101d",
-   "score": 7.14
   },
   {
    "title": "Inside the trends driving holiday marketing and discovery with Glossy & Modern Retail reporters",
@@ -4117,6 +4114,27 @@
    "also": [],
    "id": "4f0ae2eb26cd",
    "score": 5.83
+  },
+  {
+   "title": "Del auge de Corea al frenazo de China: el mapa mundial del lujo reorganiza sus mercados",
+   "link": "https://www.modaes.com/back-stage/del-auge-de-corea-al-frenazo-de-china-el-mapa-mundial-del-lujo-reorganiza-sus-mercados",
+   "excerpt": "El consumo de lujo se desplaza hacia nuevos mercados y perfiles de cliente. Estados Unidos lidera el crecimiento, Corea recupera protagonismo y China…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU2MjY1MDd9/files/2026/17-redaccion-recursos/china-mercado-farolillos-lujo-internacional-moda-mercados-1200.jpg",
+   "published": "2026-11-26T04:09:35Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "4702b831033b",
+   "score": 6.3
   },
   {
    "title": "Indonesia secures duty-free access for textile and garment products under EU dealsecures duty-free access for textile and garment products under EU deal",
@@ -4200,7 +4218,7 @@
    "via": "The Business of Fashion",
    "also": [],
    "id": "d7d78b0eeec0",
-   "score": 6.95
+   "score": 6.55
   },
   {
    "title": "For Shoe Brands, More Tariffs Are on the Way",
@@ -4221,7 +4239,7 @@
    "via": "",
    "also": [],
    "id": "1b48af6466b9",
-   "score": 5.51
+   "score": 5.11
   },
   {
    "title": "Why Kohl’s Footwear Sales Grew in Q3 and Shoe Station’s Didn’t",
@@ -4242,7 +4260,7 @@
    "via": "",
    "also": [],
    "id": "735d54074053",
-   "score": 5.51
+   "score": 5.11
   },
   {
    "title": "Pasarela en Guadalajara busca romper estigmas sobre el VIH",
@@ -4434,6 +4452,27 @@
    "score": 5.47
   },
   {
+   "title": "Estados Unidos azuza la guerra comercial con nuevos aranceles a China, UE y otros doce países",
+   "link": "https://www.modaes.com/entorno/estados-unidos-azuza-la-guerra-comercial-con-nuevos-aranceles-a-china-ue-y-otros-doce-paises",
+   "excerpt": "El Gobierno estadounidense planea aumentar los aranceles hasta el 20% a catorce economías mundiales, alegando que los actos de los gobiernos y su…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU2MTk0MDh9/files/2026/17-redaccion-recursos/trump-aranceles-presidente-eeuu-1200.jpg",
+   "published": "2026-11-25T16:01:05Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "833e66452a7c",
+   "score": 5.9
+  },
+  {
    "title": "Rick Owens Updates Moncler’s Trailgrip Boot in Newest Collab",
    "link": "https://wwd.com/footwear-news/shoe-industry-news/rick-owens-moncler-trailgrip-pentalace-boot-release-date-1239465848/",
    "excerpt": "The shoe was previewed in June at an event at Moncler’s new global headquarters in Milan.",
@@ -4495,27 +4534,6 @@
    "also": [],
    "id": "68ad6dc46013",
    "score": 5.95
-  },
-  {
-   "title": "Bangladés: acuerdo para un aumento del 36 % del salario mínimo de los trabajadores del sector textil",
-   "link": "https://mx.fashionnetwork.com/news/Banglades-acuerdo-para-un-aumento-del-36-del-salario-minimo-de-los-trabajadores-del-sector-textil,1888264.html",
-   "excerpt": "Publicado por FashionNetwork México.",
-   "image": "",
-   "published": "2026-11-25T15:24:07Z",
-   "source": "Textil MX",
-   "source_name": "Industria textil México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.4,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "FashionNetwork México",
-   "also": [],
-   "id": "47105742072f",
-   "score": 5.23
   },
   {
    "title": "El truco fácil para tener buena cara es este colorete ‘best seller’ que no dejaré escapar en las ofertas del Black Friday",
@@ -4602,48 +4620,6 @@
    "score": 5.6
   },
   {
-   "title": "Christie’s puts Alexander McQueen ‘Plato’s Atlantis Dress’ up for auction",
-   "link": "https://www.theindustry.fashion/christies-puts-alexander-mcqueen-platos-atlantis-dress-up-for-auction/",
-   "excerpt": "Christie’s New York is putting ‘Plato’s Atlantis Dress’ from the late designer Alexander McQueen’s final full collection up for online auction, running from 25 November to 10 December. With an estimated value of $150,000–$300,000…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-2026-11-25T091141.173-150x150.png",
-   "published": "2026-11-25T12:00:02Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "",
-   "also": [],
-   "id": "4ddb7ad25f26",
-   "score": 6.04
-  },
-  {
-   "title": "Poundland collapses into administration with 11,000 jobs at risk",
-   "link": "https://www.theindustry.fashion/poundland-collapses-into-administration-with-11000-jobs-at-risk/",
-   "excerpt": "Poundland has entered administration after its owner Gordon Brothers failed to secure a buyer for the discount retailer, putting around 11,000 jobs at risk. AlixPartners has been appointed to oversee the process and will pursue a…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/Title-1920-x-1080-px-14-150x150.png",
-   "published": "2026-11-25T11:42:56Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "f19756dbd343",
-   "score": 6.94
-  },
-  {
    "title": "Las mejores planchas de pelo que puedes comprar con descuento en el Black Friday 2026",
    "link": "https://www.vogue.es/galerias/compras-mejores-planchas-pelo-descuento-black-friday-25-11-26",
    "excerpt": "De la de Ghd a la de Dyson, he aquí las mejores planchas de pelo que están rebajadas en el Black Friday",
@@ -4728,27 +4704,6 @@
    "score": 5.55
   },
   {
-   "title": "La verità su Marc Jacobs: ricavi annuali a 509 milioni di dollari e utili per 71,3 milioni",
-   "link": "https://www.pambianconews.com/2026/11/25/la-verita-su-marc-jacobs-ricavi-annuali-a-509-mln-e-utili-per-713-mln-501952/",
-   "excerpt": "Quanto vale Marc Jacobs ? G-III Apparel Group e Whp Global hanno acquistato il brand pochi mesi fa da Lvmh per 925 milioni di dollari (845 milioni di euro) ma i ricavi del brand americano nell’ultimo esercizio fiscale sono quasi…",
-   "image": "https://www.pambianconews.com/wp-content/uploads/2026/11/mmj-700x377.jpg",
-   "published": "2026-11-25T11:16:30Z",
-   "source": "Pambianco",
-   "source_name": "Pambianco News",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.0,
-   "lang": "it",
-   "region": "it",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "381af5eeb471",
-   "score": 5.9
-  },
-  {
    "title": "Bernard Arnault Can Lead LVMH Holding Company Until He’s 95",
    "link": "https://www.businessoffashion.com/news/luxury/bernard-arnault-can-lead-lvmh-holding-company-until-hes-95/",
    "excerpt": "",
@@ -4768,6 +4723,27 @@
    "also": [],
    "id": "7422e550b8be",
    "score": 6.55
+  },
+  {
+   "title": "Shein saca la cartera: pagará 100 millones de dólares por prácticas engañosas en EEUU",
+   "link": "https://www.modaes.com/empresas/shein-saca-la-cartera-pagara-100-millones-de-dolares-por-practicas-enganosas-en-eeuu",
+   "excerpt": "La compañía asiática de comercio electrónico deberá abonar 91 millones de euros tras concluir un expediente de la Comisión Federal de Comercio de…",
+   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTU1OTgwOTV9/files/2026/15-redaccion-empresas/shein/shein-eeuu-investigacion-100-millones-dolares-1200.jpg",
+   "published": "2026-11-25T09:26:00Z",
+   "source": "Modaes",
+   "source_name": "Modaes",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "negocio"
+   ],
+   "via": "Modaes",
+   "also": [],
+   "id": "15ba4ce04c16",
+   "score": 6.7
   },
   {
    "title": "Indē Wild Adds New Investor",
@@ -4978,258 +4954,6 @@
    "also": [],
    "id": "152318789a11",
    "score": 4.25
-  },
-  {
-   "title": "PROTEXTIL 2026: La cadena agroindustrial textil advirtió sobre la caída de la actividad y reclamó igualdad para producir",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/protextil-2026-la-cadena-agroindustrial-textil-advirtio-sobre-la-caida-de-la-actividad-y-reclamo-igualdad-para-producir/",
-   "excerpt": "BUENOS AIRES, Argentina — 23 de noviembre de 2026 — Bajo el lema “Donde el compromiso se convierte en fortaleza” , la Fundación Pro Tejer llevó a cabo una nueva edición de PROTEXTIL 2026, la convención anual que reúne a…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2026/11/Protextil-2026.jpeg",
-   "published": "2026-11-25T01:40:19Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "df205553dbf8",
-   "score": 5.67
-  },
-  {
-   "title": "Georg Stausberg asume el cargo de CEO del Grupo Rieter de manera inmediata",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/georg-stausberg-asume-el-cargo-de-ceo-del-grupo-rieter-de-manera-inmediata/",
-   "excerpt": "WINTERTHUR, Suiza — 4 de noviembre de 2026 — Daniel Lippuner, quien había sido designado CEO, presentó al Consejo de Administración de Rieter Holding Ltd. exigencias adicionales respecto a su paquete de remuneración, en…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2024/06/Rieter-logo.png",
-   "published": "2026-11-25T01:30:14Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "17a9243c93bf",
-   "score": 5.62
-  },
-  {
-   "title": "Tome la Delantera para ITMA 2027: Preinscríbase en las Delegaciones de Tecnología Textil en Alemania",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/tome-la-delantera-para-itma-2027-preinscribase-en-las-delegaciones-de-tecnologia-textil-en-alemania/",
-   "excerpt": "BERLÍN — 11 de noviembre de 2026 — Se invita a los fabricantes textiles internacionales a manifestar desde ahora su interés en la Misión Mundial de Tecnología Textil, que tendrá lugar en Alemania del 12 al 17 de septiembre de…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2026/10/VDMA-New-Logo-2.png",
-   "published": "2026-11-25T01:27:31Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "a10d6bdcc982",
-   "score": 5.42
-  },
-  {
-   "title": "Marcas Líderes de Indumentaria Confirmaron su Participación en SOURCE: Honduras 2027 de AAPN",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/marcas-lideres-de-indumentaria-confirmaron-su-participacion-en-source-honduras-2027-de-aapn/",
-   "excerpt": "SAN PEDRO SULA, Honduras — 10 de noviembre de 2026 — The Americas Apparel Producers’ Network (AAPN) en alianza con Honduras Upward, anuncia SOURCE: Honduras, que se celebrará del 9 al 11 de febrero de 2027 en San Pedro Sula…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2026/11/AAPN-logo-sized-copy.png",
-   "published": "2026-11-25T01:23:05Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "2a5279687646",
-   "score": 5.42
-  },
-  {
-   "title": "Lenzing Invierte 31 Millones de Dólares para Fortalecer las Capacidades de Fibras Especiales para No Tejidos en Mobile, Estados Unidos",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/lenzing-invierte-31-millones-de-dolares-para-fortalecer-las-capacidades-de-fibras-especiales-para-no-tejidos-en-mobile-estados-unidos/",
-   "excerpt": "LENZING, Austria — 12 de noviembre de 2026 — El Grupo Lenzing invertirá 27 millones de euros (31 millones de dólares estadounidenses) para ampliar las capacidades de fibras especiales en su planta de Mobile, Alabama, Estados…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2024/06/Lenzing-logo.png",
-   "published": "2026-11-25T01:19:38Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "7e549114cb61",
-   "score": 6.07
-  },
-  {
-   "title": "Nuevo Estudio de AAFA Identifica Oportunidades para Fortalecer el Reciclaje de Textil a Textil en la Región del CAFTA-DR",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/nuevo-estudio-de-aafa-identifica-oportunidades-para-fortalecer-el-reciclaje-de-textil-a-textil-en-la-region-del-cafta-dr/",
-   "excerpt": "WASHINGTON, D.C. — 16 de noviembre de 2026 — La Asociación Estadounidense de Prendas de Vestir y Calzado (AAFA por sus siglas en inglés) publicó un estudio pionero elaborado por Emilie Delaye y el Dr. Sheng Lu que examina el…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2025/12/The-American-Apparel-Footwear-Association-aafa-logo.png",
-   "published": "2026-11-25T01:15:40Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "58bb0db89861",
-   "score": 5.67
-  },
-  {
-   "title": "Walmart US Amplía los Servicios de Prueba Autorizados de SGS a Más Departamentos de Moda",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/walmart-us-amplia-los-servicios-de-prueba-autorizados-de-sgs-a-mas-departamentos-de-moda/",
-   "excerpt": "BAAR, Suiza — 11 de noviembre de 2026 — SGS, empresa mundial de pruebas, inspección y certificación, ha ampliado sus servicios de prueba en el marco de la Lista de Asignación de Laboratorios Externos de Walmart US, lo que aumenta…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2025/03/SGS-logo-2.png",
-   "published": "2026-11-25T01:13:15Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "80391c2f4be3",
-   "score": 5.82
-  },
-  {
-   "title": "El Futuro de la Fabricación de Productos Confeccionados Comienza Aquí: las Inscripciones para Texprocess Americas 2027están abiertas",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/el-futuro-de-la-fabricacion-de-productos-confeccionados-comienza-aqui-las-inscripciones-para-texprocess-americas-2027estan-abiertas/",
-   "excerpt": "ATLANTA, Georgia — 10 de noviembre de 2026 — La maquinaria evoluciona. La producción se vuelve más inteligente. Y el futuro de la fabricación de productos confeccionados está tomando forma. Ya están abiertas las inscripciones…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2026/11/Texprocess-Americas-logo.jpg",
-   "published": "2026-11-25T01:11:29Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "ff0f68d94748",
-   "score": 5.27
-  },
-  {
-   "title": "Brückner Presenta Tecnologías Sostenibles para el Futuro del Acabado Textil en ITMA ASIA 2026",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/bruckner-presenta-tecnologias-sostenibles-para-el-futuro-del-acabado-textil-en-itma-asia-2026/",
-   "excerpt": "LEONBERG, Alemania — 9 de noviembre de 2026 — Ante el aumento de los costos energéticos, las crecientes exigencias ambientales y mayor presión competitiva, los fabricantes textiles de todo el mundo enfrentan el desafío de hacer…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2025/02/bruckner-logo-300x167-1.png",
-   "published": "2026-11-25T01:06:11Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "286ad7e915c3",
-   "score": 5.42
-  },
-  {
-   "title": "Arclin y KINETIXX Amplían su Exclusiva Alianza para Impulsar la Tecnología Kevlar® EXO™",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/11/arclin-y-kinetixx-amplian-su-exclusiva-alianza-para-impulsar-la-tecnologia-kevlar-exo/",
-   "excerpt": "ALPHARETTA, Georgia — 9 de noviembre de 2026 — Arclin, una empresa de ciencia de materiales anunció la ampliación de su exclusiva alianza con KINETIXX, proveedor de servicios avanzados de ingeniería y fabricación de materiales…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2025/09/Arclin_Logo.jpg",
-   "published": "2026-11-25T00:57:34Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3fe241e6153a",
-   "score": 5.42
-  },
-  {
-   "title": "Instagram y Shein se unen: ahora los creadores pueden ganar dinero con enlaces de afiliados",
-   "link": "https://www.merca20.com/instagram-y-shein-se-unen-ahora-los-creadores-pueden-ganar-dinero-con-enlaces-de-afiliados/",
-   "excerpt": "Bigstock Instagram busca expandir sus funciones y mediante una alianza con Shein busca ampliar sus herramientas de monetización para ser una plataforma más atractiva para los creadores. La iniciativa incluye la modalidad de…",
-   "image": "https://files.merca20.com/uploads/2026/10/bigstock-220456099.jpg",
-   "published": "2026-11-24T23:15:59Z",
-   "source": "Merca2.0",
-   "source_name": "Merca2.0",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "f3300a38aaba",
-   "score": 5.3
-  },
-  {
-   "title": "Black Friday Deals Starting Earlier This Year? It’s Not Just in Your Head.",
-   "link": "https://www.nytimes.com/2026/11/24/style/black-friday-sales-2026-earlier.html",
-   "excerpt": "Some shoppers have “Black Friday fatigue” from sales that began as early as the first week in November.",
-   "image": "https://static01.nyt.com/images/2026/11/26/multimedia/24BLACK-FRIDAY-FOREVER-01-gjwz/24BLACK-FRIDAY-FOREVER-01-gjwz-mediumSquareAt3X.jpg",
-   "published": "2026-11-24T21:54:51Z",
-   "source": "NYT",
-   "source_name": "New York Times Fashion",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 4.4,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "5123a6457949",
-   "score": 6.98
   }
  ]
 }
