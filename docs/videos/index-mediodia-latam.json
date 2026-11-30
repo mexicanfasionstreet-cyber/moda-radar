@@ -1,30 +1,44 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "edition": "latam",
- "duration": 46.2,
+ "duration": 66.1,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda, cultura y comercio digital marcan la agenda iberoamericana de hoy",
+ "hook": "Selena Gómez marca las uñas de diciembre y México brilla en pasarelas y retail",
  "items": [
   {
-   "title": "Juana Viale y su look etéreo",
-   "headline": "Juana Viale deslumbró con un look etéreo compuesto por un diseño de volados en celeste pastel",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/moda/juana-viale-deslumbro-con-un-look-etereo-compuesto-por-un-diseno-de-volados-en-celeste-pastel/",
+   "title": "Uñas elegantes para diciembre",
+   "headline": "3 uñas elegantes para diciembre 2026, Selena Gomez tiene un diseño de manicura para cada tipo de fiesta",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/3-disenos-de-unas-para-fiestas-al-estilo-de-selena-gomez-en-invierno-2026",
    "photo_credit": null
   },
   {
-   "title": "Baricco y la música clásica",
-   "headline": "Alessandro Baricco: “la música clásica ha muerto, pero su belleza no”",
-   "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/arteseideas/alessandro-baricco-musica-clasica-muerto-belleza-20261129-846382.html",
+   "title": "Colombia brilla en Puebla",
+   "headline": "De Santander a México: estudiantes UTS presentan ‘Delirio’ en la pasarela internacional GÉNESIS",
+   "source": "www.uts.edu.co",
+   "link": "https://www.uts.edu.co/noticias/de-santander-a-mexico-estudiantes-uts-presentan-delirio-en-la-pasarela-internacional-genesis/",
    "photo_credit": null
   },
   {
-   "title": "Cuatro países lideran comercio digital",
-   "headline": "Brasil, España, México y Argentina concentran el 68 % de la atención digital del comercio iberoamericano",
-   "source": "FashionNetwork España",
-   "link": "https://es.fashionnetwork.com/news/Brasil-espana-mexico-y-argentina-concentran-el-68-de-la-atencion-digital-del-comercio-iberoamericano,1888549.html",
-   "photo_credit": "Foto: bittermelon · CC BY-NC 2.0"
+   "title": "Perú crece en cosméticos",
+   "headline": "China supera a Colombia en importaciones de maquillaje: ¿cómo marcha el mercado peruano?",
+   "source": "Perú Retail",
+   "link": "https://www.peru-retail.com/china-desplaza-a-colombia-como-principal-origen-de-las-importaciones-de-maquillaje-en-peru/",
+   "photo_credit": null
+  },
+  {
+   "title": "Maja abre en Todos Santos",
+   "headline": "Maja, primera marca mexicana de ropa outdoor, abrió puertas en el Pueblo Mágico de Todos Santos",
+   "source": "BCS Noticias",
+   "link": "https://www.bcsnoticias.mx/maja-primera-marca-mexicana-de-ropa-outdoor-abrio-puertas-en-el-pueblo-magico-de-todos-santos/",
+   "photo_credit": null
+  },
+  {
+   "title": "Báez viste al talento urbano",
+   "headline": "De Tijuana a la cima urbana: Báez, el diseñador mexicano tras el estilo de Canelo, Natanael Cano y J Balvin",
+   "source": "Publimetro México",
+   "link": "https://www.publimetro.com.mx/entretenimiento/2026/11/28/baez-el-disenador-mexicano-que-viste-a-canelo-natanael-cano-y-j-balvin/",
+   "photo_credit": null
   }
  ]
 }
