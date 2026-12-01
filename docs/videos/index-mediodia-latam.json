@@ -1,44 +1,37 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "edition": "latam",
- "duration": 66.1,
+ "duration": 57.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Selena Gómez marca las uñas de diciembre y México brilla en pasarelas y retail",
+ "hook": "Lamine Yamal y su colección de relojes de lujo acaparan la atención del día",
  "items": [
   {
-   "title": "Uñas elegantes para diciembre",
-   "headline": "3 uñas elegantes para diciembre 2026, Selena Gomez tiene un diseño de manicura para cada tipo de fiesta",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/3-disenos-de-unas-para-fiestas-al-estilo-de-selena-gomez-en-invierno-2026",
+   "title": "Lamine Yamal y sus relojes de lujo",
+   "headline": "Lamine Yamal y su colección de relojes de lujo que todo coleccionista desearía tener: de Rolex a Richard Mille",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/lamine-yamal-coleccion-relojes-de-lujo",
    "photo_credit": null
   },
   {
-   "title": "Colombia brilla en Puebla",
-   "headline": "De Santander a México: estudiantes UTS presentan ‘Delirio’ en la pasarela internacional GÉNESIS",
-   "source": "www.uts.edu.co",
-   "link": "https://www.uts.edu.co/noticias/de-santander-a-mexico-estudiantes-uts-presentan-delirio-en-la-pasarela-internacional-genesis/",
+   "title": "Ágatha Ruiz de la Prada y la libertad",
+   "headline": "Ágatha Ruiz de la Prada: la moda como expresión de libertad",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/los-especiales/agatha-ruiz-prada-moda-expresion-libertad-20261201-846600.html",
    "photo_credit": null
   },
   {
-   "title": "Perú crece en cosméticos",
-   "headline": "China supera a Colombia en importaciones de maquillaje: ¿cómo marcha el mercado peruano?",
-   "source": "Perú Retail",
-   "link": "https://www.peru-retail.com/china-desplaza-a-colombia-como-principal-origen-de-las-importaciones-de-maquillaje-en-peru/",
+   "title": "Lizbeth Luis, líder de Inditex México",
+   "headline": "50 Líderes de la Comunicación: Lizbeth Luis, Directora de Comunicación y Relaciones Institucionales de Inditex México",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-lizbeth-luis-directora-de-comunicacion-y-relaciones-institucionales-de-inditex-mexico/",
    "photo_credit": null
   },
   {
-   "title": "Maja abre en Todos Santos",
-   "headline": "Maja, primera marca mexicana de ropa outdoor, abrió puertas en el Pueblo Mágico de Todos Santos",
-   "source": "BCS Noticias",
-   "link": "https://www.bcsnoticias.mx/maja-primera-marca-mexicana-de-ropa-outdoor-abrio-puertas-en-el-pueblo-magico-de-todos-santos/",
-   "photo_credit": null
-  },
-  {
-   "title": "Báez viste al talento urbano",
-   "headline": "De Tijuana a la cima urbana: Báez, el diseñador mexicano tras el estilo de Canelo, Natanael Cano y J Balvin",
-   "source": "Publimetro México",
-   "link": "https://www.publimetro.com.mx/entretenimiento/2026/11/28/baez-el-disenador-mexicano-que-viste-a-canelo-natanael-cano-y-j-balvin/",
-   "photo_credit": null
+   "title": "Textileros de Bangladés reanudan labores",
+   "headline": "Los trabajadores del sector textil de Bangladés reanudan su actividad tras el apaciguamiento de las protestas",
+   "source": "FashionNetwork México",
+   "link": "https://mx.fashionnetwork.com/news/Los-trabajadores-del-sector-textil-de-banglades-reanudan-su-actividad-tras-el-apaciguamiento-de-las-protestas,1889450.html",
+   "photo_credit": "Foto: Crossett Library Bennington College · CC BY-NC-SA 2.0"
   }
  ]
 }
