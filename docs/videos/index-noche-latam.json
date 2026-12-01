@@ -1,44 +1,44 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-30",
  "edition": "latam",
- "duration": 61.3,
+ "duration": 73.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Puma revive la nostalgia y Guadalajara rompe estigmas con moda",
+ "hook": "Aruba dicta tendencias y México alerta por triangulación textil",
  "items": [
   {
-   "title": "Puma apuesta por la nostalgia",
-   "headline": "Mientras KFC mantiene a Las Chicas Superpoderosas en sus paquetes, Puma apuesta por una colección de ropa y accesorios que despierta nostalgia",
+   "title": "Aruba Fashion Week 2026 dicta tendencias",
+   "headline": "Tendencias en Aruba Fashion Week 2026: las claves de estilo que dominaron la pasarela",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/tendencias-en-aruba-fashion-week-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Ferran Torres y su Patek Philippe",
+   "headline": "El singular reloj Patek Philippe de Ferran Torres en oro rosa es una verdadera lección de lujo discreto",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/ferran-torres-reloj-patek-philippe-annual-calendar-5205r011-precio-disponibilidad-30-11-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "TIPAT contra triangulación textil",
+   "headline": "Ebrard aseguró que el nuevo grupo de trabajo aprobado en el TIPAT servirá para frenar la triangulación ilegal de mercancías que ya golpea hasta en 30 % a la industria textil mexicana y amenaza 200 mil empleos",
+   "source": "El Imparcial",
+   "link": "https://www.elimparcial.com/dinero/2026/11/30/ebrard-aseguro-que-el-nuevo-grupo-de-trabajo-aprobado-en-el-tipat-servira-para-frenar-la-triangulacion-ilegal-de-mercancias-que-ya-golpea-hasta-en-30-a-la-industria-textil-mexicana-y-amenaza-200-mil-empleos/",
+   "photo_credit": null
+  },
+  {
+   "title": "Yara de Lattafa arrasa en ventas",
+   "headline": "El perfume árabe que huele tan rico La Vie est Belle de Lancôme y solo cuesta 519 pesos: dura horas y deja estela al pasar",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-kfc-mantiene-a-las-chicas-superpoderosas-en-sus-paquetes-puma-apuesta-por-una-coleccion-de-ropa-y-accesorios-que-despierta-nostalgia/",
+   "link": "https://www.merca20.com/el-perfume-arabe-que-huele-tan-rico-la-vie-est-belle-de-lancome-y-solo-cuesta-519-pesos-dura-horas-y-deja-estela-al-pasar/",
    "photo_credit": null
   },
   {
-   "title": "Denim floral, tendencia de verano",
-   "headline": "Dos estilos, un mismo conjunto: así llevaron Sofía Jujuy y Eva Bargiela la tendencia del denim floral",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/moda/dos-estilos-un-mismo-conjunto-asi-llevaron-sofia-jujuy-y-eva-bargiela-la-tendencia-del-denim-floral/",
+   "title": "Pop up de moda mexicana en Roma",
+   "headline": "THE FEELING IS MUTUAL: KĀ VÊTEMENTS Y PDA LLEGAN A COLIMA 112 CON UNA POP UP DE MODA MEXICANA",
+   "source": "Noir Magazine",
+   "link": "https://noirmagazine.mx/lifestyle/the-feeling-is-mutual-clima-112/",
    "photo_credit": null
-  },
-  {
-   "title": "Pasarela contra el estigma del VIH",
-   "headline": "Pasarela en Guadalajara busca romper estigmas sobre el VIH",
-   "source": "Quadratin Jalisco",
-   "link": "https://jalisco.quadratin.com.mx/sucesos/pasarela-en-guadalajara-busca-romper-estigmas-sobre-el-vih/",
-   "photo_credit": null
-  },
-  {
-   "title": "Muere referente textil en La Laguna",
-   "headline": "La Laguna pierde a un gigante de la industria textil: Fallece José Juan Marcos Issa, referente empresarial de 7 Leguas",
-   "source": "El Sol de México",
-   "link": "https://oem.com.mx/elsoldelalaguna/local/la-laguna-pierde-a-un-gigante-de-la-industria-textil-fallece-jose-juan-marcos-issa-referente-empresarial-de-7-leguas-33353443",
-   "photo_credit": "Foto: Crossett Library Bennington College · CC BY-NC-SA 2.0"
-  },
-  {
-   "title": "Ecos Runway por el Día del Sida",
-   "headline": "Invitan a pasarela Ecos Runway: Nexo con motivo del Día Mundial contra el Sida",
-   "source": "Tercera Vía",
-   "link": "https://terceravia.mx/2026/11/invitan-a-pasarela-ecos-runway-nexo-con-motivo-del-dia-mundial-contra-el-sida/",
-   "photo_credit": "Foto: maveric2003 · CC BY 2.0"
   }
  ]
 }
