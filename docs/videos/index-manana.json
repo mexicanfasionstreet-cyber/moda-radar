@@ -1,43 +1,43 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "edition": "general",
- "duration": 66.3,
+ "duration": 68.9,
  "script_source": "IA (deepseek-chat)",
- "hook": "Prada cambia de nombre y la moda reordena su identidad global",
+ "hook": "Luxottica compra un histórico fabricante italiano y Burberry renueva tienda en São Paulo",
  "items": [
   {
-   "title": "Prada Group pasa a 1913 Group",
-   "headline": "Prada Group rebrands to 1913 Group",
-   "source": "Drapers",
-   "link": "https://www.drapersonline.com/news/prada-group-rebrands-to-1913-group",
+   "title": "Luxottica compra Mazzuchelli 1849",
+   "headline": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
+   "source": "WWD",
+   "link": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059/",
    "photo_credit": null
   },
   {
-   "title": "Nuevas tarifas al textil asiático",
-   "headline": "What the USTR Section 301 Reporting Says About China, Vietnam and Bangladesh Apparel and Textiles",
+   "title": "Burberry renueva tienda en São Paulo",
+   "headline": "Burberry Unveils Refurbished Store at São Paulo’s JK Iguatemi",
    "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/trade/ustr-section-301-china-vietnam-bangladesh-apparel-textiles-rmg-tariffs-1239471729/",
+   "link": "https://wwd.com/business-news/retail/burberry-refurbished-store-sao-paulo-jk-iguatemi-scherbis-1239475022/",
    "photo_credit": null
   },
   {
-   "title": "Westfield unifica su identidad",
-   "headline": "EXCLUSIVE: Unibail-Rodamco-Westfield Rebrands as Westfield Group, Expands Data and AI Strategy",
+   "title": "El lujo despide a Warren Buffett",
+   "headline": "French Luxury Titans Pay Tribute to Warren Buffett",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/westfield-group-rebrands-expands-ai-data-retail-strategy-1239469369/",
+   "link": "https://wwd.com/business-news/financial/bernard-arnault-warren-buffet-tribute-1239474865/",
    "photo_credit": null
   },
   {
-   "title": "Roads Daily apuesta por calcetines",
-   "headline": "Roads Daily Wants to Be the Ford F-150 of Men’s Socks",
+   "title": "Kate Middleton y sus zafiros reales",
+   "headline": "Kate Middleton’s Night at Windsor Castle Included Sapphire Earrings With Generations of Royal History",
    "source": "WWD",
-   "link": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920/",
+   "link": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-queen-mother-sapphire-earrings-jenny-packham-1239475032/",
    "photo_credit": null
   },
   {
-   "title": "Stuart Weitzman celebra 40 años",
-   "headline": "Stuart Weitzman Turned an Obsession With Shoes Into a Smart Marketing Formula",
+   "title": "Vacation y Club Med lanzan cápsula",
+   "headline": "Sunscreen Brand Vacation and Club Med Team Up for Leisurewear Capsule Collection",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-features/stuart-weitzman-marketing-strategy-celebrities-campaigns-1239472156/",
+   "link": "https://wwd.com/pop-culture/new-fashion-releases/vacation-sunscreen-club-med-leisurewear-capsule-collection-1239474303/",
    "photo_credit": null
   }
  ]
