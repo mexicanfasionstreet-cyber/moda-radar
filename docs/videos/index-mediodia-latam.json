@@ -1,37 +1,44 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "edition": "latam",
- "duration": 57.0,
+ "duration": 70.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Lamine Yamal y su colección de relojes de lujo acaparan la atención del día",
+ "hook": "Diciembre reactiva las ventas de moda en México y llega Coolway",
  "items": [
   {
-   "title": "Lamine Yamal y sus relojes de lujo",
-   "headline": "Lamine Yamal y su colección de relojes de lujo que todo coleccionista desearía tener: de Rolex a Richard Mille",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/lamine-yamal-coleccion-relojes-de-lujo",
-   "photo_credit": null
-  },
-  {
-   "title": "Ágatha Ruiz de la Prada y la libertad",
-   "headline": "Ágatha Ruiz de la Prada: la moda como expresión de libertad",
-   "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/los-especiales/agatha-ruiz-prada-moda-expresion-libertad-20261201-846600.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Lizbeth Luis, líder de Inditex México",
-   "headline": "50 Líderes de la Comunicación: Lizbeth Luis, Directora de Comunicación y Relaciones Institucionales de Inditex México",
+   "title": "Palacio de Hierro reactiva ventas",
+   "headline": "Mientras Suburbia y Liverpool preparan últimas ventas especiales de 2026, El Palacio de Hierro ofrecerá puntos triples y obsequios hasta Navidad",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/50-lideres-de-la-comunicacion-lizbeth-luis-directora-de-comunicacion-y-relaciones-institucionales-de-inditex-mexico/",
+   "link": "https://www.merca20.com/mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad/",
    "photo_credit": null
   },
   {
-   "title": "Textileros de Bangladés reanudan labores",
-   "headline": "Los trabajadores del sector textil de Bangladés reanudan su actividad tras el apaciguamiento de las protestas",
-   "source": "FashionNetwork México",
-   "link": "https://mx.fashionnetwork.com/news/Los-trabajadores-del-sector-textil-de-banglades-reanudan-su-actividad-tras-el-apaciguamiento-de-las-protestas,1889450.html",
-   "photo_credit": "Foto: Crossett Library Bennington College · CC BY-NC-SA 2.0"
+   "title": "El costo de estrenar cada semana",
+   "headline": "De la moda rápida a la moda barata: el precio de estrenar cada semana",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/opinion/moda-rapida-moda-barata-precio-estrenar-semana-20261202-846966.html",
+   "photo_credit": null
+  },
+  {
+   "title": "Hublot y Koons pieza única",
+   "headline": "Hublot MP-14 Origin High Jewellery: El insólito reloj de Jeff Koons con 525 piedras preciosas del que solo existe un ejemplar",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/reloj-hublot-mp-14-origin-high-jewellery-by-jeff-koons-914vj0100vx9941-precio-disponibilidad-02-12-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Sneakers mexicanos al desamor",
+   "headline": "Sala de Despecho x Panam: Los sneakers mexicanos que nacieron para cantar al desamor",
+   "source": "El Informador",
+   "link": "https://www.informador.mx/gentebien/Sociales-Sala-de-Despecho-x-Panam-los-sneakers-mexicanos-que-nacieron-para-cantar-al-desamor-20261202-0068.html",
+   "photo_credit": null
+  },
+  {
+   "title": "Coolway llega a México",
+   "headline": "Llega a México la marca española de sneakers Coolway; proyecta vender 15 mil pares en su primer año",
+   "source": "El Sol de México",
+   "link": "https://oem.com.mx/la-prensa/tendencias/llega-a-mexico-la-marca-espanola-de-sneakers-coolway-proyecta-vender-15-mil-pares-en-su-primer-ano-33409209",
+   "photo_credit": "Foto: Mark Morgan Trinidad A · CC BY 2.0"
   }
  ]
 }
