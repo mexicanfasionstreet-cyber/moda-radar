@@ -1,0 +1,45 @@
+descartadas por ya emitidas (72 h): 39
+imagenes resueltas: 73/128
+Capsula general 2026-12-03 · 5 noticias · guion: IA (deepseek-chat)
+  gancho: Genesco mejora ventas y Pacsun y Uniqlo planean más tiendas
+  1. [WWD] Genesco avanza en su tercer trimestre
+     voz: Genesco reportó avances en su tercer trimestre gracias a acciones estratégicas. Journeys y Johnston & Murphy suman más trimestres con crecimiento en ventas comparables.
+  2. [WWD] Pacsun y Uniqlo ampliarán tiendas
+     voz: Pacsun y Uniqlo buscan ampliar su número de tiendas para 2027. Pacsun reportó multitudes sin precedentes durante el fin de semana de Black Friday.
+  3. [WWD] Algodón contra los microplásticos
+     voz: El algodón se posiciona como solución natural para una moda sin plástico. Los consumidores vinculan cada vez más la contaminación por microplásticos con su ropa.
+  4. [The Industry] Puma nombra nuevo directivo regional
+     voz: Puma nombró a Gavin Young como director general de su región norte, que abarca Reino Unido, Irlanda y los países nórdicos. Asumirá el cargo el 1 de enero.
+  5. [WWD] Etro apuesta por su estilo clásico
+     voz: Etro presentó su colección Pre-Fall 2027 con diseños sencillos fieles a sus códigos. Predominan los estampados paisley y los vestidos bohemios de los años setenta.
+  cierre: Estas fueron las noticias clave de la industria hoy.
+Traceback (most recent call last):
+  File "/home/runner/work/moda-radar/moda-radar/capsule.py", line 1529, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/moda-radar/moda-radar/capsule.py", line 1431, in main
+    synth(texto, p, args.tts)
+  File "/home/runner/work/moda-radar/moda-radar/capsule.py", line 643, in synth
+    synth_edge(text, path)
+  File "/home/runner/work/moda-radar/moda-radar/capsule.py", line 631, in synth_edge
+    asyncio.run(_go())
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/work/moda-radar/moda-radar/capsule.py", line 629, in _go
+    await comm.save(str(path))
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/edge_tts/communicate.py", line 436, in save
+    async for message in self.stream():
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/edge_tts/communicate.py", line 405, in stream
+    async for message in self.__stream():
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/edge_tts/communicate.py", line 367, in __stream
+    check_response(
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/edge_tts/communicate.py", line 62, in check_response
+    raise IncompleteAudio(
+edge_tts.exceptions.IncompleteAudio: The service closed the connection before it finished sending the audio, so the audio is truncated (close code 1006, received: turn.start, response). See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md

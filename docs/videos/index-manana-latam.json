@@ -1,44 +1,37 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "edition": "latam",
- "duration": 69.2,
+ "duration": 58.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Kiabi llega a 40 mercados y la moda urbana se mueve en CDMX",
+ "hook": "Estée Lauder transforma Polanco con su hotel navideño inmersivo",
  "items": [
   {
-   "title": "Kiabi amplía su presencia global",
-   "headline": "Kiabi roza los 40 mercados tras abrir en Suiza, Argentina y Macedonia del Norte en 2026",
-   "source": "Modaes",
-   "link": "https://www.modaes.com/empresas/kiabi-roza-los-40-mercados-tras-abrir-en-suiza-argentina-y-macedonia-del-norte-en-2026",
+   "title": "Pop-up navideño en Polanco",
+   "headline": "Estée Lauder inaugura ‘The Grand Hotel’, su pop-up navideño en Polanco",
+   "source": "Marie Claire MX",
+   "link": "https://marieclaire.com.mx/estee-lauder-the-grand-hotel-polanco-2026/",
    "photo_credit": null
   },
   {
-   "title": "Mármol inspirado en el ballet",
-   "headline": "“El lago de los cisnes\" inspira una colección de mesas de mármol de formas escultóricas",
+   "title": "Venini brilla en Design Miami",
+   "headline": "Design Miami 2026 celebra el potencial artístico y arquitectónico del vidrio",
    "source": "Para Ti",
-   "link": "https://www.parati.com.ar/deco/el-lago-de-los-cisnes-inspira-una-coleccion-de-mesas-de-marmol-de-formas-escultoricas/",
+   "link": "https://www.parati.com.ar/deco/design-miami-2026-celebra-el-potencial-artistico-y-arquitectonico-del-vidrio/",
    "photo_credit": null
   },
   {
-   "title": "Sneakers y food trucks en CDMX",
-   "headline": "Sneakers & Trucks reúne food trucks y moda urbana en Ciudad de México",
-   "source": "Foodtruckya",
-   "link": "https://foodtruckya.com/magazine/eventos/sneakers-trucks-food-trucks-ciudad-de-mexico-2026/",
+   "title": "Britney Spears debuta en joyería",
+   "headline": "Britney Spears lanza su línea de joyería: ¿Cómo es y cuánto cuesta?",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/estilo/2026/12/02/britney-spears-lanza-su-linea-de-joyeria-como-es-y-cuanto-cuesta/",
    "photo_credit": null
   },
   {
-   "title": "Delivery supera a belleza y gimnasios",
-   "headline": "Los mexicanos prefieren pedir comida a domicilio; supera a gimnasios, belleza y venta de boletos",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/los-mexicanos-prefieren-pedir-comida-a-domicilio-supera-a-gimnasios-belleza-y-venta-de-boletos/",
-   "photo_credit": null
-  },
-  {
-   "title": "Moda circular cierra feria en Ibagué",
-   "headline": "“Pasarela Valientes” de la Secretaría de la Mujer del Tolima cerró feria de moda en Ibagué",
-   "source": "El Cronista",
-   "link": "https://elcronista.co/historias/pasarela-valientes-de-la-secretaria-de-la-mujer-del-tolima-cerro-feria-de-moda-en-ibague",
-   "photo_credit": null
+   "title": "Rentabilidades de HITS.JK",
+   "headline": "Gráfico de rentabilidades estacionales de PT Humpuss Intermoda Transportasi Tbk. (HITS.JK)",
+   "source": "Yahoo",
+   "link": "https://es.finance.yahoo.com/quote/HITS.JK/seasonality/",
+   "photo_credit": "Foto: BarbieFantasies · CC BY 2.0"
   }
  ]
 }
