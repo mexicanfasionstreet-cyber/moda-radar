@@ -1,37 +1,44 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "edition": "latam",
- "duration": 53.2,
+ "duration": 76.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "Muere Michael Caine y Adidas cambia sus ventas en México",
+ "hook": "Chanel deslumbra en Roma y El Palacio de Hierro lanza regalos navideños",
  "items": [
   {
-   "title": "Muere Michael Caine a los 93",
-   "headline": "Sir Michael Caine fallece a los 93 años junto a su esposa Shakira, sus hijos y sus nietos",
+   "title": "Chanel brilla en Roma",
+   "headline": "Así se vio la primera fila del desfile Métiers d'Art 2027 de Chanel en Roma",
    "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/sir-michael-caine-fallece-a-los-93-anos",
+   "link": "https://www.vogue.mx/galeria/desfile-metiers-dart-2027-chanel-primera-fila",
    "photo_credit": null
   },
   {
-   "title": "Ropa Adidas crece 19 por ciento",
-   "headline": "Mientras las ventas de ropa Adidas crecen, el negocio de tenis se estanca: así cambian las preferencias de consumo",
+   "title": "Regalos de lujo en Palacio",
+   "headline": "El Palacio de Hierro regala botellas de champagne Moët & Chandon Impérial, tequila Volcán X.A o Dom Pérignon Vintage 2017, del 3 al 24 de diciembre 2026",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-las-ventas-de-ropa-adidas-crecen-el-negocio-de-tenis-se-estanca-asi-cambian-las-preferencias-de-consumo/",
+   "link": "https://www.merca20.com/el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026/",
    "photo_credit": null
   },
   {
-   "title": "Puma apuesta por la nostalgia",
-   "headline": "Mientras KFC mantiene a Las Chicas Superpoderosas en sus paquetes, Puma apuesta por una colección de ropa y accesorios que despierta nostalgia",
+   "title": "Longines presenta reloj de titanio",
+   "headline": "Longines Conquest Chrono Ski Edition 2027: El reloj deportivo de titanio que pesa solo 104 gramos y es edición limitada",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/reloj-longines-conquest-chrono-ski-edition-2027-l38371229-precio-disponibilidad-02-12-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Crocs lidera en TikTok Shop",
+   "headline": "Crocs becomes the number one footwear brand on TikTok Shop in four countries as it leans into social commerce",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-kfc-mantiene-a-las-chicas-superpoderosas-en-sus-paquetes-puma-apuesta-por-una-coleccion-de-ropa-y-accesorios-que-despierta-nostalgia/",
+   "link": "https://www.merca20.com/crocs-becomes-the-number-one-footwear-brand-on-tiktok-shop-in-four-countries-as-it-leans-into-social-commerce/",
    "photo_credit": null
   },
   {
-   "title": "Bazar navideño en CDMX",
-   "headline": "El bazar de CDMX donde encontrarás tu regalo perfecto de Navidad: hay ropa, joyería, perfumes y más a buenos precios",
-   "source": "Radio Fórmula",
-   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-de-cdmx-donde-encontraras-tu-regalo-perfecto-de-navidad-hay-ropa-joyeria-perfumes-y-mas-a-buenos-precios-20261201-0011.html",
-   "photo_credit": "Foto: archer10 (Dennis) · CC BY-SA 2.0"
+   "title": "El Cuerpo tendrá temporada 2",
+   "headline": "El Cuerpo: todo lo que sabemos de la temporada 2 de la serie \"satánica\" que arrasó en Netflix",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/el-cuerpo-temporada-2-cuando-se-estrena-de-que-se-trata-reparto",
+   "photo_credit": null
   }
  ]
 }
