@@ -1,37 +1,44 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "edition": "latam",
- "duration": 58.0,
+ "duration": 64.9,
  "script_source": "IA (deepseek-chat)",
- "hook": "Estée Lauder transforma Polanco con su hotel navideño inmersivo",
+ "hook": "Guatemala Fashion Week marca tendencias y los charms transforman accesorios",
  "items": [
   {
-   "title": "Pop-up navideño en Polanco",
-   "headline": "Estée Lauder inaugura ‘The Grand Hotel’, su pop-up navideño en Polanco",
-   "source": "Marie Claire MX",
-   "link": "https://marieclaire.com.mx/estee-lauder-the-grand-hotel-polanco-2026/",
+   "title": "Tendencias audaces en Guatemala",
+   "headline": "Las principales tendencias en Guatemala Fashion Week 2026",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/las-principales-tendencias-en-guatemala-fashion-week-2026",
    "photo_credit": null
   },
   {
-   "title": "Venini brilla en Design Miami",
-   "headline": "Design Miami 2026 celebra el potencial artístico y arquitectónico del vidrio",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/deco/design-miami-2026-celebra-el-potencial-artistico-y-arquitectonico-del-vidrio/",
+   "title": "Charms: negocio en auge",
+   "headline": "El negocio de los charms: cómo La Gotita y otras marcas aprovechan la tendencia que revolucionó los accesorios de moda",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/negocio-charms-la-gotita-accesorios-moda-marketing/",
    "photo_credit": null
   },
   {
-   "title": "Britney Spears debuta en joyería",
-   "headline": "Britney Spears lanza su línea de joyería: ¿Cómo es y cuánto cuesta?",
-   "source": "El Financiero",
-   "link": "https://www.elfinanciero.com.mx/estilo/2026/12/02/britney-spears-lanza-su-linea-de-joyeria-como-es-y-cuanto-cuesta/",
+   "title": "Donan ropa por una causa",
+   "headline": "Fundación Proart invita a donar ropa para el Bazar Vintange",
+   "source": "Al Diálogo",
+   "link": "https://aldialogo.mx/fundacion-proart-invita-a-donar-ropa-para-el-bazar-vintange/",
    "photo_credit": null
   },
   {
-   "title": "Rentabilidades de HITS.JK",
-   "headline": "Gráfico de rentabilidades estacionales de PT Humpuss Intermoda Transportasi Tbk. (HITS.JK)",
-   "source": "Yahoo",
-   "link": "https://es.finance.yahoo.com/quote/HITS.JK/seasonality/",
-   "photo_credit": "Foto: BarbieFantasies · CC BY 2.0"
+   "title": "Ulta Beauty apuesta por la NFL",
+   "headline": "Mientras la NFL amplía su público femenino, Ulta Beauty encuentra en el futbol americano un nuevo territorio de marketing",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/ulta-beauty-nfl-marketing-deportivo-super-bowl-2027/",
+   "photo_credit": null
+  },
+  {
+   "title": "Navidad práctica en 2026",
+   "headline": "Practical gifts are taking center stage at Christmas: money and gift cards are competing with toys, perfumes, and tech products",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/practical-gifts-are-taking-center-stage-at-christmas-money-and-gift-cards-are-competing-with-toys-perfumes-and-tech-products/",
+   "photo_credit": null
   }
  ]
 }

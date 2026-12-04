@@ -1,43 +1,43 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "edition": "general",
- "duration": 68.9,
+ "duration": 71.1,
  "script_source": "IA (deepseek-chat)",
- "hook": "Luxottica compra un histórico fabricante italiano y Burberry renueva tienda en São Paulo",
+ "hook": "SportsShoes.com bate récord de ingresos mientras el retail británico sigue en caída",
  "items": [
   {
-   "title": "Luxottica compra Mazzuchelli 1849",
-   "headline": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059/",
+   "title": "SportsShoes.com logra ingresos récord",
+   "headline": "SportsShoes.com reports record revenue of £101 million as EBITDA rises 16%",
+   "source": "The Industry",
+   "link": "https://www.theindustry.fashion/sportsshoes-com-reports-record-revenue-of-101-million-as-ebitda-rises-16/",
    "photo_credit": null
   },
   {
-   "title": "Burberry renueva tienda en São Paulo",
-   "headline": "Burberry Unveils Refurbished Store at São Paulo’s JK Iguatemi",
+   "title": "Trazabilidad del algodón Supima crece",
+   "headline": "Supima’s Cotton Traceability Network Nearly Doubles",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/burberry-refurbished-store-sao-paulo-jk-iguatemi-scherbis-1239475022/",
+   "link": "https://wwd.com/sourcing-journal/industry-news/supima-aqre-cotton-traceability-authentication-licensees-1239479397/",
    "photo_credit": null
   },
   {
-   "title": "El lujo despide a Warren Buffett",
-   "headline": "French Luxury Titans Pay Tribute to Warren Buffett",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/financial/bernard-arnault-warren-buffet-tribute-1239474865/",
+   "title": "Caída del 4% en footfall británico",
+   "headline": "UK retail footfall falls 4% in November as Black Friday fails to lift visits",
+   "source": "The Industry",
+   "link": "https://www.theindustry.fashion/uk-retail-footfall-falls-4-in-november-as-black-friday-fails-to-lift-visits/",
    "photo_credit": null
   },
   {
-   "title": "Kate Middleton y sus zafiros reales",
-   "headline": "Kate Middleton’s Night at Windsor Castle Included Sapphire Earrings With Generations of Royal History",
+   "title": "Sanciones a MSC y ZIM",
+   "headline": "MSC, ZIM Face FMC Penalties Over Unfiled Vessel-Sharing Agreement",
    "source": "WWD",
-   "link": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-queen-mother-sapphire-earrings-jenny-packham-1239475032/",
+   "link": "https://wwd.com/sourcing-journal/logistics/fmc-msc-zim-order-vessel-sharing-alliance-cooperation-agreement-1239479688/",
    "photo_credit": null
   },
   {
-   "title": "Vacation y Club Med lanzan cápsula",
-   "headline": "Sunscreen Brand Vacation and Club Med Team Up for Leisurewear Capsule Collection",
+   "title": "Jing Boran, nuevo embajador",
+   "headline": "EXCLUSIVE: Bottega Veneta Names Jing Boran as New Brand Ambassador",
    "source": "WWD",
-   "link": "https://wwd.com/pop-culture/new-fashion-releases/vacation-sunscreen-club-med-leisurewear-capsule-collection-1239474303/",
+   "link": "https://wwd.com/fashion-news/fashion-scoops/bottega-veneta-jing-boran-brand-ambassador-chinese-actor-1239479028/",
    "photo_credit": null
   }
  ]
