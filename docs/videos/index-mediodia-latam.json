@@ -1,44 +1,44 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "edition": "latam",
- "duration": 70.2,
+ "duration": 70.7,
  "script_source": "IA (deepseek-chat)",
- "hook": "Diciembre reactiva las ventas de moda en México y llega Coolway",
+ "hook": "Diseño latinoamericano brilla en Washington y la moda mexicana celebra en el bosque",
  "items": [
   {
-   "title": "Palacio de Hierro reactiva ventas",
-   "headline": "Mientras Suburbia y Liverpool preparan últimas ventas especiales de 2026, El Palacio de Hierro ofrecerá puntos triples y obsequios hasta Navidad",
+   "title": "Talento latino en Washington",
+   "headline": "El diseño latinoamericano se hace presente en la cuarta edición de Global Couture U.S.",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/diseno-latinoamericano-en-la-cuarta-edicion-de-global-couture-us",
+   "photo_credit": null
+  },
+  {
+   "title": "Boda de ensueño con diseño mexicano",
+   "headline": "Celebraron su boda en medio de un bosque encantado, usando un vestido de diseñador mexicano",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/galeria/boda-de-camila-canales-villarreal-y-walter-percy-chrysler-ii-en-ciudad-de-mexico",
+   "photo_credit": null
+  },
+  {
+   "title": "Nike calzado cae ropa sube",
+   "headline": "While Nike’s footwear business declines, its apparel business is growing: these are the products, regions, and channels that explain its 2026 results",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-suburbia-y-liverpool-preparan-ultimas-ventas-especiales-de-2026-el-palacio-de-hierro-ofrecera-puntos-triples-y-obsequios-hasta-navidad/",
+   "link": "https://www.merca20.com/while-nikes-footwear-business-declines-its-apparel-business-is-growing-these-are-the-products-regions-and-channels-that-explain-its-2026-results/",
    "photo_credit": null
   },
   {
-   "title": "El costo de estrenar cada semana",
-   "headline": "De la moda rápida a la moda barata: el precio de estrenar cada semana",
-   "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/opinion/moda-rapida-moda-barata-precio-estrenar-semana-20261202-846966.html",
+   "title": "TIPAT contra triangulación textil",
+   "headline": "Ebrard aseguró que el nuevo grupo de trabajo aprobado en el TIPAT servirá para frenar la triangulación ilegal de mercancías que ya golpea hasta en 30 % a la industria textil mexicana y amenaza 200 mil empleos",
+   "source": "El Imparcial",
+   "link": "https://www.elimparcial.com/dinero/2026/11/30/ebrard-aseguro-que-el-nuevo-grupo-de-trabajo-aprobado-en-el-tipat-servira-para-frenar-la-triangulacion-ilegal-de-mercancias-que-ya-golpea-hasta-en-30-a-la-industria-textil-mexicana-y-amenaza-200-mil-empleos/",
    "photo_credit": null
   },
   {
-   "title": "Hublot y Koons pieza única",
-   "headline": "Hublot MP-14 Origin High Jewellery: El insólito reloj de Jeff Koons con 525 piedras preciosas del que solo existe un ejemplar",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-hublot-mp-14-origin-high-jewellery-by-jeff-koons-914vj0100vx9941-precio-disponibilidad-02-12-2026",
+   "title": "Zendaya y la moda como marketing",
+   "headline": "Zendaya convierte la alfombra roja de Dune 3 en una estrategia de marketing, así utiliza la moda para promocionar sus películas",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/zendaya-convierte-la-alfombra-roja-de-dune-3-en-una-estrategia-de-marketing-asi-utiliza-la-moda-para-promocionar-sus-peliculas/",
    "photo_credit": null
-  },
-  {
-   "title": "Sneakers mexicanos al desamor",
-   "headline": "Sala de Despecho x Panam: Los sneakers mexicanos que nacieron para cantar al desamor",
-   "source": "El Informador",
-   "link": "https://www.informador.mx/gentebien/Sociales-Sala-de-Despecho-x-Panam-los-sneakers-mexicanos-que-nacieron-para-cantar-al-desamor-20261202-0068.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Coolway llega a México",
-   "headline": "Llega a México la marca española de sneakers Coolway; proyecta vender 15 mil pares en su primer año",
-   "source": "El Sol de México",
-   "link": "https://oem.com.mx/la-prensa/tendencias/llega-a-mexico-la-marca-espanola-de-sneakers-coolway-proyecta-vender-15-mil-pares-en-su-primer-ano-33409209",
-   "photo_credit": "Foto: Mark Morgan Trinidad A · CC BY 2.0"
   }
  ]
 }
