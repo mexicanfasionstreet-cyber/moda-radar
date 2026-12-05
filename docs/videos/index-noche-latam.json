@@ -1,43 +1,36 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "edition": "latam",
- "duration": 74.8,
+ "duration": 52.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda con propósito, SHEIN en la BMV y relojes únicos marcan el día",
+ "hook": "Kering nombra nueva directora creativa en Alexander McQueen",
  "items": [
   {
-   "title": "RD Fashion Week 2026",
-   "headline": "RD Fashion Week 2026, mucho más que moda",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/rd-fashion-week-2026-asi-se-vivio",
+   "title": "Nueva directora creativa en McQueen",
+   "headline": "Virginia Burlina es la nueva directora creativa de Alexander McQueen: quién es la diseñadora que estará al frente de la maison británica",
+   "source": "Para Ti",
+   "link": "https://www.parati.com.ar/moda/virginia-burlina-es-la-nueva-directora-creativa-de-alexander-mcqueen-quien-es-la-disenadora-que-estara-al-frente-de-la-maison-britanica/",
    "photo_credit": null
   },
   {
-   "title": "SHEIN llega a la BMV",
-   "headline": "SHEIN llega al Mercado Global de la Bolsa Mexicana de Valores, así podrás invertir en la empresa de moda desde México",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/shein-llega-al-mercado-global-de-la-bolsa-mexicana-de-valores-asi-podras-invertir-en-la-empresa-de-moda-desde-mexico/",
+   "title": "Juicio oral por pasarela en Santander",
+   "headline": "La juez que instruye la causa en la que murieron seis jóvenes, una de ellas de Guadalajara, al hundirse la pasarela de madera por la que cruzaban para salvar un acantilado en Santander, abre juicio oral contra seis imputados por homicidio imprudente",
+   "source": "El Heraldo del Henares",
+   "link": "https://www.elheraldodelhenares.com/guadalajara/la-juez-que-instruye-la-causa-en-la-que-murieron-seis-jovenes-una-de-ellas-de-guadalajara-al-hundirse-la-pasarela-de-madera-por-la-cruzaban-para-salvar-un-acantilado-en-santander-abre-juicio-oral-co/",
+   "photo_credit": "Foto: Wonderlane · CC BY 2.0"
+  },
+  {
+   "title": "Convocatoria para Moda Circular",
+   "headline": "Abren la convocatoria para participar de la Feria de Moda Circular | 1 de diciembre de 2026",
+   "source": "Hoy Día Córdoba",
+   "link": "https://hoydia.com.ar/ambiente/abren-convocatoria-participar-feria-moda-circular/",
    "photo_credit": null
   },
   {
-   "title": "Reloj único Vacheron Constantin",
-   "headline": "Vacheron Constantin Les Cabinotiers Grand Complication Acanthus Leaves: El reloj de lujo irrepetible con 2 esferas",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves-9700c000g204c-precio-disponibilidad-03-12-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Breguet y el Año Chino",
-   "headline": "Breguet Classique 7155: el reloj de lujo con esfera de jade, nácar y oro que celebra el Año Nuevo Chino 2027",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-breguet-classique-7155-chinese-new-year-2027-7155bh/55/996-03-12-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Zendaya y su estrategia de moda",
-   "headline": "Zendaya Turns the Dune 3 Red Carpet Into a Marketing Tool, How She Uses Fashion to Promote Her Movies",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/zendaya-turns-the-dune-3-red-carpet-into-a-marketing-tool-how-she-uses-fashion-to-promote-her-movies/",
+   "title": "El look de novia de Nishimoto",
+   "headline": "Así fue el look de novia de Débora Nishimoto para su boda con Esteban Lamothe: llevó un glamoroso diseño de satén y encaje",
+   "source": "Para Ti",
+   "link": "https://www.parati.com.ar/moda/asi-fue-el-look-de-novia-de-debora-nishimoto-para-su-boda-con-esteban-lamothe-llevo-un-glamoroso-diseno-de-saten-y-encaje/",
    "photo_credit": null
   }
  ]
