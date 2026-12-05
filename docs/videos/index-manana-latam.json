@@ -1,44 +1,30 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "edition": "latam",
- "duration": 64.9,
+ "duration": 47.8,
  "script_source": "IA (deepseek-chat)",
- "hook": "Guatemala Fashion Week marca tendencias y los charms transforman accesorios",
+ "hook": "Adidas vende más ropa, Crocs apuesta al anime y CDMX ofrece regalos navideños",
  "items": [
   {
-   "title": "Tendencias audaces en Guatemala",
-   "headline": "Las principales tendencias en Guatemala Fashion Week 2026",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/las-principales-tendencias-en-guatemala-fashion-week-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Charms: negocio en auge",
-   "headline": "El negocio de los charms: cómo La Gotita y otras marcas aprovechan la tendencia que revolucionó los accesorios de moda",
+   "title": "Adidas crece en ropa, no en tenis",
+   "headline": "Mientras las ventas de ropa Adidas crecen, el negocio de tenis se estanca: así cambian las preferencias de consumo",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/negocio-charms-la-gotita-accesorios-moda-marketing/",
+   "link": "https://www.merca20.com/mientras-las-ventas-de-ropa-adidas-crecen-el-negocio-de-tenis-se-estanca-asi-cambian-las-preferencias-de-consumo/",
    "photo_credit": null
   },
   {
-   "title": "Donan ropa por una causa",
-   "headline": "Fundación Proart invita a donar ropa para el Bazar Vintange",
-   "source": "Al Diálogo",
-   "link": "https://aldialogo.mx/fundacion-proart-invita-a-donar-ropa-para-el-bazar-vintange/",
-   "photo_credit": null
-  },
-  {
-   "title": "Ulta Beauty apuesta por la NFL",
-   "headline": "Mientras la NFL amplía su público femenino, Ulta Beauty encuentra en el futbol americano un nuevo territorio de marketing",
+   "title": "Crocs se une a Yu-Gi-Oh!",
+   "headline": "Crocs transformed Yu-Gi-Oh! into a collection of exclusive footwear and cards to win over anime fans",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/ulta-beauty-nfl-marketing-deportivo-super-bowl-2027/",
+   "link": "https://www.merca20.com/crocs-transformed-yu-gi-oh-into-a-collection-of-exclusive-footwear-and-cards-to-win-over-anime-fans/",
    "photo_credit": null
   },
   {
-   "title": "Navidad práctica en 2026",
-   "headline": "Practical gifts are taking center stage at Christmas: money and gift cards are competing with toys, perfumes, and tech products",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/practical-gifts-are-taking-center-stage-at-christmas-money-and-gift-cards-are-competing-with-toys-perfumes-and-tech-products/",
-   "photo_credit": null
+   "title": "Bazar navideño en CDMX",
+   "headline": "El bazar de CDMX donde encontrarás tu regalo perfecto de Navidad: hay ropa, joyería, perfumes y más a buenos precios",
+   "source": "Radio Fórmula",
+   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-de-cdmx-donde-encontraras-tu-regalo-perfecto-de-navidad-hay-ropa-joyeria-perfumes-y-mas-a-buenos-precios-20261201-0011.html",
+   "photo_credit": "Foto: archer10 (Dennis) · CC BY-SA 2.0"
   }
  ]
 }
