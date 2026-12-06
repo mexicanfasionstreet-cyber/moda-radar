@@ -1,12 +1,117 @@
 {
- "generated": "2026-12-05T19:48:46.050163Z",
+ "generated": "2026-12-06T02:02:15.861165Z",
  "days": 4,
- "count": 154,
+ "count": 151,
  "sources_ok": 57,
  "sources_failed": [
   "Hypebeast"
  ],
  "items": [
+  {
+   "title": "En defensa del controversial look sin pantalones de Sabrina Carpenter en el desfile Pre-Fall 2027 de Dior",
+   "link": "https://www.vogue.mx/articulo/sabrina-carpenter-look-sin-pantalones-desfile-dior-pre-fall-2027",
+   "excerpt": "Sabrina Carpenter asistió al desfile de Dior Pre-Fall 2027 luciendo un look sin pantalones, medias de red y sandalias thong, una combinación que dividió opiniones.",
+   "image": "https://media.vogue.mx/photos/6b14bda5d4e1209051132564/master/pass/sabrina-carpenter-dior-pre-fall-2027-look.jpg",
+   "published": "2026-12-06T02:00:55Z",
+   "source": "Vogue MX",
+   "source_name": "Vogue México",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "",
+   "also": [],
+   "id": "c3f15f07a330",
+   "score": 7.8
+  },
+  {
+   "title": "Sala Mayo realiza una feria de moda circular con prendas intervenidas y diseño de autor",
+   "link": "https://www.elonce.com/parana/sala-mayo-realiza-una-feria-de-moda-circular-con-prendas-intervenidas-y-diseno-de-autor.htm",
+   "excerpt": "La propuesta se desarrolla con una edición especial de Navidad que reúne emprendimientos de indumentaria, accesorios y diseños artesanales.",
+   "image": "https://elonce-media.elonce.com/fotos/2026/12/05/m_1796514731_25143.webp",
+   "published": "2026-12-05T23:49:39Z",
+   "source": "Ferias",
+   "source_name": "Intermoda y ferias",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 3.4,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "Elonce.com",
+   "also": [],
+   "id": "fbfaebbd86d3",
+   "score": 7.58
+  },
+  {
+   "title": "Hilary Duff and Husband Matthew Koma Coordinate in Timelessly Chic Styles at Variety’s Hitmaker Brunch",
+   "link": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-matthew-koma-timeless-styles-hitmaker-brunch-1239482663/",
+   "excerpt": "The Disney channel star wore a classic black dress while her husband dressed in a button-down shirt and dress pants.",
+   "image": "",
+   "published": "2026-12-05T22:09:49Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "68f90246f360",
+   "score": 8.75
+  },
+  {
+   "title": "KATSEYE’s Lara Raj and Megan Skiendiel Wear Ornate Rahul Mishra Gowns to Variety’s Hitmaker Brunch",
+   "link": "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656/",
+   "excerpt": "The bandmates looked like walking sculptures in intricately beaded gowns from the Rahul Mishra Fall 2026 Couture collection.",
+   "image": "",
+   "published": "2026-12-05T21:57:55Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "",
+   "also": [],
+   "id": "7ccfb883fbf4",
+   "score": 8.65
+  },
+  {
+   "title": "Olivia Rodrigo Rocks Lace-Up Frye and Co Boots While Performing at 2026 iHeart Jingle Ball in Los Angeles",
+   "link": "https://wwd.com/footwear-news/shoe-trends/olivia-rodrigo-frye-and-co-boots-2026-iheart-jingle-ball-1239482641/",
+   "excerpt": "Performing her single “take me home (4 christmas),” Rodrigo paired a vintage Chanel mini-dress with knee-high boots.",
+   "image": "",
+   "published": "2026-12-05T20:02:12Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "calzado"
+   ],
+   "via": "",
+   "also": [],
+   "id": "204cfcc89d2b",
+   "score": 7.95
+  },
   {
    "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
    "link": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632/",
@@ -26,7 +131,7 @@
    "via": "",
    "also": [],
    "id": "e50eb35921eb",
-   "score": 8.75
+   "score": 8.15
   },
   {
    "title": "Ines de Ramon Shimmers in Aquazzura Sugar Pumps Alongside Boyfriend Brad Pitt at ‘The Further Mis-Adventures of Cliff Booth’ Paris Premiere",
@@ -47,7 +152,7 @@
    "via": "",
    "also": [],
    "id": "1302e592f66c",
-   "score": 8.4
+   "score": 7.8
   },
   {
    "title": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
@@ -68,7 +173,7 @@
    "via": "",
    "also": [],
    "id": "cebee0f0873c",
-   "score": 9.35
+   "score": 8.75
   },
   {
    "title": "Kylie Jenner Wears a Second-Skin Lingerie Catsuit for Her Khy Pop-Up",
@@ -89,7 +194,7 @@
    "via": "",
    "also": [],
    "id": "5501404d0a37",
-   "score": 7.58
+   "score": 6.98
   },
   {
    "title": "Vogue China Editor Under Fire Over Internship Request Mishandling",
@@ -110,7 +215,7 @@
    "via": "",
    "also": [],
    "id": "466f5011000b",
-   "score": 8.75
+   "score": 8.15
   },
   {
    "title": "Los mejores perfumes para hombre según la ocasión: 10 fragancias que vale la pena comprar esta temporada",
@@ -131,7 +236,7 @@
    "via": "",
    "also": [],
    "id": "796f87a1f0c5",
-   "score": 6.84
+   "score": 6.24
   },
   {
    "title": "ICYMI: Pantone's 2027 Color of the Year, Alexander McQueen's New Creative Director & Fashionista's November Editors' Picks",
@@ -278,7 +383,7 @@
    "via": "",
    "also": [],
    "id": "6cb9852147ba",
-   "score": 5.56
+   "score": 5.06
   },
   {
    "title": "Marzoli honours Balasubramanian for 50 years in the textile industry",
@@ -299,28 +404,7 @@
    "via": "",
    "also": [],
    "id": "050349fd92b1",
-   "score": 5.86
-  },
-  {
-   "title": "Harry’s Legendary Piano Bar Gets a Glow Up",
-   "link": "https://wwd.com/eye/lifestyle/harrys-bar-paris-piano-bar-renovation-115-anniversary-1239417456/",
-   "excerpt": "The Parisian cocktail institution’s Piano Bar was revamped by architect Samy Chams for its 115th birthday, with Art Deco details and modern lighting.",
-   "image": "",
-   "published": "2026-12-05T06:01:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "cultura"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3fc4b8161bfd",
-   "score": 7.75
+   "score": 5.36
   },
   {
    "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
@@ -328,11 +412,11 @@
    "excerpt": "Nader took home the Style Influencer of the Year Award at the 40th annual Footwear News Achievement Awards. FN caught up with her on the red carpet.",
    "image": "",
    "published": "2026-12-05T06:00:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
+   "source": "FN",
+   "source_name": "Footwear News",
    "kind": "trade",
    "mirror": false,
-   "weight": 5.0,
+   "weight": 3.8,
    "lang": "en",
    "region": "us",
    "tags": [
@@ -341,28 +425,7 @@
    "via": "",
    "also": [],
    "id": "307297a59e53",
-   "score": 7.8
-  },
-  {
-   "title": "From Farm to Glass: How Bar De Vie Is Rethinking Both Kitchen and Cocktail",
-   "link": "https://wwd.com/eye/lifestyle/paris-de-vie-farm-to-bar-sustainability-innovation-1239420109/",
-   "excerpt": "From overlooked ingredients to ice-free cocktails, the Paris bar and restaurant is challenging conventional ideas about how food and drinks are sourced and created.",
-   "image": "",
-   "published": "2026-12-05T05:01:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "4a27ec528408",
-   "score": 8.15
+   "score": 5.86
   },
   {
    "title": "EU small parcel imports plunge 70% as SHEIN reshapes distribution strategy",
@@ -383,7 +446,7 @@
    "via": "",
    "also": [],
    "id": "dc34109143fa",
-   "score": 6.66
+   "score": 6.16
   },
   {
    "title": "Cotton futures rise on strong export demand and tighter global supplies",
@@ -404,7 +467,7 @@
    "via": "",
    "also": [],
    "id": "aa418ff73d6b",
-   "score": 6.66
+   "score": 6.16
   },
   {
    "title": "The 15 Most Notable Shoes Revealed at The Running Event 2026",
@@ -1013,7 +1076,7 @@
    "via": "",
    "also": [],
    "id": "873b5c1e7afe",
-   "score": 7.29
+   "score": 6.79
   },
   {
    "title": "Weekly Drop Watch: Rixo x Monos, Staud x Eddie Eddie, Augustinus Bader x Moncler Grenoble and More",
@@ -1034,7 +1097,7 @@
    "via": "",
    "also": [],
    "id": "9b251acf36e6",
-   "score": 6.5
+   "score": 6.0
   },
   {
    "title": "KARL MAYER showcases new opportunities for India through warp knitting innovation",
@@ -1055,7 +1118,7 @@
    "via": "",
    "also": [],
    "id": "e1120fd9c104",
-   "score": 4.96
+   "score": 4.46
   },
   {
    "title": "Pantone reveals ‘Aqua Splash’ as 2027 colour of the year",
@@ -1076,7 +1139,7 @@
    "via": "",
    "also": [],
    "id": "b1a39c8bbcd6",
-   "score": 6.69
+   "score": 6.19
   },
   {
    "title": "El negocio de los charms: cómo La Gotita y otras marcas aprovechan la tendencia que revolucionó los accesorios de moda",
@@ -1097,7 +1160,7 @@
    "via": "",
    "also": [],
    "id": "4718ee968e9e",
-   "score": 5.15
+   "score": 4.65
   },
   {
    "title": "An Amazon Shopping Exec on This Year's Biggest Holiday Buying Trends",
@@ -1118,7 +1181,7 @@
    "via": "",
    "also": [],
    "id": "3beb88ce1bdf",
-   "score": 7.4
+   "score": 6.9
   },
   {
    "title": "Zara founder overtakes LVMH CEO Bernard Arnault as Europe’s richest person",
@@ -1139,7 +1202,7 @@
    "via": "",
    "also": [],
    "id": "3f4d2e83bc46",
-   "score": 7.24
+   "score": 6.74
   },
   {
    "title": "Mientras la NFL amplía su público femenino, Ulta Beauty encuentra en el futbol americano un nuevo territorio de marketing",
@@ -1160,7 +1223,7 @@
    "via": "",
    "also": [],
    "id": "ef56a27714a0",
-   "score": 5.15
+   "score": 4.65
   },
   {
    "title": "Never Fully Dressed opens London flagship",
@@ -1181,7 +1244,7 @@
    "via": "",
    "also": [],
    "id": "468ae4f6062a",
-   "score": 7.29
+   "score": 6.79
   },
   {
    "title": "Drapers’ independents’ Christmas windows competition – see the latest entries",
@@ -1202,7 +1265,7 @@
    "via": "",
    "also": [],
    "id": "79098941b2a3",
-   "score": 6.69
+   "score": 6.19
   },
   {
    "title": "Mithridate makes London retail debut with Christmas pop-up in Mayfair",
@@ -1223,7 +1286,7 @@
    "via": "",
    "also": [],
    "id": "befb4c180cea",
-   "score": 7.64
+   "score": 7.14
   },
   {
    "title": "UK retail footfall falls 4% in November as Black Friday fails to lift visits",
@@ -1244,7 +1307,7 @@
    "via": "",
    "also": [],
    "id": "f97f108b6e4a",
-   "score": 7.64
+   "score": 7.14
   },
   {
    "title": "Nokwol set to open third store in a month at Westfield London",
@@ -1265,7 +1328,7 @@
    "via": "",
    "also": [],
    "id": "3f24e353a2cd",
-   "score": 7.64
+   "score": 7.14
   },
   {
    "title": "White Stuff opens first London store in 10 years",
@@ -1286,7 +1349,7 @@
    "via": "",
    "also": [],
    "id": "e13457a3b24b",
-   "score": 7.29
+   "score": 6.79
   },
   {
    "title": "India ITME 2026 opens, showcasing innovation and India's global textile ambitions",
@@ -1307,7 +1370,7 @@
    "via": "",
    "also": [],
    "id": "b14276298adc",
-   "score": 5.96
+   "score": 5.46
   },
   {
    "title": "Pvh, terzo trimestre a 2,27 mld $ (-1%). La società taglia i costi",
@@ -1328,7 +1391,7 @@
    "via": "",
    "also": [],
    "id": "e8e67d336469",
-   "score": 6.45
+   "score": 5.95
   },
   {
    "title": "Editors' Top Reads: News from Paul Smith, Nokwol, The Jacksons and more...",
@@ -1349,7 +1412,7 @@
    "via": "",
    "also": [],
    "id": "0a58a0306e74",
-   "score": 7.04
+   "score": 6.54
   },
   {
    "title": "Vinted, rumors su nuovi finanziamenti: verso una valutazione da 16 mld",
@@ -1370,7 +1433,7 @@
    "via": "",
    "also": [],
    "id": "c6e677ced249",
-   "score": 7.05
+   "score": 6.55
   },
   {
    "title": "Aeffe, al via la gara per Moschino e Alberta Ferretti. Prezzo minimo da 73,6 milioni",
@@ -1391,7 +1454,7 @@
    "via": "",
    "also": [],
    "id": "d627e7a93437",
-   "score": 6.45
+   "score": 5.95
   },
   {
    "title": "SportsShoes.com reports record revenue of £101 million as EBITDA rises 16%",
@@ -1412,7 +1475,7 @@
    "via": "",
    "also": [],
    "id": "44c09695d99e",
-   "score": 7.84
+   "score": 7.34
   },
   {
    "title": "National Textile Day 2026 spotlights Bangladesh's drive for higher-value, tech-driven industry",
@@ -1433,7 +1496,7 @@
    "via": "",
    "also": [],
    "id": "257eed9276c2",
-   "score": 6.16
+   "score": 5.66
   },
   {
    "title": "Vinted targets €16bn valuation in new fundraising",
@@ -1454,7 +1517,7 @@
    "via": "",
    "also": [],
    "id": "90e02b4511a2",
-   "score": 7.49
+   "score": 6.99
   },
   {
    "title": "Montserrat Álvarez, fundadora de Heimat Atlántica: \"Nuestra labor es enseñar a la gente el valor de la artesanía, pero no puedo pretender que todo el mundo se adhiera a eso”",
@@ -2567,7 +2630,7 @@
    "via": "",
    "also": [],
    "id": "e6a44b63c709",
-   "score": 5.55
+   "score": 5.15
   },
   {
    "title": "Hoff recompone su cúpula en producto y digital en pleno pinchazo de las ‘sneakers’",
@@ -2588,7 +2651,7 @@
    "via": "Modaes",
    "also": [],
    "id": "2463a241547a",
-   "score": 6.1
+   "score": 5.7
   },
   {
    "title": "Mientras Suburbia y Liverpool preparan últimas ventas especiales de 2026, El Palacio de Hierro ofrecerá puntos triples y obsequios hasta Navidad",
@@ -2609,7 +2672,7 @@
    "via": "",
    "also": [],
    "id": "d5b350e4a735",
-   "score": 5.75
+   "score": 5.35
   },
   {
    "title": "Crocs becomes the number one footwear brand on TikTok Shop in four countries as it leans into social commerce",
@@ -2630,7 +2693,7 @@
    "via": "",
    "also": [],
    "id": "bac386abb8aa",
-   "score": 4.9
+   "score": 4.5
   },
   {
    "title": "The new rules of beauty discovery, from TikTok to AI",
@@ -2651,7 +2714,7 @@
    "via": "",
    "also": [],
    "id": "15050725a6c4",
-   "score": 5.53
+   "score": 5.13
   },
   {
    "title": "Mega Mega Projects Is Seeking Winter/Spring 2027 PR+Sales and Digital Marketing Interns In New York, NY",
@@ -3114,132 +3177,6 @@
    "also": [],
    "id": "289cd8cb3c9f",
    "score": 6.03
-  },
-  {
-   "title": "El bazar de CDMX donde encontrarás tu regalo perfecto de Navidad: hay ropa, joyería, perfumes y más a buenos precios",
-   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-de-cdmx-donde-encontraras-tu-regalo-perfecto-de-navidad-hay-ropa-joyeria-perfumes-y-mas-a-buenos-precios-20261201-0011.html",
-   "excerpt": "Publicado por Radio Fórmula.",
-   "image": "",
-   "published": "2026-12-01T23:56:00Z",
-   "source": "Bazares",
-   "source_name": "Bazares de diseño",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 2.8,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "diseno"
-   ],
-   "via": "Radio Fórmula",
-   "also": [],
-   "id": "18ee142c42b5",
-   "score": 3.66
-  },
-  {
-   "title": "Lectra: Holiday Season — Five Pricing Challenges Threatening Fashion Brands’ Profitability",
-   "link": "https://www.textileworld.com/textile-world/knitting-apparel/2026/12/lectra-holiday-season-five-pricing-challenges-threatening-fashion-brands-profitability/",
-   "excerpt": "PARIS — December 1, 2026 — With Black Friday and holiday shopping, fashion brands are entering their most strategic sales period in a particularly complex environment. With volatile demand, pressure on margins, and mounting…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2023/12/Lectra-Logo.png",
-   "published": "2026-12-01T21:43:02Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "6c68f19cadaa",
-   "score": 5.74
-  },
-  {
-   "title": "Carnegie Acoustic Solutions Takes Xorel Artform In A New Direction With First Triangular Tiles",
-   "link": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/carnegie-acoustic-solutions-takes-xorel-artform-in-a-new-direction-with-first-triangular-tiles/",
-   "excerpt": "NEW YORK, NY — December 1, 2026 — Carnegie Acoustic Solutions, a division of Carnegie that manufactures iconic, sustainable acoustic design elements, introduces TriCap and TriCap 3D, the first triangular tiles in the Xorel…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/12/Carnegie-Acoustic-Solution-logo.png",
-   "published": "2026-12-01T21:37:07Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "diseno"
-   ],
-   "via": "",
-   "also": [],
-   "id": "65a5da70c2f5",
-   "score": 4.64
-  },
-  {
-   "title": "Dornbirn Global Fiber Congress 2027: Call For Papers",
-   "link": "https://www.textileworld.com/textile-world/fiber-world/2026/12/dornbirn-global-fiber-congress-2027-call-for-papers/",
-   "excerpt": "DORNBIRN, Austria — November 30, 2026 — Dornbirn GFC is inviting researchers, developers and companies from the Fiber industry to submit their presentation proposals for the 66th Dornbirn GFC: 14 – 16 September, Dornbirn…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/12/Dornbirn-GFC-2027_300px.jpg",
-   "published": "2026-12-01T21:24:54Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "92b4ebe3e44a",
-   "score": 4.94
-  },
-  {
-   "title": "MSC Incubator Company Kathedra Awarded $50,000 NC IDEA SEED Grant For Robotics Innovation",
-   "link": "https://www.textileworld.com/textile-world/2026/12/msc-incubator-company-kathedra-awarded-50000-nc-idea-seed-grant-for-robotics-innovation/",
-   "excerpt": "CONOVER, N.C. — December 1, 2026 — The Manufacturing Solutions Center (MSC) at Catawba Valley Community College is pleased to announce that Kathedra, a robotics startup located in the MSC Business Incubator, has been awarded a…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2024/01/MSC-logo.png",
-   "published": "2026-12-01T20:58:16Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "199963b4c554",
-   "score": 4.94
-  },
-  {
-   "title": "Fashion in an Age of Disorder",
-   "link": "https://www.businessoffashion.com/articles/news-analysis/bof-voices-2026-fashion-in-an-age-of-disorder/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-01T20:39:24Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "industria"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "d8eff5b1f33c",
-   "score": 6.4
   }
  ]
 }
