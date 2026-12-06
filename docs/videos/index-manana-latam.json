@@ -1,30 +1,30 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "edition": "latam",
- "duration": 47.8,
+ "duration": 50.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Adidas vende más ropa, Crocs apuesta al anime y CDMX ofrece regalos navideños",
+ "hook": "Tenis, champagne y Crocs marcan la agenda de moda y retail hoy",
  "items": [
   {
-   "title": "Adidas crece en ropa, no en tenis",
-   "headline": "Mientras las ventas de ropa Adidas crecen, el negocio de tenis se estanca: así cambian las preferencias de consumo",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-las-ventas-de-ropa-adidas-crecen-el-negocio-de-tenis-se-estanca-asi-cambian-las-preferencias-de-consumo/",
+   "title": "Los tenis más vendidos de 2026",
+   "headline": "Tenis más vendidos de 2026: Los 15 modelos que marcaron las tendencias del streetwear",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/modelos-de-tenis-mas-vendidos-de-2026",
    "photo_credit": null
   },
   {
-   "title": "Crocs se une a Yu-Gi-Oh!",
-   "headline": "Crocs transformed Yu-Gi-Oh! into a collection of exclusive footwear and cards to win over anime fans",
+   "title": "Palacio de Hierro regala champagne",
+   "headline": "El Palacio de Hierro regala botellas de champagne Moët & Chandon Impérial, tequila Volcán X.A o Dom Pérignon Vintage 2017, del 3 al 24 de diciembre 2026",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/crocs-transformed-yu-gi-oh-into-a-collection-of-exclusive-footwear-and-cards-to-win-over-anime-fans/",
+   "link": "https://www.merca20.com/el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026/",
    "photo_credit": null
   },
   {
-   "title": "Bazar navideño en CDMX",
-   "headline": "El bazar de CDMX donde encontrarás tu regalo perfecto de Navidad: hay ropa, joyería, perfumes y más a buenos precios",
-   "source": "Radio Fórmula",
-   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-de-cdmx-donde-encontraras-tu-regalo-perfecto-de-navidad-hay-ropa-joyeria-perfumes-y-mas-a-buenos-precios-20261201-0011.html",
-   "photo_credit": "Foto: archer10 (Dennis) · CC BY-SA 2.0"
+   "title": "Crocs lidera TikTok Shop",
+   "headline": "Crocs becomes the number one footwear brand on TikTok Shop in four countries as it leans into social commerce",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/crocs-becomes-the-number-one-footwear-brand-on-tiktok-shop-in-four-countries-as-it-leans-into-social-commerce/",
+   "photo_credit": null
   }
  ]
 }
