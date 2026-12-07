@@ -1,43 +1,43 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "edition": "general",
- "duration": 65.6,
+ "duration": 64.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda, negocios y talento marcan la agenda del día",
+ "hook": "Dolce & Gabbana reinventa el abrigo de ópera en la apertura de La Scala",
  "items": [
   {
-   "title": "Duff y Koma coordinan su estilo",
-   "headline": "Hilary Duff and Husband Matthew Koma Coordinate in Timelessly Chic Styles at Variety’s Hitmaker Brunch",
+   "title": "Dolce & Gabbana y la ópera",
+   "headline": "Dolce & Gabbana Reimagine Opera Coats",
    "source": "WWD",
-   "link": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-matthew-koma-timeless-styles-hitmaker-brunch-1239482663/",
+   "link": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-reimagine-opera-coats-la-scala-milan-1239480655/",
    "photo_credit": null
   },
   {
-   "title": "PVH supera expectativas con cautela",
-   "headline": "PVH CEO Stefan Larsson Touts ‘Consumer Flywheel,’ but Adopts ‘Humble’ Sales Outlook",
+   "title": "Delta Galil dona un millón",
+   "headline": "Delta Galil Donates 1 Million New Undergarments To Delivering Good",
+   "source": "Textile World",
+   "link": "https://www.textileworld.com/textile-world/2026/12/delta-galil-donates-1-million-new-undergarments-to-delivering-good/",
+   "photo_credit": "Foto: Naomi King · CC BY 2.0"
+  },
+  {
+   "title": "Colman Domingo rey del estilo",
+   "headline": "Colman Domingo Is King of the Red Carpet",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/financial/pvh-2026-q3-earnings-stefan-larsson-calvin-tommy-1239475292/",
+   "link": "https://wwd.com/fashion-news/fashion-features/colman-domingo-king-of-the-red-carpet-1239424876/",
    "photo_credit": null
   },
   {
-   "title": "KATSEYE brilla con Rahul Mishra",
-   "headline": "KATSEYE’s Lara Raj and Megan Skiendiel Wear Ornate Rahul Mishra Gowns to Variety’s Hitmaker Brunch",
+   "title": "Nike Air Max y Tekken",
+   "headline": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations",
    "source": "WWD",
-   "link": "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656/",
+   "link": "https://wwd.com/footwear-news/sneaker-news/tekken-nike-air-max-1-low-poly-king-pe-release-date-iw1290-001-iw1296-900-1239482883/",
    "photo_credit": null
   },
   {
-   "title": "Tiendas independientes brillan en Londres",
-   "headline": "The Best Independent Fashion & Lifestyle Stores In London",
-   "source": "Vogue UK",
-   "link": "https://www.vogue.co.uk/article/independent-london-fashion-stores",
-   "photo_credit": null
-  },
-  {
-   "title": "Moda circular llega a Sala Mayo",
-   "headline": "Sala Mayo realiza una feria de moda circular con prendas intervenidas y diseño de autor",
-   "source": "Elonce.com",
-   "link": "https://www.elonce.com/parana/sala-mayo-realiza-una-feria-de-moda-circular-con-prendas-intervenidas-y-diseno-de-autor.htm",
+   "title": "Uñas festivas de Marc Jacobs",
+   "headline": "Marc Jacobs’ Nail Artist Yulenny Garcia Creates a Custom Set Just in Time for the Holidays",
+   "source": "WWD",
+   "link": "https://wwd.com/beauty-industry-news/beauty-features/holiday-nails-marc-jacobs-artist-yulenny-garcia-1239419459/",
    "photo_credit": null
   }
  ]

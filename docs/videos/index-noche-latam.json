@@ -1,37 +1,30 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "edition": "latam",
- "duration": 64.6,
+ "duration": 46.4,
  "script_source": "IA (deepseek-chat)",
- "hook": "Sabrina Carpenter divide opiniones en Dior y El Palacio de Hierro lanza ofertas navideñas",
+ "hook": "Colores de temporada, belleza navideña y joyería de Britney Spears",
  "items": [
   {
-   "title": "Sabrina Carpenter sin pantalones en Dior",
-   "headline": "En defensa del controversial look sin pantalones de Sabrina Carpenter en el desfile Pre-Fall 2027 de Dior",
+   "title": "Colores de blusas en tendencia",
+   "headline": "5 colores de blusas que están de moda en Otoño-Invierno 2026 (según las pasarelas)",
    "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/sabrina-carpenter-look-sin-pantalones-desfile-dior-pre-fall-2027",
+   "link": "https://www.vogue.mx/articulo/colores-de-blusas-que-estan-de-moda-este-otono-invierno-2026-segun-pasarelas",
    "photo_credit": null
   },
   {
-   "title": "Palacio de Hierro 12 meses sin intereses",
-   "headline": "El Palacio de Hierro ofrecerá hasta 12 meses sin intereses con BBVA, Banamex, HSBC, Santander, Nu y más hasta el 24 de diciembre de 2026",
+   "title": "Estée Lauder en Polanco",
+   "headline": "Estée Lauder inaugura ‘The Grand Hotel’, su pop-up navideño en Polanco",
+   "source": "Marie Claire MX",
+   "link": "https://marieclaire.com.mx/estee-lauder-the-grand-hotel-polanco-2026/",
+   "photo_credit": null
+  },
+  {
+   "title": "Britney lanza joyería B Tiny",
+   "headline": "Britney Spears apuesta por el branding personal con el lanzamiento de su propia marca de joyería y se llama B Tiny",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/el-palacio-de-hierro-ofrecera-hasta-12-meses-sin-intereses-con-bbva-banamex-hsbc-santander-nu-y-mas-hasta-el-24-de-diciembre-de-2026/",
-   "photo_credit": null
-  },
-  {
-   "title": "Sneakers mexicanos para el desamor",
-   "headline": "Sala de Despecho x Panam: Los sneakers mexicanos que nacieron para cantar al desamor",
-   "source": "El Informador",
-   "link": "https://www.informador.mx/gentebien/Sociales-Sala-de-Despecho-x-Panam-los-sneakers-mexicanos-que-nacieron-para-cantar-al-desamor-20261202-0068.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Coolway llega a México",
-   "headline": "Llega a México la marca española de sneakers Coolway; proyecta vender 15 mil pares en su primer año",
-   "source": "El Sol de México",
-   "link": "https://oem.com.mx/la-prensa/tendencias/llega-a-mexico-la-marca-espanola-de-sneakers-coolway-proyecta-vender-15-mil-pares-en-su-primer-ano-33409209",
-   "photo_credit": "Foto: Mark Morgan Trinidad A · CC BY 2.0"
+   "link": "https://www.merca20.com/britney-spears-apuesta-por-el-branding-personal-con-el-lanzamiento-de-su-propia-marca-de-joyeria-y-se-llama-b-tiny/",
+   "photo_credit": "Foto: Gnilenkov Aleksey · CC BY 2.0"
   }
  ]
 }
