@@ -1,29 +1,29 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "edition": "latam",
- "duration": 50.0,
+ "duration": 49.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "Tenis, champagne y Crocs marcan la agenda de moda y retail hoy",
+ "hook": "Guanajuato exporta más moda, Zendaya mercadea con estilo y SHEIN llega a la BMV",
  "items": [
   {
-   "title": "Los tenis más vendidos de 2026",
-   "headline": "Tenis más vendidos de 2026: Los 15 modelos que marcaron las tendencias del streetwear",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/modelos-de-tenis-mas-vendidos-de-2026",
+   "title": "Guanajuato crece 19.3% en exportaciones",
+   "headline": "Exportaciones de la industria de la moda de Guanajuato crecen 19.3% en el primer semestre de 2026",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/estados/exportaciones-industria-moda-guanajuato-crecen-19-3-primer-semestre-20261206-847590.html",
    "photo_credit": null
   },
   {
-   "title": "Palacio de Hierro regala champagne",
-   "headline": "El Palacio de Hierro regala botellas de champagne Moët & Chandon Impérial, tequila Volcán X.A o Dom Pérignon Vintage 2017, del 3 al 24 de diciembre 2026",
+   "title": "Zendaya usa la moda para promocionar",
+   "headline": "Zendaya Turns the Dune 3 Red Carpet Into a Marketing Tool, How She Uses Fashion to Promote Her Movies",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/el-palacio-de-hierro-regala-botellas-de-champagne-moet-chandon-imperial-tequila-volcan-x-a-o-dom-perignon-vintage-2017-del-3-al-24-de-diciembre-2026/",
+   "link": "https://www.merca20.com/zendaya-turns-the-dune-3-red-carpet-into-a-marketing-tool-how-she-uses-fashion-to-promote-her-movies/",
    "photo_credit": null
   },
   {
-   "title": "Crocs lidera TikTok Shop",
-   "headline": "Crocs becomes the number one footwear brand on TikTok Shop in four countries as it leans into social commerce",
+   "title": "SHEIN llega a la Bolsa Mexicana",
+   "headline": "SHEIN llega al Mercado Global de la Bolsa Mexicana de Valores, así podrás invertir en la empresa de moda desde México",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/crocs-becomes-the-number-one-footwear-brand-on-tiktok-shop-in-four-countries-as-it-leans-into-social-commerce/",
+   "link": "https://www.merca20.com/shein-llega-al-mercado-global-de-la-bolsa-mexicana-de-valores-asi-podras-invertir-en-la-empresa-de-moda-desde-mexico/",
    "photo_credit": null
   }
  ]
