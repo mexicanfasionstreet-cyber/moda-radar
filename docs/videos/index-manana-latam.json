@@ -1,30 +1,30 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "edition": "latam",
- "duration": 49.6,
+ "duration": 52.4,
  "script_source": "IA (deepseek-chat)",
- "hook": "Fendi lleva la moda al diseño y Ulta Beauty entra al futbol americano",
+ "hook": "Tenis radicales, tendencias 2027 y un bazar medieval en CDMX",
  "items": [
   {
-   "title": "Fendi debuta en Design Miami",
-   "headline": "FENDI presenta VIA by Gustav Craft en Design Miami 2026",
-   "source": "Marie Claire MX",
-   "link": "https://marieclaire.com.mx/fendi-design-miami-2026-via-gustav-craft/",
+   "title": "Air Jordan 3 retrofuturista",
+   "headline": "Free the Youth x Air Jordan 3 Retro: Los tenis de charol negro con detalles que cambian de color y diseño retrofuturista",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/tenis-nike-air-jordan-3-retro-precio-fotos-lanzamiento-08-12-2026",
    "photo_credit": null
   },
   {
-   "title": "Ulta Beauty se alía con la NFL",
-   "headline": "Mientras la NFL amplía su público femenino, Ulta Beauty encuentra en el futbol americano un nuevo territorio de marketing",
+   "title": "Pinterest Predicts 2027",
+   "headline": "Pinterest Predicts 2027: estas son las 21 tendencias de moda y diseño que marcarán a los consumidores el próximo año",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/ulta-beauty-nfl-marketing-deportivo-super-bowl-2027/",
-   "photo_credit": null
+   "link": "https://www.merca20.com/pinterest-predicts-2027-estas-son-las-21-tendencias-de-moda-y-diseno-que-marcaran-a-los-consumidores-el-proximo-ano/",
+   "photo_credit": "Foto: Naomi King · CC BY 2.0"
   },
   {
-   "title": "Galpón convertido en casa con alma",
-   "headline": "De antiguo galpón de campo a casa con alma y diseño \"new old\"",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/deco/de-antiguo-galpon-de-campo-a-casa-con-alma-y-diseno-new-old/",
-   "photo_credit": null
+   "title": "Bazar medieval en CDMX",
+   "headline": "El bazar medieval de CDMX donde encuentras ropa de fantasía, joyería, artículos esotéricos y regalos diferentes; tendrá entrada gratuita",
+   "source": "Radio Fórmula",
+   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-medieval-de-cdmx-donde-encuentras-ropa-de-fantasia-joyeria-articulos-esotericos-y-regalos-diferentes-tendra-entrada-gratuita-20261208-0003.html",
+   "photo_credit": "Foto: archer10 (Dennis) · CC BY-SA 2.0"
   }
  ]
 }
