@@ -1,30 +1,30 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "edition": "latam",
- "duration": 52.4,
+ "duration": 41.7,
  "script_source": "IA (deepseek-chat)",
- "hook": "Tenis radicales, tendencias 2027 y un bazar medieval en CDMX",
+ "hook": "El vestido de Diana rompe récord en subasta millonaria",
  "items": [
   {
-   "title": "Air Jordan 3 retrofuturista",
-   "headline": "Free the Youth x Air Jordan 3 Retro: Los tenis de charol negro con detalles que cambian de color y diseño retrofuturista",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/tenis-nike-air-jordan-3-retro-precio-fotos-lanzamiento-08-12-2026",
+   "title": "Vestido de Diana se subasta",
+   "headline": "El \"vestido de la venganza\" de la princesa Diana se vende en subasta por 7.2 millones de dólares",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/arteseideas/vestido-venganza-princesa-diana-vende-subasta-7-2-millones-dolares-20261209-848239.html",
    "photo_credit": null
   },
   {
-   "title": "Pinterest Predicts 2027",
-   "headline": "Pinterest Predicts 2027: estas son las 21 tendencias de moda y diseño que marcarán a los consumidores el próximo año",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/pinterest-predicts-2027-estas-son-las-21-tendencias-de-moda-y-diseno-que-marcaran-a-los-consumidores-el-proximo-ano/",
-   "photo_credit": "Foto: Naomi King · CC BY 2.0"
+   "title": "Bellavista, memoria textil de Nayarit",
+   "headline": "Bellavista, la antigua fábrica textil que resguarda la memoria obrera de Nayarit",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/viajes/2026/12/09/bellavista-la-antigua-fabrica-textil-que-resguarda-la-memoria-obrera-de-nayarit/",
+   "photo_credit": null
   },
   {
-   "title": "Bazar medieval en CDMX",
-   "headline": "El bazar medieval de CDMX donde encuentras ropa de fantasía, joyería, artículos esotéricos y regalos diferentes; tendrá entrada gratuita",
-   "source": "Radio Fórmula",
-   "link": "https://guacamole.radioformula.com.mx/tipsdeahorro/el-bazar-medieval-de-cdmx-donde-encuentras-ropa-de-fantasia-joyeria-articulos-esotericos-y-regalos-diferentes-tendra-entrada-gratuita-20261208-0003.html",
-   "photo_credit": "Foto: archer10 (Dennis) · CC BY-SA 2.0"
+   "title": "Apoyos al textil en Aguascalientes",
+   "headline": "¿Te dedicas al sector textil en Aguascalientes? Gobernadora incentivará con apoyos de hasta 200 mil pesos a fondo perdido",
+   "source": "El Sol de México",
+   "link": "https://oem.com.mx/elsoldelcentro/local/gobernadora-tere-jimenez-anuncia-apoyos-a-fondo-perdido-de-hasta-200-mil-pesos-para-el-sector-textil-de-aguascalientes-33507687",
+   "photo_credit": "Foto: Crossett Library Bennington College · CC BY-NC-SA 2.0"
   }
  ]
 }
