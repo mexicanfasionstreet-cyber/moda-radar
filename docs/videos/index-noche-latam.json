@@ -1,43 +1,43 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "edition": "latam",
- "duration": 64.0,
+ "duration": 70.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Cine navideño, Swatch, American Airlines y Diego Luna marcan la moda",
+ "hook": "El vestido de la venganza de Lady Di se subasta por casi 7.2 millones de dólares",
  "items": [
   {
-   "title": "Cine navideño y nostalgia",
-   "headline": "7 películas navideñas clásicas que te enseñan el verdadero significado de la temporada",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/peliculas-navidenas-clasicas-significado-de-la-temporada",
+   "title": "Vestido de Diana en subasta",
+   "headline": "Del escándalo a costar una fortuna: ¿En cuánto se subastó el icónico ‘vestido de la venganza’ de Lady Di?",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/mundo/2026/12/09/subastan-el-vestido-de-la-venganza-de-lady-di-por-una-cifra-millonaria-cuanto-pagaron/",
    "photo_credit": null
   },
   {
-   "title": "Swatch y la cabra 2027",
-   "headline": "Swatch Soaring Goat: El reloj con tres cabras que simbolizan la prosperidad y celebran el Año Nuevo Chino 2027",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-swatch-soaring-goat-suoz377-precio-disponibilidad-08-12-2026",
+   "title": "Boda de Ariadna Gutiérrez",
+   "headline": "Para su boda en Cartagena, esta modelo colombiana llevó un vestido de novia con una cola elaborada con 200 metros de tul y organza",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/galeria/boda-ariadna-gutierrrez-y-guus-franke-en-cartagena",
    "photo_credit": null
   },
   {
-   "title": "American Airlines viste su historia",
-   "headline": "American Airlines conmemora su centenario con prendas elaboradas a partir de materiales aeronáuticos",
+   "title": "Famous Footwear cierra tiendas",
+   "headline": "Famous Footwear to Close Stores Across the U.S.: When and Where",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/american-airlines-conmemora-su-centenario-con-prendas-elaboradas-a-partir-de-materiales-aeronauticos/",
+   "link": "https://www.merca20.com/famous-footwear-to-close-stores-across-the-u-s-when-and-where/",
    "photo_credit": null
   },
   {
-   "title": "Diego Luna y National Geographic",
-   "headline": "Diego Luna anuncia colaboración con MAJA Sportswear y National Geographic",
+   "title": "Navidad con diseño mexicano",
+   "headline": "Casa Merlina transforma la Navidad en México con diseño y significado",
+   "source": "Marie Claire MX",
+   "link": "https://marieclaire.com.mx/casa-merlina-decoracion-navidad-mexico/",
+   "photo_credit": null
+  },
+  {
+   "title": "Belleza nativa digital",
+   "headline": "Belleza nativa digital: el modelo qué pueden aprender las marcas de belleza del e-commerce independiente",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/diego-luna-anuncia-colaboracion-con-maja-sportswear-y-national-geographic/",
-   "photo_credit": null
-  },
-  {
-   "title": "Moda circular en Sala Mayo",
-   "headline": "Sala Mayo realiza una feria de moda circular con prendas intervenidas y diseño de autor",
-   "source": "Elonce.com",
-   "link": "https://www.elonce.com/parana/sala-mayo-realiza-una-feria-de-moda-circular-con-prendas-intervenidas-y-diseno-de-autor.htm",
+   "link": "https://www.merca20.com/belleza-nativa-digital-el-modelo-que-pueden-aprender-las-marcas-de-belleza-del-e-commerce-independiente/",
    "photo_credit": null
   }
  ]
