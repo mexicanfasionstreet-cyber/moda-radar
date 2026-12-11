@@ -1,43 +1,43 @@
 {
  "date": "2026-12-11",
  "edition": "general",
- "duration": 63.1,
+ "duration": 70.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Frasers prevé ganancias récord mientras apuesta por el lujo",
+ "hook": "Malo vuelve a Aspen y Birkenstock crece con fuerza este 2026",
  "items": [
   {
-   "title": "Frasers apunta a récord anual",
-   "headline": "Frasers set for record annual profits as luxury strategy gathers pace",
+   "title": "Malo regresa a Aspen con pop-up",
+   "headline": "Malo Returns to Aspen With Experiential Pop-up Space",
+   "source": "WWD",
+   "link": "https://wwd.com/business-news/retail/malo-returns-aspen-experiential-pop-up-space-1239485117/",
+   "photo_credit": null
+  },
+  {
+   "title": "Birkenstock sube ingresos y ganancias",
+   "headline": "Birkenstock revenue and profits rise",
+   "source": "Drapers",
+   "link": "https://www.drapersonline.com/news/birkenstock-revenue-and-profits-rise",
+   "photo_credit": null
+  },
+  {
+   "title": "Tiffany brilla en The Gilded Age",
+   "headline": "Tiffany & Co. Writes Itself Into HBO’s ‘The Gilded Age’",
+   "source": "WWD",
+   "link": "https://wwd.com/accessories-news/jewelry/tiffany-co-jewelry-hbos-gilded-age-costume-diamonds-1239489391/",
+   "photo_credit": null
+  },
+  {
+   "title": "Ruehl vuelve como moda premium",
+   "headline": "Abercrombie & Fitch revives Ruehl as premium womenswear line",
    "source": "The Industry",
-   "link": "https://www.theindustry.fashion/frasers-set-for-record-annual-profits-as-luxury-strategy-gathers-pace/",
+   "link": "https://www.theindustry.fashion/abercrombie-fitch-revives-ruehl-as-premium-womenswear-line/",
    "photo_credit": null
   },
   {
-   "title": "Balzac Paris llega a Londres",
-   "headline": "Balzac Paris Sets Its Sights on the U.K. With First London Flagship",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/balzac-paris-london-flagship-uk-retail-expansion-1239489180/",
-   "photo_credit": null
-  },
-  {
-   "title": "Tensión laboral en UPS",
-   "headline": "Labor Costs Loom Over UPS in 2027 Ahead of Teamsters Contract Talks",
-   "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/logistics/ups-teamsters-union-contract-negotiations-2028-jpmorgan-contentious-1239490916/",
-   "photo_credit": null
-  },
-  {
-   "title": "Pacsun y Dickies colaboran",
-   "headline": "Field of Study by Pacsun Creates First Collab With Dickies",
-   "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-scoops/field-of-study-by-pacsun-collaboration-dickies-1239490580/",
-   "photo_credit": null
-  },
-  {
-   "title": "IA creativa en la moda",
-   "headline": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI’s Creative Potential in Fashion",
-   "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-scoops/cfda-open-ai-debut-innovation-hub-showcasing-ais-creative-potential-fashion-1239490890/",
+   "title": "Algodon de EE.UU. cumple metas",
+   "headline": "U.S. Cotton Trust Protocol meets all six sustainability targets in 2025/26 annual report",
+   "source": "Textile Today",
+   "link": "https://textiletoday.com.bd/us-cotton-trust-protocol-meets-all-six-sustainability-targets-in-202526-annual-report",
    "photo_credit": null
   }
  ]
