@@ -1,29 +1,43 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "edition": "latam",
- "duration": 49.4,
+ "duration": 63.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "México impulsa el crecimiento global de Sanrio con Hello Kitty",
+ "hook": "Moda hoy: desfile histórico en CDMX y expansión global",
  "items": [
   {
-   "title": "Río de Janeiro más allá de las playas",
-   "headline": "Cosa vedere a Rio de Janeiro oltre le spiagge: artisti indipendenti, boutique hotel e le nuove tavole della gastronomia brasiliana",
-   "source": "Vogue IT",
-   "link": "https://www.vogue.it/article/cosa-vedere-a-rio-de-janeiro-brasile-spiagge-indirizzi-arte-boutique-hotel-ristoranti",
+   "title": "LC Waikiki llega a Argentina",
+   "headline": "LC Waikiki, el gigante turco de las 1.300 tiendas, traza su hoja de ruta en Argentina",
+   "source": "Modaes",
+   "link": "https://www.modaes.com/empresas/lc-waikiki-el-gigante-turco-de-las-1300-tiendas-traza-su-hoja-de-ruta-en-argentina",
    "photo_credit": null
   },
   {
-   "title": "México impulsa ventas de Sanrio",
-   "headline": "Los mexicanos impulsan las ventas de Sanrio con ropa infantil de Hello Kitty y sus personajes: América Latina crece 71.8%",
+   "title": "Payasos desfilan en Tijuana",
+   "headline": "Celebran payasos de Tijuana su día con misa, desfile y e...",
+   "source": "El Mexicano",
+   "link": "https://el-mexicano.com.mx/Noticia/Tijuana/103086/celebran-payasos-de-tijuana-su-dia-con-misa-desfile-y-espectaculo-en-la-zona-centro",
+   "photo_credit": null
+  },
+  {
+   "title": "Fallece Tony Bianco",
+   "headline": "Tony Bianco, Footwear Designer, Dies: Cause of Death and Net Worth",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/los-mexicanos-impulsan-las-ventas-de-sanrio-con-ropa-infantil-de-hello-kitty-y-sus-personajes-america-latina-crece-71-8/",
+   "link": "https://www.merca20.com/tony-bianco-footwear-designer-dies-cause-of-death-and-net-worth/",
    "photo_credit": null
   },
   {
-   "title": "Antiguo y contemporáneo en diseño",
-   "headline": "Un departamento luminoso que combina muebles antiguos y diseño contemporáneo",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/deco/un-departamento-luminoso-que-combina-muebles-antiguos-y-diseno-contemporaneo/",
+   "title": "Piaget y su reloj de lujo",
+   "headline": "Piaget celebra el Año Nuevo Chino 2027 con un reloj de oro, diamantes y meteorito limitado a pocas piezas",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/reloj-piaget-altiplano-metiers-dart-zodiac-collection-goat-edition-precio-disponibiliad-10-12-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Vivienne Westwood en CDMX",
+   "headline": "Vivienne Westwood SS27 en la CDMX: hora, lugar y qué esperar",
+   "source": "Noir Magazine",
+   "link": "https://noirmagazine.mx/moda/vivienne-westwood-ss27-en-la-cdmx/",
    "photo_credit": null
   }
  ]
