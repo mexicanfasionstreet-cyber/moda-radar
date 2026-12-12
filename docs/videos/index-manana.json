@@ -1,43 +1,43 @@
 {
  "date": "2026-12-12",
  "edition": "general",
- "duration": 65.9,
+ "duration": 60.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Puerto de Los Ángeles logra paz laboral y Bangladesh exige seguridad",
+ "hook": "Barneys llega a Costco y la moda define las compras navideñas",
  "items": [
   {
-   "title": "Paz laboral en puertos de California",
-   "headline": "LA-Long Beach Port Watchmen Ratify Four-Year Deal",
-   "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/logistics/los-angeles-la-long-beach-port-watchmen-ratify-four-year-contract-pma-ilwu-1239492658/",
+   "title": "Barneys aterriza en Costco",
+   "headline": "We Shopped the Barneys New York Costco Partnership",
+   "source": "Vogue",
+   "link": "https://www.vogue.com/article/barneys-new-york-costco",
    "photo_credit": null
   },
   {
-   "title": "Presión por seguridad en Bangladesh",
-   "headline": "After Deadly Blasts in Bangladesh, German Retailer Under Pressure to Sign Safety Accord",
-   "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/sustainability/gas-cylinder-explosions-bangladesh-worker-death-new-yorker-1239492149/",
+   "title": "Belleza y moda ganan en Navidad",
+   "headline": "Beauty, apparel set to win with last-minute holiday shoppers",
+   "source": "Retail Dive",
+   "link": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
    "photo_credit": null
   },
   {
-   "title": "Globo de Parfums de Marly en París",
-   "headline": "Parfums de Marly Unveils Hot-Air Balloon Installation",
+   "title": "El estilo de Michelle Pfeiffer",
+   "headline": "Michelle Pfeiffer’s 2026 Style Has Included Romantic Dresses, Sharp Jackets, Classic Heels and More",
    "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-scoops/parfums-de-marly-unveils-hot-air-balloon-installation-paris-1239492425/",
+   "link": "https://wwd.com/footwear-news/fashion-features/michelle-pfeiffer-fashion-shoe-style-2026-1239490236/",
    "photo_credit": null
   },
   {
-   "title": "Brooks Nader con Versace Slice",
-   "headline": "Brooks Nader Gets Sharp in Versace Slice Pumps for ‘Baywatch’ Premiere",
+   "title": "Estrellas en NBC100",
+   "headline": "Raye, Mariska Hargitay and More Lead the Style Showcase at the NBC100 Celebration",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-versace-pumps-baywatch-premiere-1239491706/",
+   "link": "https://wwd.com/pop-culture/celebrity-news/raye-mariska-hargitay-nbc100-celebration-celebrity-style-1239492675/",
    "photo_credit": null
   },
   {
-   "title": "Primera directora de la RAE",
-   "headline": "Por qué el nombramiento de Inés Fernández-Ordóñez como primera directora de la RAE hace necesario recordar el rechazo sufrido por Gertrudis Gómez de Avellaneda o Emilia Pardo Bazán",
-   "source": "Vogue ES",
-   "link": "https://www.vogue.es/articulos/ines-fernandez-ordonez-primera-directora-de-la-rae-rechazo-sufrido-emilia-pardo-bazan",
+   "title": "Ciberincidente en Vestiaire",
+   "headline": "Vestiaire Collective declares cyber-incident",
+   "source": "Drapers",
+   "link": "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident",
    "photo_credit": null
   }
  ]
