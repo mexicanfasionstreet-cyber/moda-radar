@@ -1,43 +1,43 @@
 {
  "date": "2026-12-12",
  "edition": "general",
- "duration": 60.2,
+ "duration": 75.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Barneys llega a Costco y la moda define las compras navideñas",
+ "hook": "Poundland en la cuerda floja y el calzado de Taylor Swift marca tendencia",
  "items": [
   {
-   "title": "Barneys aterriza en Costco",
-   "headline": "We Shopped the Barneys New York Costco Partnership",
-   "source": "Vogue",
-   "link": "https://www.vogue.com/article/barneys-new-york-costco",
+   "title": "Poundland espera ofertas de rescate",
+   "headline": "Poundland administrators seek rescue deal bids before key deadline",
+   "source": "The Industry",
+   "link": "https://www.theindustry.fashion/poundland-administrators-seek-rescue-deal-bids-before-key-deadline/",
    "photo_credit": null
   },
   {
-   "title": "Belleza y moda ganan en Navidad",
-   "headline": "Beauty, apparel set to win with last-minute holiday shoppers",
-   "source": "Retail Dive",
-   "link": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
-   "photo_credit": null
-  },
-  {
-   "title": "El estilo de Michelle Pfeiffer",
-   "headline": "Michelle Pfeiffer’s 2026 Style Has Included Romantic Dresses, Sharp Jackets, Classic Heels and More",
+   "title": "La evolución de las botas de Swift",
+   "headline": "How Taylor Swift’s Boot Style Evolved From Western to Urban Glamour",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/fashion-features/michelle-pfeiffer-fashion-shoe-style-2026-1239490236/",
+   "link": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-boot-style-cowboy-country-christian-louboutin-1239491705/",
    "photo_credit": null
   },
   {
-   "title": "Estrellas en NBC100",
-   "headline": "Raye, Mariska Hargitay and More Lead the Style Showcase at the NBC100 Celebration",
+   "title": "Hackett London crece en Alemania",
+   "headline": "Hackett London widens retail footprint in Germany with new store in Cologne",
+   "source": "The Industry",
+   "link": "https://www.theindustry.fashion/hackett-london-widens-retail-footprint-in-germany-with-new-store-in-cologne/",
+   "photo_credit": null
+  },
+  {
+   "title": "Analistas divididos sobre Birkenstock",
+   "headline": "Can Birkenstock Get Back on Track? Analysts Weigh In",
    "source": "WWD",
-   "link": "https://wwd.com/pop-culture/celebrity-news/raye-mariska-hargitay-nbc100-celebration-celebrity-style-1239492675/",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-wall-street-analyst-reactions-innovation-risks-1239492032/",
    "photo_credit": null
   },
   {
-   "title": "Ciberincidente en Vestiaire",
-   "headline": "Vestiaire Collective declares cyber-incident",
-   "source": "Drapers",
-   "link": "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident",
+   "title": "Aisling Camps gana premio Empowered Vision",
+   "headline": "Aisling Camps Reflects on Winning the 2026 Empowered Vision Award and the Impact of Support for Black Designers",
+   "source": "WWD",
+   "link": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-winning-the-2026-empowered-vision-award-impact-of-support-black-designers-1239492017/",
    "photo_credit": null
   }
  ]
