@@ -1,43 +1,43 @@
 {
  "date": "2026-12-13",
  "edition": "general",
- "duration": 65.8,
+ "duration": 68.5,
  "script_source": "IA (deepseek-chat)",
- "hook": "Stitch Fix crece por cliente y la moda mira a Londres e innovación",
+ "hook": "Aritzia domina el invierno y Vuitton refuerza su cúpula directiva",
  "items": [
   {
-   "title": "Stitch Fix sube ventas por cliente",
-   "headline": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base",
+   "title": "Aritzia y sus abrigos virales",
+   "headline": "This Retailer’s Coats Go Viral Every Single Winter—Here’s What’s Trending",
+   "source": "WhoWhatWear",
+   "link": "https://www.whowhatwear.com/fashion/shopping/aritzia-winter-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Mascia crece y desembarca en París",
+   "headline": "Pierre-Louis Mascia cresce del 13% nel fy e apre a Parigi",
+   "source": "Pambianco",
+   "link": "https://www.pambianconews.com/2026/12/11/pierre-louis-mascia-cresce-del-13-nel-fy-e-apre-a-parigi-503226/",
+   "photo_credit": null
+  },
+  {
+   "title": "Belleza sobre 40 en alfombras rojas",
+   "headline": "Best Red Carpet Beauty Moments of 2026: Stars Over 40",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/financial/stitch-fix-q1-2026-earnings-customer-decline-1239490673/",
+   "link": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-moments-stars-over-40-2026-1239491724/",
    "photo_credit": null
   },
   {
-   "title": "Elle Fanning y su estilo en alfombra",
-   "headline": "How Elle Fanning Grew Up on the Red Carpet, One Pair of Shoes at a Time",
-   "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-trends/elle-fanning-red-carpet-shoe-style-evolution-1239491469/",
-   "photo_credit": null
-  },
-  {
-   "title": "Las aperturas retail de 2026",
-   "headline": "Tutti gli opening del 2026 da non perdere",
-   "source": "Vogue IT",
-   "link": "https://www.vogue.it/gallery/opening-boutique-novita-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Fábricas piden innovación",
-   "headline": "Why factories need an Innovation Ecosystem",
+   "title": "ITET reúne al sector textil",
+   "headline": "ITET Sports and Cultural Night 2026 brings together textile engineers and industry leaders",
    "source": "Textile Today",
-   "link": "https://textiletoday.com.bd/why-factories-need-an-innovation-ecosystem",
-   "photo_credit": null
+   "link": "https://textiletoday.com.bd/itet-sports-and-cultural-night-2026-brings-together-textile-engineers-and-industry-leaders",
+   "photo_credit": "Foto: Crossett Library Bennington College · CC BY-NC-SA 2.0"
   },
   {
-   "title": "Londres, capital del descubrimiento",
-   "headline": "London calling: Why London remains a global destination for fashion discovery",
-   "source": "The Industry",
-   "link": "https://www.theindustry.fashion/london-calling-why-london-remains-a-global-destination-for-fashion-discovery/",
+   "title": "Vuitton refuerza su dirección",
+   "headline": "EXCLUSIVE: Louis Vuitton Further Girds Management Ranks",
+   "source": "WWD",
+   "link": "https://wwd.com/business-news/human-resources/louis-vuitton-hire-women-shoes-management-pucci-1239491378/",
    "photo_credit": null
   }
  ]
