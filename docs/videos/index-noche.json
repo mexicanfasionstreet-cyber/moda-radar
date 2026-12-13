@@ -1,43 +1,43 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-12",
  "edition": "general",
- "duration": 67.9,
+ "duration": 65.9,
  "script_source": "IA (deepseek-chat)",
- "hook": "El vestido de la venganza de Diana rompe récords en subasta",
+ "hook": "La moda define el futuro de la Quinta Avenida y las ventas navideñas",
  "items": [
   {
-   "title": "Vestido de Diana rompe récord",
-   "headline": "Princess Diana’s Revenge Dress Sells for $5.8 Million",
-   "source": "NYT",
-   "link": "https://www.nytimes.com/2026/12/09/style/princess-diana-revenge-dress-auction.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Nueva tecnología recupera tintes",
-   "headline": "Researchers Develop New Dye Recovery Technology",
+   "title": "Quinta Avenida más ciclista",
+   "headline": "NYC Mayor Mamdani Outlines a More Bike-Friendly Future for Fifth Avenue",
    "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/industry-news/university-of-southampton-textile-fabric-dyenix-1239489046/",
+   "link": "https://wwd.com/business-news/retail/fifth-avenue-transformation-mayor-mamdani-bicycles-1239490232/",
    "photo_credit": null
   },
   {
-   "title": "Jacquemus abre boutique en Shanghái",
-   "headline": "Jacquemus Curates Temporary Boutique at Maison Dongliang in Shanghai",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/jacquemus-curates-temporary-boutique-maison-dongliang-1239487019/",
-   "photo_credit": null
-  },
-  {
-   "title": "Plumas reales vendidas como falsas",
-   "headline": "EXCLUSIVE: Retailers Are Selling Real Ostrich Feathers as Faux",
-   "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/sustainability/fashion-retailers-ostrich-feathers-faux-animal-welfare-1239488922/",
-   "photo_credit": null
-  },
-  {
-   "title": "Ebay UK lidera Depop",
-   "headline": "Ebay UK boss takes over Depop GM role as CEO exits",
+   "title": "Comercios esperan repunte navideño",
+   "headline": "Fashion retailers pin hopes on Christmas rush after post-Black Friday lull",
    "source": "Drapers",
-   "link": "https://www.drapersonline.com/news/ebay-uk-boss-takes-over-depop-gm-role-as-ceo-exits",
+   "link": "https://www.drapersonline.com/insight/analysis/fashion-retailers-pin-hopes-on-christmas-rush-after-post-black-friday-lull",
+   "photo_credit": null
+  },
+  {
+   "title": "Genesco regala zapatos en Nashville",
+   "headline": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
+   "source": "WWD",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/genesco-cold-feet-warm-shoes-charity-event-2026-details-1239492789/",
+   "photo_credit": null
+  },
+  {
+   "title": "Archive impulsa el talento español",
+   "headline": "Jaime Durán Is the Agent Aiming to Bring Spanish Talent to the World",
+   "source": "WWD",
+   "link": "https://wwd.com/business-news/business-features/jaime-duran-bringing-spanish-talent-to-the-world-1239489430/",
+   "photo_credit": null
+  },
+  {
+   "title": "ZDHC refuerza seguridad química textil",
+   "headline": "ZDHC launches Progressive chemical tier to strengthen textile product safety",
+   "source": "Textile Today",
+   "link": "https://textiletoday.com.bd/zdhc-launches-progressive-chemical-tier-to-strengthen-textile-product-safety",
    "photo_credit": null
   }
  ]
