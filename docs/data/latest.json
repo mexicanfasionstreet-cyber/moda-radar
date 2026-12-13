@@ -1,13 +1,33 @@
 {
- "generated": "2026-12-13T05:05:06.089627Z",
+ "generated": "2026-12-13T07:51:51.458611Z",
  "days": 4,
- "count": 152,
- "sources_ok": 56,
+ "count": 153,
+ "sources_ok": 57,
  "sources_failed": [
-  "Hypebeast",
-  "Textile World"
+  "Hypebeast"
  ],
  "items": [
+  {
+   "title": "How Elle Fanning Grew Up on the Red Carpet, One Pair of Shoes at a Time",
+   "link": "https://wwd.com/footwear-news/shoe-trends/elle-fanning-red-carpet-shoe-style-evolution-1239491469/",
+   "excerpt": "The Golden Globes nominee went from bold silhouettes to more refined styles.",
+   "image": "",
+   "published": "2026-12-13T06:00:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "cultura"
+   ],
+   "via": "",
+   "also": [],
+   "id": "df2b34cc612c",
+   "score": 8.35
+  },
   {
    "title": "Uzbekistan boosts textile investment as exports reach $3.3 billion",
    "link": "https://textiletoday.com.bd/uzbekistan-boosts-textile-investment-as-exports-reach-33-billion",
@@ -69,7 +89,7 @@
    "via": "",
    "also": [],
    "id": "0c1e85e83cec",
-   "score": 7.65
+   "score": 7.05
   },
   {
    "title": "“¿Qué tan punk puede ser?”: Vivienne Westwood presenta su primera pasarela en CDMX frente al Monumento a la Revolución entre polémicas",
@@ -90,7 +110,7 @@
    "via": "El Imparcial",
    "also": [],
    "id": "75516aa57a5d",
-   "score": 6.45
+   "score": 5.85
   },
   {
    "title": "Intermoda alista pasarelas de su edición 86 con casting de modelos",
@@ -153,7 +173,7 @@
    "via": "",
    "also": [],
    "id": "871e96a8edef",
-   "score": 6.85
+   "score": 6.35
   },
   {
    "title": "How Taylor Swift’s Boot Style Evolved From Western to Urban Glamour",
@@ -534,27 +554,6 @@
    "score": 7.65
   },
   {
-   "title": "LA-Long Beach Port Watchmen Ratify Four-Year Deal",
-   "link": "https://wwd.com/sourcing-journal/logistics/los-angeles-la-long-beach-port-watchmen-ratify-four-year-contract-pma-ilwu-1239492658/",
-   "excerpt": "The agreement brings labor peace to six terminals handling more than half of the San Pedro Bay ports' cargo, though full terms have not been released.",
-   "image": "",
-   "published": "2026-12-11T21:14:16Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3c721b9a0c9d",
-   "score": 8.45
-  },
-  {
    "title": "Stuart Weitzman Teams Up With Sabrina Carpenter’s Stylist Jared Ellner on Shoe Collection",
    "link": "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-jared-ellner-shoe-collection-details-1239492698/",
    "excerpt": "Ellner has also worked with Emma Chamberlain, Maddie Ziegler, Phoebe Bridgers, Molly Gordon and more.",
@@ -636,7 +635,7 @@
    "via": "",
    "also": [],
    "id": "6c6e6acfd089",
-   "score": 6.68
+   "score": 6.18
   },
   {
    "title": "Jaime Durán Is the Agent Aiming to Bring Spanish Talent to the World",
@@ -657,7 +656,28 @@
    "via": "",
    "also": [],
    "id": "767100bf1a02",
-   "score": 6.75
+   "score": 6.25
+  },
+  {
+   "title": "TA Frontier Develops PASMO EX Polyester Yarn Featuring High Strength And Durability At Fine Deniers",
+   "link": "https://www.textileworld.com/textile-world/fiber-world/2026/12/ta-frontier-develops-pasmo-ex-polyester-yarn-featuring-high-strength-and-durability-at-fine-deniers/",
+   "excerpt": "TOKYO — November 26, 2026 — TA Frontier Co., Ltd., part of the Teijin Group, today announced it has developed PASMO EX, a polyester yarn that delivers higher strength and durability than conventional high-tenacity polyester…",
+   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/10/TA-Frontier-logo_en.png",
+   "published": "2026-12-11T19:17:54Z",
+   "source": "Textile World",
+   "source_name": "Textile World",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 3.2,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "fa2224521716",
+   "score": 5.34
   },
   {
    "title": "Vacheron Constantin Overseas Automático de 34 mm: El reloj deportivo de lujo que se adapta a todos tus planes",
@@ -678,7 +698,7 @@
    "via": "",
    "also": [],
    "id": "58926c4aa552",
-   "score": 5.54
+   "score": 5.04
   },
   {
    "title": "After Two Years of Tariff Upheaval, Shoe Brands Are Increasingly Concerned Over Speed-to-market",
@@ -699,7 +719,7 @@
    "via": "",
    "also": [],
    "id": "adf7aed1d08d",
-   "score": 6.01
+   "score": 5.51
   },
   {
    "title": "atmos x ASICS SportStyle GEL-TOKYO: Los tenis de gamuza con diseño tridimensional inspirados en la moda urbana de Japón",
@@ -720,7 +740,7 @@
    "via": "",
    "also": [],
    "id": "99b5be3f7b89",
-   "score": 5.39
+   "score": 4.89
   },
   {
    "title": "After Miami Art Basel Debut, Vans and Andrew Skate’s Era 59 Gets Wider Release",
@@ -741,7 +761,7 @@
    "via": "",
    "also": [],
    "id": "243f44a0f180",
-   "score": 6.11
+   "score": 5.61
   },
   {
    "title": "Nordstrom’s Winter Sale Has Black Friday-Level Deals on Reformation, Tory Burch, and More",
@@ -762,7 +782,7 @@
    "via": "",
    "also": [],
    "id": "d862c3af67d0",
-   "score": 6.68
+   "score": 6.18
   },
   {
    "title": "Two of Timberland’s Most Iconic Shoes Get a Premium Upgrade in New Fragment Collab",
@@ -783,7 +803,7 @@
    "via": "",
    "also": [],
    "id": "a6dcc971f204",
-   "score": 5.61
+   "score": 5.11
   },
   {
    "title": "Fashion retailers pin hopes on Christmas rush after post-Black Friday lull",
@@ -804,7 +824,7 @@
    "via": "",
    "also": [],
    "id": "d1a17da01a63",
-   "score": 7.29
+   "score": 6.79
   },
   {
    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
@@ -1985,6 +2005,27 @@
    "score": 7.58
   },
   {
+   "title": "Gherzi Americas And REFASHIOND CO:LAB Partner To Bring Innovation Consulting To The Textile Supply Chain",
+   "link": "https://www.textileworld.com/textile-world/2026/12/gherzi-americas-and-refashiond-colab-partner-to-bring-innovation-consulting-to-the-textile-supply-chain/",
+   "excerpt": "NEW YORK — December 4, 2026 — Gherzi Americas, the North American practice of Zürich-based Gherzi Textil Organisation AG, and REFASHIOND CO:LAB – The Industrial Transformation Studio, the innovation consulting practice of…",
+   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/12/Gherzi-Americas-new-stack-logo.png",
+   "published": "2026-12-10T20:18:12Z",
+   "source": "Textile World",
+   "source_name": "Textile World",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 3.2,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "fb5ba0994744",
+   "score": 5.74
+  },
+  {
    "title": "Zegna sceglie St. Moritz per l’ultimo opening in Svizzera",
    "link": "https://www.pambianconews.com/2026/12/10/zegna-sceglie-st-moritz-per-lultimo-opening-in-svizzera-503160/",
    "excerpt": "Zegna rafforza la propria presenza in Svizzera con l’apertura di un nuovo negozio a St. Moritz, nella nuova sede al civico 6 di via Maistra, la principale strada dello shopping di lusso della località engadinese. Lo spazio, che…",
@@ -2025,6 +2066,27 @@
    "also": [],
    "id": "c3beee4462a9",
    "score": 5.0
+  },
+  {
+   "title": "Precision Textiles Helps Mattress Manufacturers Navigate California’s 2027 FR Regulatory Changes",
+   "link": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/precision-textiles-helps-mattress-manufacturers-navigate-californias-2027-fr-regulatory-changes/",
+   "excerpt": "FAIRFIELD, NJ — December 4, 2026 — As new California mattress flammability regulations take effect on January 1, 2027, Precision Textiles, a trusted partner to the bedding industry providing advanced mattress components…",
+   "image": "https://wordpress.textileworld.com/wp-content/uploads/2024/01/Precision-Textiles-logo.jpg",
+   "published": "2026-12-10T20:06:25Z",
+   "source": "Textile World",
+   "source_name": "Textile World",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 3.2,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "fcf296ba4f94",
+   "score": 5.34
   },
   {
    "title": "Piaget celebra el Año Nuevo Chino 2027 con un reloj de oro, diamantes y meteorito limitado a pocas piezas",
@@ -3161,48 +3223,6 @@
    "also": [],
    "id": "4a2345e0ddbf",
    "score": 6.15
-  },
-  {
-   "title": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s",
-   "link": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-stitch-fix-interview-matt-baer/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-09T05:30:00Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "retail"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "89f00b922044",
-   "score": 7.15
-  },
-  {
-   "title": "GLP-1s Are Set to Go Mainstream. Is Fashion Ready?",
-   "link": "https://www.businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-glp-1-weight-loss-medication-fashion/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-09T05:30:00Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "industria"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "2d64c86135ac",
-   "score": 6.55
   }
  ]
 }
