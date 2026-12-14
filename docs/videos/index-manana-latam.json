@@ -1,44 +1,44 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-14",
  "edition": "latam",
- "duration": 66.3,
+ "duration": 66.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "Vivienne Westwood desfila en México y la moda se viste de historia",
+ "hook": "Loreto Peralta brilla en CDMX y Sanrio crece en México",
  "items": [
   {
-   "title": "Ansiedad y descanso nocturno",
-   "headline": "Vanesa Dreutti, psicóloga: \"La ansiedad deja de ser una señal útil cuando permanece encendida y no nos deja dormir\"",
+   "title": "Loreto Peralta en Vivienne Westwood",
+   "headline": "Loreto Peralta y su look lleno de glam con pantalones de rayas y sandalias de plataforma para el desfile de Vivienne Westwood en CDMX",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/loreto-peralta-pantalones-de-rayas-y-sandalias-de-plataforma-desfile-vivienne-westwood-cdmx",
+   "photo_credit": null
+  },
+  {
+   "title": "María Vázquez deslumbra en el polo",
+   "headline": "El sofisticado look de María Vázquez en la final del Abierto de Polo: vestido lencero y tote bag de YSL",
    "source": "Para Ti",
-   "link": "https://www.parati.com.ar/news/vanesa-dreutti-psicologa-la-ansiedad-deja-de-ser-una-senal-util-cuando-permanece-encendida-y-no-nos-deja-dormir/",
+   "link": "https://www.parati.com.ar/moda/el-sofisticado-look-de-maria-vazquez-en-la-final-del-abierto-de-polo-vestido-lencero-y-tote-bag-de-ysl/",
    "photo_credit": null
   },
   {
-   "title": "Westwood desfila en CDMX",
-   "headline": "Vivienne Westwood presenta su colección Spring-Summer 2027 en Ciudad de México",
-   "source": "Marie Claire MX",
-   "link": "https://marieclaire.com.mx/vivienne-westwood-mexico-desfile-spring-summer-2027/",
-   "photo_credit": null
-  },
-  {
-   "title": "Seiko 5 Sports SNXS",
-   "headline": "Seiko 5 Sports SNXS: El reloj automático que combina el color del año 2027 con la estética vintage japonesa",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-seiko-5-sports-snxs-precio-disponibiliad-11-12-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Diego Luna y National Geographic",
-   "headline": "Diego Luna anuncia colaboración con MAJA Sportswear y National Geographic",
+   "title": "Sanrio crece en México",
+   "headline": "Los mexicanos impulsan las ventas de Sanrio con ropa infantil de Hello Kitty y sus personajes: América Latina crece 71.8%",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/diego-luna-anuncia-colaboracion-con-maja-sportswear-y-national-geographic/",
+   "link": "https://www.merca20.com/los-mexicanos-impulsan-las-ventas-de-sanrio-con-ropa-infantil-de-hello-kitty-y-sus-personajes-america-latina-crece-71-8/",
    "photo_credit": null
   },
   {
-   "title": "ASICS GEL-TOKYO atmos",
-   "headline": "atmos x ASICS SportStyle GEL-TOKYO: Los tenis de gamuza con diseño tridimensional inspirados en la moda urbana de Japón",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/tenis-atmos-x-asics-sportstyle-gel-tokyo-precio-fotos-lanzamiento-11-12-2026",
+   "title": "Muere Tony Bianco",
+   "headline": "Tony Bianco, Footwear Designer, Dies: Cause of Death and Net Worth",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/tony-bianco-footwear-designer-dies-cause-of-death-and-net-worth/",
    "photo_credit": null
+  },
+  {
+   "title": "Parka de fibra de madera",
+   "headline": "Spinnova and Insider launch Latin America’s first wood-based fiber parka",
+   "source": "Textile Today",
+   "link": "https://textiletoday.com.bd/spinnova-and-insider-launch-latin-americas-first-wood-based-fiber-parka",
+   "photo_credit": "Foto: Naomi King · CC BY 2.0"
   }
  ]
 }
