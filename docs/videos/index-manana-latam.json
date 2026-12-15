@@ -1,44 +1,44 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "edition": "latam",
- "duration": 67.6,
+ "duration": 67.8,
  "script_source": "IA (deepseek-chat)",
- "hook": "Adidas crece en ropa y Barbie entra al skincare en México",
+ "hook": "Moda indígena, Golden Goose y Nike marcan la agenda de hoy",
  "items": [
   {
-   "title": "Adidas Originals crece 45% en ropa",
-   "headline": "Adidas Originals dispara 45% las ventas de ropa mientras el calzado enfrenta un mercado saturado de descuentos",
+   "title": "Golden Goose llega a Bogotá",
+   "headline": "Golden Goose desembarca en Colombia con su primera tienda en Bogotá",
+   "source": "Modaes",
+   "link": "https://www.modaes.com/empresas/golden-goose-desembarca-en-colombia-con-su-primera-tienda-en-bogota",
+   "photo_credit": null
+  },
+  {
+   "title": "Moda indígena a la pasarela",
+   "headline": "La moda indígena de Sheinbaum salta a la pasarela en México",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/arteseideas/moda-indigena-sheinbaum-salta-pasarela-mexico-20261214-848948.html",
+   "photo_credit": null
+  },
+  {
+   "title": "Galaxy Watch Ultra2 a prueba",
+   "headline": "Samsung Galaxy Watch Ultra2: lo probamos y estos son los hacks para sacarle el máximo provecho",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/smartwach-samsung-galaxy-watch-ultra2-resena",
+   "photo_credit": null
+  },
+  {
+   "title": "Boggi Milano y el Mundial 2027",
+   "headline": "Boggi Milano veste anche la Fifa Women’s World Cup 2027 in Brasile",
+   "source": "Pambianco",
+   "link": "https://www.pambianconews.com/2026/12/14/boggi-milano-veste-anche-la-fifa-womens-world-cup-2027-in-brasile-503417/",
+   "photo_credit": null
+  },
+  {
+   "title": "Nike lleva el jaripeo a Europa",
+   "headline": "Nike brings Mexican jaripeo culture to Europe with sneakers inspired by cowboy boots and Chicano heritage",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/adidas-originals-dispara-45-las-ventas-de-ropa-mientras-el-calzado-enfrenta-un-mercado-saturado-de-descuentos/",
+   "link": "https://www.merca20.com/nike-brings-mexican-jaripeo-culture-to-europe-with-sneakers-inspired-by-cowboy-boots-and-chicano-heritage/",
    "photo_credit": null
-  },
-  {
-   "title": "Valentino Pre-Fall 2027",
-   "headline": "Valentino Pre-Fall 2027: las claves de la colección que anticipa las próximas tendencias de moda",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/galeria/valentino-pre-fall-2027-las-claves-de-la-coleccion-que-anticipa-las-proximas-tendencias-de-moda/",
-   "photo_credit": null
-  },
-  {
-   "title": "Barbie entra al skincare en México",
-   "headline": "Barbie lanza 6 productos de skincare para adultos en México y apuesta por TikTok Shop, donde los kits de cuidado facial crecieron 955%",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/barbie-lanza-6-productos-de-skincare-para-adultos-en-mexico-y-apuesta-por-tiktok-shop-donde-los-kits-de-cuidado-facial-crecieron-955/",
-   "photo_credit": null
-  },
-  {
-   "title": "Issa Lish abre para Vivienne Westwood",
-   "headline": "¿Quién es Issa Lish, modelo que abrió la pasarela de Vivienne Westwood?",
-   "source": "MILENIO",
-   "link": "https://www.milenio.com/estilo/quien-es-issa-lish-modelo-que-abrio-la-pasarela-de-vivienne-westwood",
-   "photo_credit": null
-  },
-  {
-   "title": "Miphai llega a México",
-   "headline": "Miphai aterriza en México con su primer establecimiento internacional",
-   "source": "FashionNetwork España",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGI5eV9MNjBWa0NSQ01mN2F5czFXZVJPbDlsLVhPR3prcmhiZ01ob19QckxwVDR5Q0Y0V29FNU14eDVEZ294cEJlQ0lmd2hjY2stNlhubDFsMXJ6V0k2U2lWWVdhdjJWOGRCSU1COUlTRXZTRHZzbGFYTzRhTnNfOTZXVjY4NVl6WmlzajRId3FnT0xaUTZTcUFtVTg1aUE3MzJabC04VHRmZ1czUXRGSERON1VTU3It?oc=5",
-   "photo_credit": "Foto: Wonderlane · CC0"
   }
  ]
 }
