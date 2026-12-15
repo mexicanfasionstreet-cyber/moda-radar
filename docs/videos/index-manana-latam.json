@@ -1,44 +1,44 @@
 {
  "date": "2026-12-15",
  "edition": "latam",
- "duration": 67.8,
+ "duration": 65.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda indígena, Golden Goose y Nike marcan la agenda de hoy",
+ "hook": "La moda latina brilla hoy en Milán, París y México",
  "items": [
   {
-   "title": "Golden Goose llega a Bogotá",
-   "headline": "Golden Goose desembarca en Colombia con su primera tienda en Bogotá",
-   "source": "Modaes",
-   "link": "https://www.modaes.com/empresas/golden-goose-desembarca-en-colombia-con-su-primera-tienda-en-bogota",
+   "title": "Colombia debuta en Milán",
+   "headline": "La Petite Mort llevará por primera vez su sastrería colombiana a Milán Fashion Week 2027",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/la-petite-mort-debutara-en-milan-fashion-week-2027",
    "photo_credit": null
   },
   {
-   "title": "Moda indígena a la pasarela",
-   "headline": "La moda indígena de Sheinbaum salta a la pasarela en México",
-   "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/arteseideas/moda-indigena-sheinbaum-salta-pasarela-mexico-20261214-848948.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Galaxy Watch Ultra2 a prueba",
-   "headline": "Samsung Galaxy Watch Ultra2: lo probamos y estos son los hacks para sacarle el máximo provecho",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/smartwach-samsung-galaxy-watch-ultra2-resena",
-   "photo_credit": null
-  },
-  {
-   "title": "Boggi Milano y el Mundial 2027",
-   "headline": "Boggi Milano veste anche la Fifa Women’s World Cup 2027 in Brasile",
-   "source": "Pambianco",
-   "link": "https://www.pambianconews.com/2026/12/14/boggi-milano-veste-anche-la-fifa-womens-world-cup-2027-in-brasile-503417/",
-   "photo_credit": null
-  },
-  {
-   "title": "Nike lleva el jaripeo a Europa",
-   "headline": "Nike brings Mexican jaripeo culture to Europe with sneakers inspired by cowboy boots and Chicano heritage",
+   "title": "Suburbia anuncia liquidación 2026",
+   "headline": "Suburbia anuncia su Gran Venta de Liquidación 2026 con ofertas en ropa, tecnología y hogar",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/nike-brings-mexican-jaripeo-culture-to-europe-with-sneakers-inspired-by-cowboy-boots-and-chicano-heritage/",
+   "link": "https://www.merca20.com/suburbia-anuncia-su-gran-venta-de-liquidacion-2026-con-ofertas-en-ropa-tecnologia-y-hogar/",
    "photo_credit": null
+  },
+  {
+   "title": "Moda indígena inspira colección",
+   "headline": "Moda indígena de Sheinbaum inspira colección; reivindican trabajo de artesanos",
+   "source": "Excélsior",
+   "link": "https://www.excelsior.com.mx/cultura/moda-indigena-sheinbaum-inspira-coleccion-reivindican-artesanos",
+   "photo_credit": null
+  },
+  {
+   "title": "Poggio desfila en París",
+   "headline": "Julieta Poggio desfiló en París con el lookoriginal de Emily in Paris y llevó la alta costura argentina a la alfombra roja",
+   "source": "Para Ti",
+   "link": "https://www.parati.com.ar/moda/julieta-poggio-desfilo-en-paris-con-el-lookoriginal-de-emily-in-paris-y-llevo-la-alta-costura-argentina-a-la-alfombra-roja/",
+   "photo_credit": null
+  },
+  {
+   "title": "Milán abre su semana masculina",
+   "headline": "Semana de la moda masculina de Milán: del debut de Woolrich al regreso de Dsquared2",
+   "source": "FashionNetwork México",
+   "link": "https://mx.fashionnetwork.com/news/Semana-de-la-moda-masculina-de-milan-del-debut-de-woolrich-al-regreso-de-dsquared2,1893062.html",
+   "photo_credit": "Foto: maveric2003 · CC BY 2.0"
   }
  ]
 }
