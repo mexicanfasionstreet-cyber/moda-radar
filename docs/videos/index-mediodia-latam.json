@@ -1,43 +1,43 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-16",
  "edition": "latam",
- "duration": 72.7,
+ "duration": 68.4,
  "script_source": "IA (deepseek-chat)",
- "hook": "Messi y Ronaldo inspiran juguetes de colección mientras la moda crece en México",
+ "hook": "Moda, diseño y aranceles: lo clave de hoy",
  "items": [
   {
-   "title": "Messi y Ronaldo en juguetes",
-   "headline": "Mientras Barbie lanza un Ken de Messi vestido de Adidas, Cristiano Ronaldo tiene su propio LEGO de hasta 854 piezas",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-barbie-lanza-un-ken-de-messi-vestido-de-adidas-cristiano-ronaldo-tiene-su-propio-lego-de-hasta-854-piezas/",
+   "title": "Casa mediterránea de Estudio FH",
+   "headline": "Diseño, naturaleza y vida familiar en una casa de inspiración mediterránea",
+   "source": "Para Ti",
+   "link": "https://www.parati.com.ar/deco/diseno-naturaleza-y-vida-familiar-en-una-casa-de-inspiracion-mediterranea/",
    "photo_credit": null
   },
   {
-   "title": "Falconeri llega a México",
-   "headline": "Falconeri abre las puertas de su primera boutique en México",
-   "source": "Marie Claire MX",
-   "link": "https://marieclaire.com.mx/falconeri-boutique-mexico/",
-   "photo_credit": null
-  },
-  {
-   "title": "Sunday Rose desfila en Dublín",
-   "headline": "Sunday Rose, la hija de Nicole Kidman, cautiva en el desfile de Dior en Dublín blusa de lazo y falda plisada",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/sunday-rose-hija-de-nicole-kidman-desfile-dior-preotono-2027-dublin",
-   "photo_credit": null
-  },
-  {
-   "title": "Antara amplía su experiencia",
-   "headline": "Mexico City’s Antara Sets an Elevated Experience",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/mexico-city-antara-mixed-use-complex-expansion-1239478004/",
-   "photo_credit": null
-  },
-  {
-   "title": "IWC lanza reloj náutico de oro",
-   "headline": "IWC Portugieser Yacht Club Calendario Perpetuo: El reloj náutico de oro que desafía el paso de los siglos",
+   "title": "Relojes con esfera panda",
+   "headline": "Los mejores relojes con esfera panda que puedes sumar a tu colección",
    "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-iwc-portugieser-yacht-club-calendario-perpetuo-42-iw344101-precio-disponibilidad-08-12-2026",
+   "link": "https://www.gq.com.mx/articulo/mejores-relojes-con-esfera-panda",
+   "photo_credit": null
+  },
+  {
+   "title": "Aranceles a cosméticos coreanos",
+   "headline": "La belleza cuesta… una lana: ¿De cuánto son los aranceles que México aplica a los cosméticos coreanos?",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/economia/2026/12/16/la-belleza-cuesta-una-lana-de-cuanto-son-los-aranceles-que-mexico-aplica-a-los-cosmeticos-coreanos/",
+   "photo_credit": null
+  },
+  {
+   "title": "Moda aporta 7.5% del PIB",
+   "headline": "Industria de la moda aporta 7.5% del PIB de Guanajuato",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/estados/industria-moda-aporta-7-5-pib-guanajuato-20261216-849183.html",
+   "photo_credit": null
+  },
+  {
+   "title": "Sheinbaum abre la puerta",
+   "headline": "K-beauty más barata: Sheinbaum ‘no ve problema’ en eliminar aranceles a cosméticos coreanos",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/economia/2026/12/16/k-beauty-mas-barata-sheinbaum-no-ve-problema-en-eliminar-aranceles-a-cosmeticos-coreanos/",
    "photo_credit": null
   }
  ]
