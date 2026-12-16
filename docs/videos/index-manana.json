@@ -1,43 +1,43 @@
 {
  "date": "2026-12-16",
  "edition": "general",
- "duration": 66.9,
+ "duration": 61.2,
  "script_source": "IA (deepseek-chat)",
- "hook": "Sodalis compra marcas de belleza y Amazon acelera entregas en EE. UU.",
+ "hook": "La moda hoy: lujo, archivos, talento joven y una fortuna histórica",
  "items": [
   {
-   "title": "Sodalis compra Laboratoire Native",
-   "headline": "Sodalis Group Takes Over Laboratoire Native",
-   "source": "WWD",
-   "link": "https://wwd.com/business-news/mergers-acquisitions/sodalis-group-laboratoire-native-acquisition-phyto-lierac-roger-gallet-1239498933/",
+   "title": "Los Buffett y su fortuna",
+   "headline": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
+   "source": "NYT",
+   "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
    "photo_credit": null
   },
   {
-   "title": "Ciberataque a Sainsbury's",
-   "headline": "Sainsbury’s hit by cyber-attack",
-   "source": "Drapers",
-   "link": "https://www.drapersonline.com/news/sainsburys-hit-by-cyber-attack",
-   "photo_credit": null
-  },
-  {
-   "title": "Slam Jam y Wivian's Factory",
-   "headline": "Slam Jam affida a Wivian’s Factory la gestione commerciale del portfolio nel Nord Italia",
+   "title": "Moncler Grenoble en Courchevel",
+   "headline": "Moncler Grenoble sceglie Courchevel per la prima boutique francese",
    "source": "Pambianco",
-   "link": "https://www.pambianconews.com/2026/12/16/slam-jam-affida-a-wivians-factory-la-gestione-commerciale-del-portfolio-nel-nord-italia-503562/",
+   "link": "https://www.pambianconews.com/2026/12/16/moncler-grenoble-sceglie-courchevel-per-la-prima-boutique-francese-503617/",
    "photo_credit": null
   },
   {
-   "title": "Amazon Now llega a 300 ciudades",
-   "headline": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
-   "source": "WWD",
-   "link": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813/",
+   "title": "Estudio gratis para diseñadores",
+   "headline": "BFC and The King’s Foundation open free studio for emerging designers",
+   "source": "The Industry",
+   "link": "https://www.theindustry.fashion/bfc-and-the-kings-foundation-open-free-studio-for-emerging-designers/",
    "photo_credit": null
   },
   {
-   "title": "Air Force 1 con corazón",
-   "headline": "Nike Cleverly Transforms the Heel of This Valentine’s Day Air Force 1 Into a Heart",
+   "title": "Burberry exhibe su archivo",
+   "headline": "EXCLUSIVE: You Can See Everything, Burberry Takes Its 170-Year Archive to Shanghai",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/sneaker-news/nike-air-force-1-valentines-day-release-date-ja7843-010-1239500478/",
+   "link": "https://wwd.com/fashion-news/fashion-features/burberry-shanghai-ever-forward-exhibition-1239498222/",
+   "photo_credit": null
+  },
+  {
+   "title": "Comité Colbert con IA",
+   "headline": "Comité Colbert Gives French Luxury an AI-Powered Voice",
+   "source": "WWD",
+   "link": "https://wwd.com/fashion-news/fashion-scoops/comite-colbert-louise-ai-guide-launch-napster-1239500767/",
    "photo_credit": null
   }
  ]
