@@ -1,44 +1,44 @@
 {
  "date": "2026-12-16",
  "edition": "latam",
- "duration": 63.6,
+ "duration": 67.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "Adidas crece en ropa, joyería y moda circular marcan la agenda",
+ "hook": "Moda mexicana brilla hoy en pasarelas, política y cultura urbana",
  "items": [
   {
-   "title": "Adidas: ropa crece, calzado frena",
-   "headline": "While sales of Adidas apparel are growing, the footwear business is stagnating—a reflection of shifting consumer preferences",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/while-sales-of-adidas-apparel-are-growing-the-footwear-business-is-stagnating-a-reflection-of-shifting-consumer-preferences/",
+   "title": "Bordado oaxaqueño en el G20",
+   "headline": "¿Quién es Boris García Ildefonso, el diseñador oaxaqueño que bordó el vestido de Claudia Sheinbaum en el G20?",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/estilo/2026/12/15/quien-es-boris-garcia-ildefonso-el-disenador-oaxaqueno-que-bordo-el-vestido-de-claudia-sheinbaum-en-el-g20/",
    "photo_credit": null
   },
   {
-   "title": "EMWA estrena espacio de alta joyería",
-   "headline": "EMWA inaugura un nuevo espacio para hacer de la joyería una experiencia extraordinaria",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/emwa-inaugura-un-nuevo-espacio-en-su-tienda-de-san-pedro-garza",
+   "title": "Intermoda 86 alista modelos",
+   "headline": "Intermoda alista pasarelas de su edición 86 con casting de modelos",
+   "source": "El Informador",
+   "link": "https://www.informador.mx/entretenimiento/intermoda-alista-pasarelas-de-su-edicion-86-con-casting-de-modelos-20261212-0083.html",
    "photo_credit": null
   },
   {
-   "title": "Ropa gratis en Utopías CDMX",
-   "headline": "Intercambia ropa gratis en CDMX: conoce las Estaciones de Moda Circular de las Utopías",
-   "source": "Maya Comunicación",
-   "link": "https://mayacomunicacion.com.mx/intercambia-ropa-gratis-en-cdmx-conoce-las-estaciones-de-moda-circular-de-las-utopias/",
-   "photo_credit": null
-  },
-  {
-   "title": "Maratón de cine navideño",
-   "headline": "Las mejores películas navideñas de los 2000 que son ideales para la temporada",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/peliculas-de-navidad-de-los-2000",
-   "photo_credit": null
-  },
-  {
-   "title": "Corea pide aranceles cero para K-Beauty",
-   "headline": "Corea del Sur pide a México exención de aranceles para el K-Beauty",
+   "title": "IA amenaza empleos creativos",
+   "headline": "De contadores a diseñadores: los empleos más amenazados por la inteligencia artificial",
    "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/internacionales/corea-sur-pide-mexico-exencion-aranceles-k-beauty-20261215-849177.html",
+   "link": "https://www.eleconomista.com.mx/tecnologia/contadores-disenadores-empleos-amenazados-inteligencia-artificial-20261215-849199.html",
    "photo_credit": null
+  },
+  {
+   "title": "Citizen y Doctor Doom",
+   "headline": "Citizen lanza un reloj inspirado en Doctor Doom, el personaje de Robert Downey Jr. en Avengers: Doomsday, que se carga con la luz",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/reloj-citizen-avengers-doctor-doomaw5027-44w-precio-disponibilidad-15-12-2026",
+   "photo_credit": null
+  },
+  {
+   "title": "Sneakers and Trucks en CDMX",
+   "headline": "Sneakers and Trucks impulsa la cultura urbana y las marcas mexicanas en CDMX",
+   "source": "El Sol de México",
+   "link": "https://oem.com.mx/la-prensa/cultura/sneakers-and-trucks-impulsa-la-cultura-urbana-y-las-marcas-mexicanas-en-cdmx-33592915",
+   "photo_credit": "Foto: Mark Morgan Trinidad A · CC BY 2.0"
   }
  ]
 }
