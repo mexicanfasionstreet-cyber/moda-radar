@@ -1,44 +1,44 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "edition": "latam",
- "duration": 65.6,
+ "duration": 63.6,
  "script_source": "IA (deepseek-chat)",
- "hook": "La moda latina brilla hoy en Milán, París y México",
+ "hook": "Adidas crece en ropa, joyería y moda circular marcan la agenda",
  "items": [
   {
-   "title": "Colombia debuta en Milán",
-   "headline": "La Petite Mort llevará por primera vez su sastrería colombiana a Milán Fashion Week 2027",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/la-petite-mort-debutara-en-milan-fashion-week-2027",
-   "photo_credit": null
-  },
-  {
-   "title": "Suburbia anuncia liquidación 2026",
-   "headline": "Suburbia anuncia su Gran Venta de Liquidación 2026 con ofertas en ropa, tecnología y hogar",
+   "title": "Adidas: ropa crece, calzado frena",
+   "headline": "While sales of Adidas apparel are growing, the footwear business is stagnating—a reflection of shifting consumer preferences",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/suburbia-anuncia-su-gran-venta-de-liquidacion-2026-con-ofertas-en-ropa-tecnologia-y-hogar/",
+   "link": "https://www.merca20.com/while-sales-of-adidas-apparel-are-growing-the-footwear-business-is-stagnating-a-reflection-of-shifting-consumer-preferences/",
    "photo_credit": null
   },
   {
-   "title": "Moda indígena inspira colección",
-   "headline": "Moda indígena de Sheinbaum inspira colección; reivindican trabajo de artesanos",
-   "source": "Excélsior",
-   "link": "https://www.excelsior.com.mx/cultura/moda-indigena-sheinbaum-inspira-coleccion-reivindican-artesanos",
+   "title": "EMWA estrena espacio de alta joyería",
+   "headline": "EMWA inaugura un nuevo espacio para hacer de la joyería una experiencia extraordinaria",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/emwa-inaugura-un-nuevo-espacio-en-su-tienda-de-san-pedro-garza",
    "photo_credit": null
   },
   {
-   "title": "Poggio desfila en París",
-   "headline": "Julieta Poggio desfiló en París con el lookoriginal de Emily in Paris y llevó la alta costura argentina a la alfombra roja",
-   "source": "Para Ti",
-   "link": "https://www.parati.com.ar/moda/julieta-poggio-desfilo-en-paris-con-el-lookoriginal-de-emily-in-paris-y-llevo-la-alta-costura-argentina-a-la-alfombra-roja/",
+   "title": "Ropa gratis en Utopías CDMX",
+   "headline": "Intercambia ropa gratis en CDMX: conoce las Estaciones de Moda Circular de las Utopías",
+   "source": "Maya Comunicación",
+   "link": "https://mayacomunicacion.com.mx/intercambia-ropa-gratis-en-cdmx-conoce-las-estaciones-de-moda-circular-de-las-utopias/",
    "photo_credit": null
   },
   {
-   "title": "Milán abre su semana masculina",
-   "headline": "Semana de la moda masculina de Milán: del debut de Woolrich al regreso de Dsquared2",
-   "source": "FashionNetwork México",
-   "link": "https://mx.fashionnetwork.com/news/Semana-de-la-moda-masculina-de-milan-del-debut-de-woolrich-al-regreso-de-dsquared2,1893062.html",
-   "photo_credit": "Foto: maveric2003 · CC BY 2.0"
+   "title": "Maratón de cine navideño",
+   "headline": "Las mejores películas navideñas de los 2000 que son ideales para la temporada",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/peliculas-de-navidad-de-los-2000",
+   "photo_credit": null
+  },
+  {
+   "title": "Corea pide aranceles cero para K-Beauty",
+   "headline": "Corea del Sur pide a México exención de aranceles para el K-Beauty",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/internacionales/corea-sur-pide-mexico-exencion-aranceles-k-beauty-20261215-849177.html",
+   "photo_credit": null
   }
  ]
 }
