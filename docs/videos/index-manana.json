@@ -1,43 +1,43 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "edition": "general",
- "duration": 61.2,
+ "duration": 70.1,
  "script_source": "IA (deepseek-chat)",
- "hook": "La moda hoy: lujo, archivos, talento joven y una fortuna histórica",
+ "hook": "Moda, belleza y retail: las claves de hoy en 55 segundos",
  "items": [
   {
-   "title": "Los Buffett y su fortuna",
-   "headline": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
+   "title": "Kalogeras lanzan Tossi en Target",
+   "headline": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
+   "source": "WWD",
+   "link": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/",
+   "photo_credit": null
+  },
+  {
+   "title": "Vintage de lujo en Aspen todo el año",
+   "headline": "What Goes Around Comes Around Opens Permanent Aspen Store, Cementing Year-Round Presence",
+   "source": "WWD",
+   "link": "https://wwd.com/business-news/retail/what-goes-around-comes-around-permanent-aspen-store-1239488379/",
+   "photo_credit": null
+  },
+  {
+   "title": "Máquinas que venden flores en París",
+   "headline": "These Paris Vending Machines Sell Flowers, Not Snacks",
+   "source": "WWD",
+   "link": "https://wwd.com/eye/lifestyle/flowers-bouquet-paris-vending-machine-1239499313/",
+   "photo_credit": null
+  },
+  {
+   "title": "Duelo y preguntas incómodas",
+   "headline": "I’ve Been Dodging People to Avoid Telling Them That My Son Died. Help!",
    "source": "NYT",
-   "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
+   "link": "https://www.nytimes.com/2026/12/16/style/suicide-loss-survivors-conversation.html",
    "photo_credit": null
   },
   {
-   "title": "Moncler Grenoble en Courchevel",
-   "headline": "Moncler Grenoble sceglie Courchevel per la prima boutique francese",
-   "source": "Pambianco",
-   "link": "https://www.pambianconews.com/2026/12/16/moncler-grenoble-sceglie-courchevel-per-la-prima-boutique-francese-503617/",
-   "photo_credit": null
-  },
-  {
-   "title": "Estudio gratis para diseñadores",
-   "headline": "BFC and The King’s Foundation open free studio for emerging designers",
-   "source": "The Industry",
-   "link": "https://www.theindustry.fashion/bfc-and-the-kings-foundation-open-free-studio-for-emerging-designers/",
-   "photo_credit": null
-  },
-  {
-   "title": "Burberry exhibe su archivo",
-   "headline": "EXCLUSIVE: You Can See Everything, Burberry Takes Its 170-Year Archive to Shanghai",
-   "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-features/burberry-shanghai-ever-forward-exhibition-1239498222/",
-   "photo_credit": null
-  },
-  {
-   "title": "Comité Colbert con IA",
-   "headline": "Comité Colbert Gives French Luxury an AI-Powered Voice",
-   "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-scoops/comite-colbert-louise-ai-guide-launch-napster-1239500767/",
+   "title": "Cambios creativos y resale de lujo",
+   "headline": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+   "source": "Fashionista",
+   "link": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
    "photo_credit": null
   }
  ]

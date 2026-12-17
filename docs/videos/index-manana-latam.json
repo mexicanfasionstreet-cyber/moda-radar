@@ -1,44 +1,30 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "edition": "latam",
- "duration": 67.6,
+ "duration": 46.0,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda mexicana brilla hoy en pasarelas, política y cultura urbana",
+ "hook": "Suburbia descuenta hasta 50 % y Latinoamérica brilla en Moscú",
  "items": [
   {
-   "title": "Bordado oaxaqueño en el G20",
-   "headline": "¿Quién es Boris García Ildefonso, el diseñador oaxaqueño que bordó el vestido de Claudia Sheinbaum en el G20?",
-   "source": "El Financiero",
-   "link": "https://www.elfinanciero.com.mx/estilo/2026/12/15/quien-es-boris-garcia-ildefonso-el-disenador-oaxaqueno-que-bordo-el-vestido-de-claudia-sheinbaum-en-el-g20/",
+   "title": "Suburbia descuenta hasta 50 %",
+   "headline": "Regalos para Todos: ¿cuándo termina la promoción de Suburbia que te da hasta 50 % de descuento en ropa?",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/regalos-para-todos-cuando-termina-la-promocion-de-suburbia-que-te-da-hasta-50-de-descuento-en-ropa/",
    "photo_credit": null
   },
   {
-   "title": "Intermoda 86 alista modelos",
-   "headline": "Intermoda alista pasarelas de su edición 86 con casting de modelos",
-   "source": "El Informador",
-   "link": "https://www.informador.mx/entretenimiento/intermoda-alista-pasarelas-de-su-edicion-86-con-casting-de-modelos-20261212-0083.html",
+   "title": "Latinoamérica brilla en Moscú",
+   "headline": "Latinoamérica se luce en la pasarela de Moscow Fashion Week",
+   "source": "Publimetro México",
+   "link": "https://www.publimetro.com.mx/plus/2026/12/14/latinoamerica-se-luce-en-la-pasarela-de-moscow-fashion-week/",
    "photo_credit": null
   },
   {
-   "title": "IA amenaza empleos creativos",
-   "headline": "De contadores a diseñadores: los empleos más amenazados por la inteligencia artificial",
-   "source": "El Economista",
-   "link": "https://www.eleconomista.com.mx/tecnologia/contadores-disenadores-empleos-amenazados-inteligencia-artificial-20261215-849199.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Citizen y Doctor Doom",
-   "headline": "Citizen lanza un reloj inspirado en Doctor Doom, el personaje de Robert Downey Jr. en Avengers: Doomsday, que se carga con la luz",
-   "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/reloj-citizen-avengers-doctor-doomaw5027-44w-precio-disponibilidad-15-12-2026",
-   "photo_credit": null
-  },
-  {
-   "title": "Sneakers and Trucks en CDMX",
-   "headline": "Sneakers and Trucks impulsa la cultura urbana y las marcas mexicanas en CDMX",
-   "source": "El Sol de México",
-   "link": "https://oem.com.mx/la-prensa/cultura/sneakers-and-trucks-impulsa-la-cultura-urbana-y-las-marcas-mexicanas-en-cdmx-33592915",
-   "photo_credit": "Foto: Mark Morgan Trinidad A · CC BY 2.0"
+   "title": "Benito Santos en CDMX",
+   "headline": "Benito Santos - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2019 - Ciudad de México",
+   "source": "FashionNetwork España",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Benito-Santos,34610.html",
+   "photo_credit": "Foto: Wonderlane · CC0"
   }
  ]
 }
