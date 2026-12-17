@@ -1,43 +1,43 @@
 {
  "date": "2026-12-17",
  "edition": "general",
- "duration": 59.3,
+ "duration": 78.5,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda hoy: precios, marcas y nuevos fichajes",
+ "hook": "Nike decepciona, Donna Karan apuesta artesanal y la sostenibilidad en contradicción",
  "items": [
   {
-   "title": "Marca baja precios en crisis",
-   "headline": "How This Indie Skin-Care Brand Is Able to Drop Prices in an Uncertain Market (Best of 2026)",
-   "source": "Fashionista",
-   "link": "https://fashionista.com/2026/12/dieux-skin-care-deliverance-price-drop-charlotte-palermino-interview-2",
-   "photo_credit": null
-  },
-  {
-   "title": "SGM cede marca BHV",
-   "headline": "SGM Gives Up BHV Trademark as Department Store Preps for Court Hearing",
+   "title": "Nike no alcanza expectativas",
+   "headline": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/bhv-trademark-transfer-paris-court-hearing-1239503301/",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/nike-nke-q2-2027-earnings-miss-stock-price-1239504687/",
    "photo_credit": null
   },
   {
-   "title": "Me + Em ficha a Malik",
-   "headline": "Me + Em appoints new chief product officer",
-   "source": "Drapers",
-   "link": "https://www.drapersonline.com/news/me-em-appoints-new-chief-product-officer",
-   "photo_credit": null
-  },
-  {
-   "title": "Aman llega a Roma",
-   "headline": "In the Throes of a Major Tourism Boom, Rome Is Getting Its Own Aman",
+   "title": "Donna Karan y lo artesanal",
+   "headline": "Donna Karan Showcases Artisanal Designs at Urban Zen Holiday Marketplace in New York",
    "source": "WWD",
-   "link": "https://wwd.com/home-design/architecture/aman-rome-new-hotel-1239503772/",
+   "link": "https://wwd.com/fashion-news/designer-luxury/donna-karan-urban-zen-holiday-marketplace-new-york-1239504361/",
    "photo_credit": null
   },
   {
-   "title": "Anya Taylor-Joy y Jude",
-   "headline": "Anya Taylor-Joy Pairs Jude Sandals With Pistachio Green Dress for ‘Dune: Part Three’ Press",
+   "title": "Estrellas en los Style Awards",
+   "headline": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jude-sandals-dune-press-1239503328/",
+   "link": "https://wwd.com/fashion-news/fashion-features/wwd-style-awards-2027-ralph-lauren-selena-gomez-1239504699/",
+   "photo_credit": null
+  },
+  {
+   "title": "Vuelve el Zoom Flight 5",
+   "headline": "Nike Is Bringing Back Jason Kidd’s First Signature Sneaker From the ’90s",
+   "source": "WWD",
+   "link": "https://wwd.com/footwear-news/sneaker-news/nike-zoom-flight-v-black-lapis-release-date-ja7837-010-1239504558/",
+   "photo_credit": null
+  },
+  {
+   "title": "Sostenibilidad en contradicción",
+   "headline": "For Sustainable Fashion, 2026 Was a Year of Contradictions",
+   "source": "Vogue",
+   "link": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions",
    "photo_credit": null
   }
  ]

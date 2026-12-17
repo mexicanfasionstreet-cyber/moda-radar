@@ -1,37 +1,44 @@
 {
  "date": "2026-12-17",
  "edition": "latam",
- "duration": 58.8,
+ "duration": 62.7,
  "script_source": "IA (deepseek-chat)",
- "hook": "Adidas Originals crece 45% y Vivienne Westwood debuta en México",
+ "hook": "Diseño de lujo, ferias solidarias y estrategias de moda",
  "items": [
   {
-   "title": "Adidas Originals crece 45% en ropa",
-   "headline": "Adidas Originals dispara 45% las ventas de ropa mientras el calzado enfrenta un mercado saturado de descuentos",
+   "title": "Grupo Mond y el lujo duradero",
+   "headline": "Grupo Mond: diseño de interiores de lujo que trasciende tendencias",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/grupo-mond-diseno-interiores-lujo",
+   "photo_credit": null
+  },
+  {
+   "title": "Feria de moda solidaria",
+   "headline": "El Taller Protegido Grupo Esperanza organiza una feria de moda",
+   "source": "El nuevo rojense",
+   "link": "https://elnuevorojense.com.ar/el-taller-protegido-grupo-esperanza-organiza-una-feria-de-moda/",
+   "photo_credit": null
+  },
+  {
+   "title": "Adidas defiende precio completo",
+   "headline": "Adidas aims to sell more products at full price, even as discounts put pressure on the sneaker market",
    "source": "Merca2.0",
-   "link": "https://www.merca20.com/adidas-originals-dispara-45-las-ventas-de-ropa-mientras-el-calzado-enfrenta-un-mercado-saturado-de-descuentos/",
+   "link": "https://www.merca20.com/adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market/",
    "photo_credit": null
   },
   {
-   "title": "Westwood debuta en América Latina",
-   "headline": "Vivienne Westwood escribió su primer capítulo en México con la pasarela Spring-Summer 2027",
-   "source": "Clx Icons",
-   "link": "https://clxicons.com/vivienne-westwood-llevo-a-mexico-su-desfile-spring-summer-2027/",
+   "title": "MDP+ y SAN de ATEEZ",
+   "headline": "Marca coreana de cosméticos apuesta por el K-pop y convierte a SAN de ATEEZ en su embajador global, anuncia regalos autografiados",
+   "source": "Merca2.0",
+   "link": "https://www.merca20.com/marca-coreana-de-cosmeticos-apuesta-por-el-k-pop-y-convierte-a-san-de-ateez-en-su-embajador-global-anuncia-regalos-autografiados/",
    "photo_credit": null
   },
   {
-   "title": "RED GLEAM para esta Navidad",
-   "headline": "RED GLEAM: Las joyas de JOSE LUIS Joyerías para regalar (o autoregalar) en Navidad",
-   "source": "Marie Claire MX",
-   "link": "https://marieclaire.com.mx/jose-luis-joyerias-red-gleam-navidad/",
+   "title": "Haaland y su Breitling de oro",
+   "headline": "Erling Haaland presume un reloj Breitling de oro rosa digno de un verdadero coleccionista",
+   "source": "GQ MX",
+   "link": "https://www.gq.com.mx/articulo/erling-haaland-reloj-breitling-premier-b21-chronograph-tourbillon-42-limited-edition-rb21204a1c1p1-precio-disponibilidad-17-12-2026",
    "photo_credit": null
-  },
-  {
-   "title": "Miphai llega a México",
-   "headline": "Miphai aterriza en México con su primer establecimiento internacional",
-   "source": "FashionNetwork España",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGI5eV9MNjBWa0NSQ01mN2F5czFXZVJPbDlsLVhPR3prcmhiZ01ob19QckxwVDR5Q0Y0V29FNU14eDVEZ294cEJlQ0lmd2hjY2stNlhubDFsMXJ6V0k2U2lWWVdhdjJWOGRCSU1COUlTRXZTRHZzbGFYTzRhTnNfOTZXVjY4NVl6WmlzajRId3FnT0xaUTZTcUFtVTg1aUE3MzJabC04VHRmZ1czUXRGSERON1VTU3It?oc=5",
-   "photo_credit": "Foto: Wonderlane · CC0"
   }
  ]
 }
