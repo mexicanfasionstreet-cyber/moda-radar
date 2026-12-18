@@ -1,44 +1,44 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition": "latam",
- "duration": 62.7,
+ "duration": 63.7,
  "script_source": "IA (deepseek-chat)",
- "hook": "Diseño de lujo, ferias solidarias y estrategias de moda",
+ "hook": "Yucatán, Chanel y Fendi marcan la agenda de moda hoy",
  "items": [
   {
-   "title": "Grupo Mond y el lujo duradero",
-   "headline": "Grupo Mond: diseño de interiores de lujo que trasciende tendencias",
-   "source": "Vogue MX",
-   "link": "https://www.vogue.mx/articulo/grupo-mond-diseno-interiores-lujo",
+   "title": "Inversión millonaria en Yucatán",
+   "headline": "Mayakuná Luxury Group proyecta inversión de 2,800 mdp en dos proyectos en Yucatán",
+   "source": "El Financiero",
+   "link": "https://www.elfinanciero.com.mx/mundo-empresa/2026/12/18/mayakuna-luxury-group-proyecta-inversion-de-2800-mdp-en-dos-proyectos-en-yucatan/",
    "photo_credit": null
   },
   {
-   "title": "Feria de moda solidaria",
-   "headline": "El Taller Protegido Grupo Esperanza organiza una feria de moda",
-   "source": "El nuevo rojense",
-   "link": "https://elnuevorojense.com.ar/el-taller-protegido-grupo-esperanza-organiza-una-feria-de-moda/",
+   "title": "FENDI celebra con Roma",
+   "headline": "FENDI presenta Holiday 2026: Una colección inspirada en Roma",
+   "source": "Marie Claire MX",
+   "link": "https://marieclaire.com.mx/fendi-holiday-2026-coleccion/",
    "photo_credit": null
   },
   {
-   "title": "Adidas defiende precio completo",
-   "headline": "Adidas aims to sell more products at full price, even as discounts put pressure on the sneaker market",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/adidas-aims-to-sell-more-products-at-full-price-even-as-discounts-put-pressure-on-the-sneaker-market/",
-   "photo_credit": null
-  },
-  {
-   "title": "MDP+ y SAN de ATEEZ",
-   "headline": "Marca coreana de cosméticos apuesta por el K-pop y convierte a SAN de ATEEZ en su embajador global, anuncia regalos autografiados",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/marca-coreana-de-cosmeticos-apuesta-por-el-k-pop-y-convierte-a-san-de-ateez-en-su-embajador-global-anuncia-regalos-autografiados/",
-   "photo_credit": null
-  },
-  {
-   "title": "Haaland y su Breitling de oro",
-   "headline": "Erling Haaland presume un reloj Breitling de oro rosa digno de un verdadero coleccionista",
+   "title": "Siete generaciones de 990",
+   "headline": "Los 7 mejores New Balance 990, clasificados según su diseño, estética y versatilidad",
    "source": "GQ MX",
-   "link": "https://www.gq.com.mx/articulo/erling-haaland-reloj-breitling-premier-b21-chronograph-tourbillon-42-limited-edition-rb21204a1c1p1-precio-disponibilidad-17-12-2026",
+   "link": "https://www.gq.com.mx/articulo/mejores-tenis-new-balance-990-modelos-clasificados",
    "photo_credit": null
+  },
+  {
+   "title": "Bazar navideño en la Condesa",
+   "headline": "Entrada gratuita y pet friendly: el bazar navideño en CDMX con ropa vintage, tatuajes, zona 420 y talleres creativos",
+   "source": "Ciudad de México Secreta",
+   "link": "https://cdmxsecreta.com/bazar-marchanta-edicion-navidena-cdmx/",
+   "photo_credit": null
+  },
+  {
+   "title": "Chanel llega a Guadalajara",
+   "headline": "Guadalajara se suma al mapa de Chanel en México con una boutique de más de 300 metros cuadrados",
+   "source": "FashionNetwork México",
+   "link": "https://mx.fashionnetwork.com/news/Guadalajara-se-suma-al-mapa-de-chanel-en-mexico-con-una-boutique-de-mas-de-300-metros-cuadrados,1893101.html",
+   "photo_credit": "Foto: eliazar · CC BY 2.0"
   }
  ]
 }
