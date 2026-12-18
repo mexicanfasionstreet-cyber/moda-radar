@@ -1,43 +1,43 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition": "general",
- "duration": 70.1,
+ "duration": 69.1,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda, belleza y retail: las claves de hoy en 55 segundos",
+ "hook": "Nike cae, Amazon se regula y la sostenibilidad textil sigue en tensión",
  "items": [
   {
-   "title": "Kalogeras lanzan Tossi en Target",
-   "headline": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
+   "title": "Nike cae 11% en el segundo trimestre",
+   "headline": "Nike Sales Drop 11% in Q2 as Turnaround Pressures Mount",
+   "source": "Vogue",
+   "link": "https://www.vogue.com/article/nike-sales-drop-11-in-q2-as-turnaround-pressures-mount",
+   "photo_credit": null
+  },
+  {
+   "title": "Nueva York regula la entrega de Amazon",
+   "headline": "Amazon Faces Possible NYC Delivery Overhaul After Council Vote",
    "source": "WWD",
-   "link": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/",
+   "link": "https://wwd.com/sourcing-journal/logistics/amazon-delivery-protection-act-new-york-city-council-vote-mamdani-1239504731/",
    "photo_credit": null
   },
   {
-   "title": "Vintage de lujo en Aspen todo el año",
-   "headline": "What Goes Around Comes Around Opens Permanent Aspen Store, Cementing Year-Round Presence",
+   "title": "Pacto textil se amplía con críticas",
+   "headline": "Brands Extend Bangladesh Safety Pact, But Pressure On Worker Rights Persists",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/what-goes-around-comes-around-permanent-aspen-store-1239488379/",
+   "link": "https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735/",
    "photo_credit": null
   },
   {
-   "title": "Máquinas que venden flores en París",
-   "headline": "These Paris Vending Machines Sell Flowers, Not Snacks",
+   "title": "Gafas de esquí con estilo",
+   "headline": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
    "source": "WWD",
-   "link": "https://wwd.com/eye/lifestyle/flowers-bouquet-paris-vending-machine-1239499313/",
+   "link": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949/",
    "photo_credit": null
   },
   {
-   "title": "Duelo y preguntas incómodas",
-   "headline": "I’ve Been Dodging People to Avoid Telling Them That My Son Died. Help!",
-   "source": "NYT",
-   "link": "https://www.nytimes.com/2026/12/16/style/suicide-loss-survivors-conversation.html",
-   "photo_credit": null
-  },
-  {
-   "title": "Cambios creativos y resale de lujo",
-   "headline": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
-   "source": "Fashionista",
-   "link": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
+   "title": "Ferrari Pre-Fall 2027",
+   "headline": "Ferrari Pre-Fall 2027: Staying in Context",
+   "source": "WWD",
+   "link": "https://wwd.com/runway/pre-fall-2027/milan/ferrari/review/",
    "photo_credit": null
   }
  ]

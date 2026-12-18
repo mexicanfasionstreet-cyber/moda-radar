@@ -1,30 +1,30 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition": "latam",
- "duration": 46.0,
+ "duration": 46.1,
  "script_source": "IA (deepseek-chat)",
- "hook": "Suburbia descuenta hasta 50 % y Latinoamérica brilla en Moscú",
+ "hook": "Denim al alza, belleza tech y calzado en crisis",
  "items": [
   {
-   "title": "Suburbia descuenta hasta 50 %",
-   "headline": "Regalos para Todos: ¿cuándo termina la promoción de Suburbia que te da hasta 50 % de descuento en ropa?",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/regalos-para-todos-cuando-termina-la-promocion-de-suburbia-que-te-da-hasta-50-de-descuento-en-ropa/",
+   "title": "Denim latino rumbo a 13.000 millones",
+   "headline": "Latinoamérica recupera el pulso del ‘denim’: rumbo a los 13.000 millones de dólares",
+   "source": "Modaes",
+   "link": "https://www.modaes.com/equipamiento/latinoamerica-recupera-el-pulso-del-denim-rumbo-a-los-13000-millones-de-dolares",
    "photo_credit": null
   },
   {
-   "title": "Latinoamérica brilla en Moscú",
-   "headline": "Latinoamérica se luce en la pasarela de Moscow Fashion Week",
-   "source": "Publimetro México",
-   "link": "https://www.publimetro.com.mx/plus/2026/12/14/latinoamerica-se-luce-en-la-pasarela-de-moscow-fashion-week/",
+   "title": "L’Oréal gradúa a Beauty in Tech",
+   "headline": "L’Oréal México amadrina la primera generación de Beauty in Tech para reducir la brecha en tecnología",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/arteseideas/l-oreal-mexico-amadrina-primera-generacion-beauty-in-tech-reducir-brecha-tecnologia-20261217-849634.html",
    "photo_credit": null
   },
   {
-   "title": "Benito Santos en CDMX",
-   "headline": "Benito Santos - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2019 - Ciudad de México",
-   "source": "FashionNetwork España",
-   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Benito-Santos,34610.html",
-   "photo_credit": "Foto: Wonderlane · CC0"
+   "title": "Contrabando golpea calzado en Jalisco",
+   "headline": "Contrabando asiático provoca caída de 30% en las ventas de calzado en Jalisco: CICEJ",
+   "source": "El Economista",
+   "link": "https://www.eleconomista.com.mx/estados/contrabando-asiatico-provoca-caida-30-ventas-calzado-jalisco-cicej-20261217-849609.html",
+   "photo_credit": null
   }
  ]
 }
