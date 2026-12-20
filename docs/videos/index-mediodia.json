@@ -1,43 +1,43 @@
 {
  "date": "2026-12-20",
  "edition": "general",
- "duration": 64.4,
+ "duration": 53.5,
  "script_source": "IA (deepseek-chat)",
- "hook": "Lujo artesanal, expansión en el Golfo y moda urbana dominan hoy",
+ "hook": "Moda hoy: formación textil, celebridades y apuestas sostenibles",
  "items": [
   {
-   "title": "King abre vitrina de lujo artesanal",
-   "headline": "Christopher King Creates a Showcase for Ultra Luxury",
+   "title": "Fondos para carreras textiles",
+   "headline": "Gaston College Receives Funding From New America And NSF To Promote Textile Careers",
+   "source": "Textile World",
+   "link": "https://www.textileworld.com/textile-world/2026/12/gaston-college-receives-funding-from-new-america-and-nsf-to-promote-textile-careers/",
+   "photo_credit": "Foto: BarbieFantasies · CC BY 2.0"
+  },
+  {
+   "title": "Charli XCX brilla en dorado",
+   "headline": "Charli XCX Glitters in Gold at Saturday Night Live After Party in New York City",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
+   "link": "https://wwd.com/pop-culture/fashion-features/charli-xcx-gold-jacket-saturday-night-live-after-party-1239507226/",
    "photo_credit": null
   },
   {
-   "title": "Chalhoub mira fuera del Golfo",
-   "headline": "Chalhoub Group Targets Major Brand Acquisition in 2027 as It Looks Beyond the Gulf",
+   "title": "Botas Hunter en la realeza",
+   "headline": "Princess Charlotte Wears Classic Hunter Rain Boots for Family Christmas Card",
    "source": "WWD",
-   "link": "https://wwd.com/business-news/mergers-acquisitions/chalhoub-group-investment-strategy-beyond-the-gulf-1239503659/",
+   "link": "https://wwd.com/footwear-news/shoe-trends/princess-charlotte-hunter-rain-boots-christmas-card-1239507317/",
    "photo_credit": null
   },
   {
-   "title": "Belleza accesible gana en Walmart",
-   "headline": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
-   "source": "WhoWhatWear",
-   "link": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+   "title": "Monforts y la eficiencia textil",
+   "headline": "Competitive Advantages And Measurable Savings From Monforts",
+   "source": "Textile World",
+   "link": "https://www.textileworld.com/textile-world/2026/12/competitive-advantages-and-measurable-savings-from-monforts/",
    "photo_credit": null
   },
   {
-   "title": "Supreme y Nike reviven el Air Max 90",
-   "headline": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
-   "source": "WWD",
-   "link": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107/",
-   "photo_credit": null
-  },
-  {
-   "title": "Cómo cuidar el satén en invierno",
-   "headline": "How to Keep Winter Weather From Ruining Your Satin Shoes",
-   "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
+   "title": "Falcó y la moda reciclada",
+   "headline": "Tamara Falcó sorprende en la Ópera con un abrigo de pelo reciclado de Isabel Preysler unido a un kimono de Zara",
+   "source": "Elle ES",
+   "link": "https://www.elle.com/es/star-style/el-estilo-de/a74753398/tamara-falco-opera-abrigo-pelo-zara-reciclado-isabel-preysler/",
    "photo_credit": null
   }
  ]
