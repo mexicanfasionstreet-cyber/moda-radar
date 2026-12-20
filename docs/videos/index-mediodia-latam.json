@@ -1,44 +1,44 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "edition": "latam",
- "duration": 66.5,
+ "duration": 61.3,
  "script_source": "IA (deepseek-chat)",
- "hook": "Moda mexicana destaca en el mundo y segunda mano crece",
+ "hook": "DJ Dahi debuta en solitario y la moda mexicana busca nuevos rostros",
  "items": [
   {
-   "title": "Segunda mano y reciclaje en auge",
-   "headline": "Moda de segunda mano y reciclaje de baterías en auge",
-   "source": "Mexico Business News",
-   "link": "https://mexicobusiness.news/es/ecommerce/news/moda-de-segunda-mano-y-reciclaje-de-baterias-en-auge?tag=ecommerce",
+   "title": "DJ Dahi lanza su álbum debut",
+   "headline": "DJ Dahi, una de las mentes más brillantes de la música negra, lanza su álbum debut: “Es un trabajo hecho con amor”",
+   "source": "Vogue MX",
+   "link": "https://www.vogue.mx/articulo/dj-dahi-entrevista-primer-album-black-boy-alternative",
    "photo_credit": null
   },
   {
-   "title": "Barbas Hats colabora con NAHMIAS",
-   "headline": "Barbas Hats lleva el streetwear mexicano al escenario internacional con una colaboración junto a NAHMIAS",
+   "title": "Intermoda busca nuevos modelos",
+   "headline": "Intermoda busca nuevos rostros para las pasarelas de su edición 86",
    "source": "La Crónica de Hoy",
-   "link": "https://www.cronica.com.mx/tendencias/2026/12/19/barbas-hats-lleva-el-streetwear-mexicano-al-escenario-internacional-con-una-colaboracion-junto-a-nahmias/",
+   "link": "https://www.cronica.com.mx/jalisco/cronomicon/2026/12/19/intermoda-busca-nuevos-rostros-para-las-pasarelas-de-su-edicion-86/",
    "photo_credit": null
   },
   {
-   "title": "Cosmética japonesa gana terreno en EU",
-   "headline": "Mientras Ulta Beauty vende productos japoneses de &honey por separado, Costco apuesta por comercializarlos en paquetes",
-   "source": "Merca2.0",
-   "link": "https://www.merca20.com/mientras-ulta-beauty-vende-productos-japoneses-de-honey-por-separado-costco-apuesta-por-comercializarlos-en-paquetes/",
-   "photo_credit": null
-  },
-  {
-   "title": "Perritos buscan familia en CDMX",
-   "headline": "Perritos peregrinos buscan familia antes de Navidad: habrá adopciones y pasarela de disfraces en la CDMX",
-   "source": "El Heraldo de México",
-   "link": "https://heraldodemexico.com.mx/nacional/2026/12/19/perritos-peregrinos-buscan-familia-antes-de-navidad-habra-adopciones-y-pasarela-de-disfraces-en-la-cdmx-2934838.html",
+   "title": "Galo Bertín en Fashion Week",
+   "headline": "Galo Bertín - Fashion Week - Desfiles - Menswear - Otoño/Invierno 2016 - Ciudad de México",
+   "source": "FashionNetwork España",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Galo-Bertin,25754.html",
    "photo_credit": "Foto: Wonderlane · CC0"
   },
   {
-   "title": "París: Wales Bonner y Jacquemus",
-   "headline": "Semana de la moda masculina de París: entre el debut de Grace Wales Bonner en Hermès y el regreso de Jacquemus",
-   "source": "FashionNetwork México",
-   "link": "https://mx.fashionnetwork.com/news/Semana-de-la-moda-masculina-de-paris-entre-el-debut-de-grace-wales-bonner-en-hermes-y-el-regreso-de-jacquemus,1894622.html",
+   "title": "Pasarela en Juchitán",
+   "headline": "Preservan la indumentaria tradicional del Istmo de Tehuantepec con pasarela en Juchitán",
+   "source": "El Heraldo de México",
+   "link": "https://heraldodemexico.com.mx/nacional/2026/12/19/preservan-la-indumentaria-tradicional-del-istmo-de-tehuantepec-con-pasarela-en-juchitan-2934906.html",
    "photo_credit": "Foto: maveric2003 · CC BY 2.0"
+  },
+  {
+   "title": "Naked Fish en Fashion Week",
+   "headline": "Naked Fish - Fashion Week - Desfiles - Mujer - Primavera/Verano 2013 - Ciudad de México",
+   "source": "FashionNetwork España",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Naked-Fish,12228.html",
+   "photo_credit": "Foto: Jurassic Blueberries · CC BY-NC 2.0"
   }
  ]
 }

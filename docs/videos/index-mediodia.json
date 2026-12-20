@@ -1,43 +1,43 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "edition": "general",
- "duration": 70.9,
+ "duration": 64.4,
  "script_source": "IA (deepseek-chat)",
- "hook": "Veronica Beard alerta sobre incidente de datos y Good American paga 9 millones",
+ "hook": "Lujo artesanal, expansión en el Golfo y moda urbana dominan hoy",
  "items": [
   {
-   "title": "Veronica Beard alerta incidente de datos",
-   "headline": "Veronica Beard Alerts Customers to Data Security Incident Involving Yotpo Service Provider",
+   "title": "King abre vitrina de lujo artesanal",
+   "headline": "Christopher King Creates a Showcase for Ultra Luxury",
    "source": "WWD",
-   "link": "https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825/",
+   "link": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
    "photo_credit": null
   },
   {
-   "title": "Good American paga 9 millones",
-   "headline": "Must Read: Good American Must Pay $9 Million to Fired Employee, Gap Inc. Cuts 124 Jobs",
-   "source": "Fashionista",
-   "link": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
-   "photo_credit": null
-  },
-  {
-   "title": "Jojo Siwa brilla con zapatillas plateadas",
-   "headline": "Jojo Siwa Sparkles in Custom Silver High-Top Sneakers at Christmas Concert in Los Angeles",
+   "title": "Chalhoub mira fuera del Golfo",
+   "headline": "Chalhoub Group Targets Major Brand Acquisition in 2027 as It Looks Beyond the Gulf",
    "source": "WWD",
-   "link": "https://wwd.com/footwear-news/shoe-trends/jojo-siwa-high-top-sneakers-christmas-concert-los-angeles-1239506773/",
+   "link": "https://wwd.com/business-news/mergers-acquisitions/chalhoub-group-investment-strategy-beyond-the-gulf-1239503659/",
    "photo_credit": null
   },
   {
-   "title": "Regalos de última hora en Macy’s",
-   "headline": "From Ugg Blankets to Prada Gift Sets, 13 Last-Minute Gifts Under $50 From Macy’s",
+   "title": "Belleza accesible gana en Walmart",
+   "headline": "The Smartest Beauty Shoppers Check Walmart First—17 Brands to Buy for Less, From Prada to Dyson",
+   "source": "WhoWhatWear",
+   "link": "https://www.whowhatwear.com/beauty/best-beauty-brands-at-walmart",
+   "photo_credit": null
+  },
+  {
+   "title": "Supreme y Nike reviven el Air Max 90",
+   "headline": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
    "source": "WWD",
-   "link": "https://wwd.com/shop/shop-fashion/best-last-minute-christmas-gifts-under-50-macys-buy-online-1239506735/",
+   "link": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107/",
    "photo_credit": null
   },
   {
-   "title": "Bienestar en boutique con SAFI",
-   "headline": "Con It’s a Medical Affair il benessere esce dallo schermo ed entra in boutique (dove i tabù non sono ammessi)",
-   "source": "Vogue IT",
-   "link": "https://www.vogue.it/article/its-a-medical-affair-consulenze-boutique",
+   "title": "Cómo cuidar el satén en invierno",
+   "headline": "How to Keep Winter Weather From Ruining Your Satin Shoes",
+   "source": "WWD",
+   "link": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
    "photo_credit": null
   }
  ]
