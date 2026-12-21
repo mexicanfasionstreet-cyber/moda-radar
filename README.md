@@ -295,3 +295,21 @@ Ninguna cápsula repite lo emitido en los **últimos 3 días** en cualquiera de 
 ediciones: ni el mismo enlace ni la misma historia contada por otro medio u otro idioma
 (registro en `docs/videos/usadas.json`). Si una franja no tiene al menos 3 noticias
 nuevas, ese día no sale esa cápsula. Solo cuentan las cápsulas que se publican.
+
+## Pausar las publicaciones
+
+Para que el robot deje de subir Shorts e historias (por ejemplo, una semana), crea en la
+raíz del repo un archivo llamado **`PAUSA`** con la fecha del último día de pausa:
+
+```
+2026-12-27
+```
+
+- Con una **fecha** (AAAA-MM-DD), no publica hasta ese día inclusive (hora de CDMX) y al
+  día siguiente vuelve solo. Puedes dejar el archivo; conviene borrarlo después.
+- Con cualquier **otra palabra** (por ejemplo `si`), la pausa dura hasta que borres el archivo.
+- Durante la pausa el panel y el corpus se siguen actualizando; solo no se montan ni
+  publican cápsulas, y las noticias no se gastan (al volver no hay huecos raros).
+- Desde GitHub: en la página del repo, **Add file → Create new file**, nombre `PAUSA`,
+  escribe la fecha y **Commit changes**. Para quitar la pausa, abre el archivo y bórralo (🗑️).
+- Un lanzamiento manual con la casilla "publicar" marcada sí publica aunque haya pausa.

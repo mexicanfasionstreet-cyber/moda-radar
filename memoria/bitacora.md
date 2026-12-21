@@ -1,5 +1,15 @@
 # Bitácora
 
+## 2026-12-21 · interruptor de pausa
+
+El usuario quiere poder pausar las publicaciones (p. ej. una semana sin Shorts ni Stories).
+Archivo `PAUSA` en la raíz: una fecha = pausa hasta ese día inclusive (CDMX); otra palabra
+= pausa indefinida; vacío o sin archivo = normal. Lo lee el paso "Determinar la franja",
+que ahora da `publica` (programada y sin pausa, o manual con la casilla). De ahí cuelgan
+CAPSULE_REGISTRAR, el paso de publicar, el del Release y el de recuperar vídeos. En pausa
+la cápsula va en --dry-run y no gasta noticias. Las variables de GitHub no se pueden tocar
+desde la sesión de Claude (el proxy lo prohíbe), por eso es un archivo y no una variable.
+
 ## 2026-11-07 · la rotación del Release no borraba nada
 
 - El paso que elimina las cápsulas viejas filtraba con `^AAAA-MM-DD${sufijo}\.mp4$`, un

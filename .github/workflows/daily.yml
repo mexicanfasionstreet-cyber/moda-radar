@@ -77,6 +77,31 @@ jobs:
           echo "franja=$F" >> "$GITHUB_OUTPUT"
           echo "Franja: $F (UTC $h h)"
 
+          # ¿Se publica en YouTube e Instagram? Las programadas sí, salvo pausa; las
+          # manuales solo con la casilla "publicar" (que se salta la pausa).
+          publica=false
+          [ "${{ github.event_name }}" = "schedule" ] && publica=true
+          if [ "$publica" = true ] && [ -f PAUSA ]; then
+            # PAUSA: una fecha AAAA-MM-DD (pausa hasta ese día inclusive, hora CDMX)
+            # o cualquier otra palabra (pausa sin fecha). Vacío o sin archivo: publica.
+            valor=$(grep -v '^#' PAUSA | tr -d ' \r\t' | grep -v '^$' | head -1 || true)
+            hoy=$(TZ=America/Mexico_City date +%F)
+            if [[ "$valor" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              if [[ ! "$hoy" > "$valor" ]]; then
+                publica=false
+                echo "::notice::Pausa activa hasta el $valor: hoy no se publica ni se montan cápsulas."
+              else
+                echo "::notice::La pausa terminó el $valor; se publica normal (puedes borrar el archivo PAUSA)."
+              fi
+            elif [ -n "$valor" ]; then
+              publica=false
+              echo "::notice::Pausa activa sin fecha: no se publica hasta borrar el archivo PAUSA."
+            fi
+          fi
+          [ "${{ inputs.publicar }}" = "true" ] && publica=true
+          echo "publica=$publica" >> "$GITHUB_OUTPUT"
+          echo "Publica: $publica"
+
       - name: Agregar noticias y generar panel
         run: python aggregate.py --days 4
 
@@ -87,7 +112,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           CAPSULE_VOICE: ${{ vars.CAPSULE_VOICE }}
           # solo las cápsulas que se publican cuentan como emitidas (un push de prueba no gasta noticias)
-          CAPSULE_REGISTRAR: ${{ github.event_name == 'schedule' || inputs.publicar == true }}
+          CAPSULE_REGISTRAR: ${{ steps.franja.outputs.publica }}
         run: |
           mkdir -p datos
           if [ "$CAPSULE_REGISTRAR" != "true" ]; then
@@ -110,7 +135,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           CAPSULE_VOICE: ${{ vars.CAPSULE_VOICE }}
           # solo las cápsulas que se publican cuentan como emitidas (un push de prueba no gasta noticias)
-          CAPSULE_REGISTRAR: ${{ github.event_name == 'schedule' || inputs.publicar == true }}
+          CAPSULE_REGISTRAR: ${{ steps.franja.outputs.publica }}
         run: |
           if [ "$CAPSULE_REGISTRAR" != "true" ]; then
             python capsule.py --edicion latam --franja "${{ steps.franja.outputs.franja }}" --dry-run --no-llm | tail -25
@@ -127,7 +152,7 @@ jobs:
       - name: Recuperar las capsulas de hoy (corrida de prueba)
         # una prueba no monta vídeos: trae los de hoy del Release para que la web
         # que publica siga enlazando la cápsula
-        if: github.event_name != 'schedule' && inputs.publicar != true
+        if: steps.franja.outputs.publica != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -139,7 +164,7 @@ jobs:
         run: python aggregate.py --render-only
 
       - name: Publicar en YouTube e Instagram
-        if: github.event_name == 'schedule' || inputs.publicar == true
+        if: steps.franja.outputs.publica == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -168,7 +193,7 @@ jobs:
           fi
 
       - name: Archivar la capsula en el Release
-        if: github.event_name == 'schedule' || inputs.publicar == true
+        if: steps.franja.outputs.publica == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           KEEP: "60"   # capsulas que se conservan en el Release
