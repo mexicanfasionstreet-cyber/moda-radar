@@ -1,12 +1,33 @@
 {
- "generated": "2026-12-24T19:24:34.097461Z",
+ "generated": "2026-12-24T23:20:32.332456Z",
  "days": 4,
- "count": 160,
+ "count": 153,
  "sources_ok": 57,
  "sources_failed": [
   "Hypebeast"
  ],
  "items": [
+  {
+   "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
+   "link": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
+   "excerpt": "Storm Arabella cause floods, power outages and wrecked havoc on travel but is seen having little impact on holiday retail sales overall.",
+   "image": "",
+   "published": "2026-12-24T21:37:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "28a8e662a316",
+   "score": 9.55
+  },
   {
    "title": "D1 Milano × AAPE: relojes exclusivos en Lust México",
    "link": "https://gritaradio.com/d1-milano-x-aape-presentan-una-coleccion-de-relojes-de-edicion-limitada-que-fusiona-lujo-y-streetwear/",
@@ -29,27 +50,6 @@
    "score": 6.35
   },
   {
-   "title": "Pancho Dotto puso en venta su icónica mansión en San Fernando: 1.200 metros cuadrados de terreno, 4 plantas, vista al río y diseño de autor",
-   "link": "https://www.parati.com.ar/deco/pancho-dotto-puso-en-venta-su-iconica-mansion-en-san-fernando-asi-es-por-dentro/",
-   "excerpt": "Hay propiedades que cuentan historias. Y la icónica casa de Pancho Dotto , ubicada en Punta Chica, San Fernando, es una de ellas. Testigo de los años de esplendor del empresario como representante de modelos, la residencia supo…",
-   "image": "https://www.parati.com.ar/wp-content/uploads/2022/05/DESTACADA-dotto.jpg.webp",
-   "published": "2026-12-24T15:50:06Z",
-   "source": "Para Ti",
-   "source_name": "Para Ti",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "ar",
-   "tags": [
-    "diseno"
-   ],
-   "via": "",
-   "also": [],
-   "id": "301e36f49bdd",
-   "score": 6.25
-  },
-  {
    "title": "Duchess Meghan Shares a Clip of Princess Lilibet in Her New Holiday Post",
    "link": "https://www.harpersbazaar.com/celebrity/latest/a74790231/meghan-markle-shares-princess-lilibet-video-holiday-post-as-ever/",
    "excerpt": "This season is all about family, after all",
@@ -68,7 +68,7 @@
    "via": "",
    "also": [],
    "id": "ae1c5a4c588d",
-   "score": 7.98
+   "score": 7.38
   },
   {
    "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
@@ -89,7 +89,7 @@
    "via": "",
    "also": [],
    "id": "d86ed40cc46d",
-   "score": 8.45
+   "score": 7.85
   },
   {
    "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
@@ -110,7 +110,7 @@
    "via": "",
    "also": [],
    "id": "0d3e32fc156a",
-   "score": 8.75
+   "score": 8.15
   },
   {
    "title": "Snap Into the Holidays With These Luxury Crackers",
@@ -467,7 +467,7 @@
    "via": "FashionNetwork México",
    "also": [],
    "id": "20127e92dba5",
-   "score": 6.37
+   "score": 5.87
   },
   {
    "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
@@ -488,7 +488,7 @@
    "via": "",
    "also": [],
    "id": "a2876c247867",
-   "score": 7.85
+   "score": 7.35
   },
   {
    "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
@@ -509,7 +509,7 @@
    "via": "",
    "also": [],
    "id": "a5219406f235",
-   "score": 7.75
+   "score": 7.25
   },
   {
    "title": "The 7 biggest fashion and luxury business stories of 2026",
@@ -530,7 +530,7 @@
    "via": "",
    "also": [],
    "id": "68917206990c",
-   "score": 7.63
+   "score": 7.13
   },
   {
    "title": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation",
@@ -551,7 +551,7 @@
    "via": "",
    "also": [],
    "id": "68db1db7f49b",
-   "score": 7.43
+   "score": 6.93
   },
   {
    "title": "D&S Pretty Fashions achieves LEED Platinum certification with 91 points",
@@ -572,7 +572,7 @@
    "via": "",
    "also": [],
    "id": "94a2ec9bc8c4",
-   "score": 5.56
+   "score": 5.06
   },
   {
    "title": "US recyclers seek new trade rules to expand secondhand clothing exports to Mexico",
@@ -593,7 +593,7 @@
    "via": "",
    "also": [],
    "id": "3fd978c7086d",
-   "score": 5.56
+   "score": 5.06
   },
   {
    "title": "Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands",
@@ -614,7 +614,7 @@
    "via": "",
    "also": [],
    "id": "02207712be6c",
-   "score": 7.95
+   "score": 7.45
   },
   {
    "title": "Dove convierte cuatro tendencias de moda de 2027 en una colección de productos de belleza, shampoo, desodorantes y más",
@@ -635,28 +635,7 @@
    "via": "",
    "also": [],
    "id": "cf869c734746",
-   "score": 5.85
-  },
-  {
-   "title": "Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York",
-   "link": "https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688/",
-   "excerpt": "Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo's namesake label in October.",
-   "image": "",
-   "published": "2026-12-23T22:03:31Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3b07cfc88454",
-   "score": 7.65
+   "score": 5.35
   },
   {
    "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
@@ -681,27 +660,6 @@
    ],
    "id": "ec80feaece8a",
    "score": 9.7
-  },
-  {
-   "title": "Trend Vision By Wella - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2010 - Ciudad de México",
-   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Trend-Vision-By-Wella,11224.html",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-23T20:43:53Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "e21f31c606e1",
-   "score": 6.15
   },
   {
    "title": "How the week after Christmas became a sales period that rivals Black Friday",
@@ -828,27 +786,6 @@
    "also": [],
    "id": "75de2cd5206f",
    "score": 7.85
-  },
-  {
-   "title": "Cecilie Bahnsen - Fashion Week - atmosphere - Mujer - Otoño/Invierno 2026/2027 - París",
-   "link": "https://mx.fashionnetwork.com/fotogalerien/photos/Cecilie-Bahnsen,75003.html",
-   "excerpt": "Publicado por FashionNetwork México.",
-   "image": "",
-   "published": "2026-12-23T18:54:57Z",
-   "source": "Tijuana",
-   "source_name": "Diseño y pasarela en Tijuana",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.4,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "FashionNetwork México",
-   "also": [],
-   "id": "59a09da3707f",
-   "score": 5.63
   },
   {
    "title": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet",
@@ -1247,7 +1184,7 @@
    "via": "",
    "also": [],
    "id": "ddd76b9791d5",
-   "score": 6.45
+   "score": 5.95
   },
   {
    "title": "Pattern completa l’integrazione di Dyloan Bond Factory e Umbria Verde Mattioli",
@@ -1268,7 +1205,7 @@
    "via": "",
    "also": [],
    "id": "648f834afeab",
-   "score": 6.15
+   "score": 5.65
   },
   {
    "title": "Il brand di orologi Maurice Lacroix passa ai turchi di Saat&Saat per 17 mln CHF",
@@ -1289,7 +1226,7 @@
    "via": "",
    "also": [],
    "id": "1a76c62c1663",
-   "score": 7.05
+   "score": 6.55
   },
   {
    "title": "All’asta la ventiquattrore di Hermès del presidente John F. Kennedy",
@@ -1310,7 +1247,7 @@
    "via": "",
    "also": [],
    "id": "3f510d46d2ea",
-   "score": 6.15
+   "score": 5.65
   },
   {
    "title": "Saldi invernali più lunghi in Francia: il Governo concede una settimana extra",
@@ -1331,7 +1268,7 @@
    "via": "",
    "also": [],
    "id": "ad1f9456d5ef",
-   "score": 6.45
+   "score": 5.95
   },
   {
    "title": "Shopping nel Quadrilatero: Fide rileva un palazzo per 70 milioni",
@@ -1352,7 +1289,7 @@
    "via": "",
    "also": [],
    "id": "02ab38c232e6",
-   "score": 7.25
+   "score": 6.75
   },
   {
    "title": "In Pictures: Karen Millen set to relaunch bridal wear on Boxing Day",
@@ -1373,7 +1310,7 @@
    "via": "",
    "also": [],
    "id": "2c29bcedf60e",
-   "score": 6.64
+   "score": 6.14
   },
   {
    "title": "La moda in Borsa archivia un anno in profondo rosso",
@@ -1394,7 +1331,7 @@
    "via": "",
    "also": [],
    "id": "4120f70b50c4",
-   "score": 6.5
+   "score": 6.0
   },
   {
    "title": "In Review 2026: This year's big fashion appointments",
@@ -1415,7 +1352,7 @@
    "via": "",
    "also": [],
    "id": "24a753ba5ffd",
-   "score": 6.74
+   "score": 6.24
   },
   {
    "title": "Trinasolar Vertex N G3 modules selected for 380 MWp KN Srêpốk 3 floating solar project in Vietnam",
@@ -1436,7 +1373,7 @@
    "via": "",
    "also": [],
    "id": "0020ff9ca7c1",
-   "score": 5.36
+   "score": 4.86
   },
   {
    "title": "Gas Milano 1984 affida l’underwear del brand Gas a Rise",
@@ -1457,7 +1394,7 @@
    "via": "",
    "also": [],
    "id": "837533b2db56",
-   "score": 6.25
+   "score": 5.75
   },
   {
    "title": "Didar Islam from SOLARIC receives CIP Award 2027 for industrial investment",
@@ -1478,7 +1415,7 @@
    "via": "",
    "also": [],
    "id": "532b5a3a4198",
-   "score": 4.96
+   "score": 4.46
   },
   {
    "title": "GGI signs 16.4MWp rooftop solar agreement with Mosharaf Group",
@@ -1499,7 +1436,7 @@
    "via": "",
    "also": [],
    "id": "74fd9b4ee02c",
-   "score": 6.16
+   "score": 5.66
   },
   {
    "title": "Retailers to see in-store sales push this Christmas Eve",
@@ -1520,7 +1457,7 @@
    "via": "",
    "also": [],
    "id": "cb4d6e1aa8e0",
-   "score": 7.29
+   "score": 6.79
   },
   {
    "title": "Clint Eastwood fallece a los 96 años",
@@ -3014,7 +2951,7 @@
    "via": "SciELO México",
    "also": [],
    "id": "ab466d454404",
-   "score": 5.58
+   "score": 5.18
   },
   {
    "title": "Nike Kobe 6 Protro Black and Venom Green: los tenis con diseño de piel de serpiente",
@@ -3078,27 +3015,6 @@
    "also": [],
    "id": "16335c91bcd9",
    "score": 5.74
-  },
-  {
-   "title": "Super Saturday Lives Up to Expectations",
-   "link": "https://wwd.com/business-news/retail/super-saturday-shopper-traffic-surge-mri-software-1239508045/",
-   "excerpt": "MRI Software reports a big surge in shopper traffic over the weekend, though still below last year’s level.",
-   "image": "",
-   "published": "2026-12-21T17:11:18Z",
-   "source": "WWD",
-   "source_name": "WWD Business",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.5,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "a219cff1f682",
-   "score": 6.75
   },
   {
    "title": "Global Nonwovens Alliance Takes Quality And Product Safety Programs Global",
@@ -3227,6 +3143,27 @@
    "score": 5.9
   },
   {
+   "title": "What’s Worth the Splurge for Gen Z",
+   "link": "https://www.businessoffashion.com/articles/retail/gen-z-fashion-beauty-gifts-holiday-2026/",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-21T05:36:00Z",
+   "source": "BoF",
+   "source_name": "Business of Fashion",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "global",
+   "tags": [
+    "industria"
+   ],
+   "via": "The Business of Fashion",
+   "also": [],
+   "id": "679b8f51e1eb",
+   "score": 6.55
+  },
+  {
    "title": "Inside New Bulgari CEO Laura Burdese’s Plans to Bolster House Icons",
    "link": "https://www.businessoffashion.com/articles/luxury/inside-new-bulgari-ceo-laura-burdeses-plans-to-bolster-house-icons/",
    "excerpt": "",
@@ -3288,90 +3225,6 @@
    "also": [],
    "id": "ce342eae91b5",
    "score": 5.43
-  },
-  {
-   "title": "ACTING FORWARD Is Intertextile Apparel’s Progressive Trend Message For Spring / Summer 2028",
-   "link": "https://www.textileworld.com/textile-world/knitting-apparel/2026/12/acting-forward-is-intertextile-apparels-progressive-trend-message-for-spring-summer-2028/",
-   "excerpt": "SHANGHAI — December 16, 2026 — As the world grows increasingly complex, progress is no longer measured by speed alone, but also by a meaningful existence. Consumers are looking for balance from digital overload, and ACTING…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/01/Intertextile-Shanghai-Apparel-Fabrics-logo.jpg",
-   "published": "2026-12-20T20:09:26Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "d1e7e327139b",
-   "score": 4.94
-  },
-  {
-   "title": "Competitive Advantages And Measurable Savings From Monforts",
-   "link": "https://www.textileworld.com/textile-world/2026/12/competitive-advantages-and-measurable-savings-from-monforts/",
-   "excerpt": "MÖNCHENGLADBACH, Germany — December 16, 2026 — Following highly successful appearances by company specialists at both ITMA Asia + CITME in Shanghai and India ITME in Greater Noida, the Monforts Advanced Technology Center (ATC) in…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2024/03/A.-Monforts-Textilmaschinen-GmbH-Co.-KG-logo.png",
-   "published": "2026-12-20T19:53:25Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "30c5f5563151",
-   "score": 5.54
-  },
-  {
-   "title": "Gaston College Receives Funding From New America And NSF To Promote Textile Careers",
-   "link": "https://www.textileworld.com/textile-world/2026/12/gaston-college-receives-funding-from-new-america-and-nsf-to-promote-textile-careers/",
-   "excerpt": "BELMONT, N.C. — December 16, 2026 — College’s Textile Technology Program has been selected to receive funding support from the Accelerator for Community Colleges in the Innovation Economy (Accelerator). The funds will be used to…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2023/10/gaston.png",
-   "published": "2026-12-20T19:43:28Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "15746f8c6d74",
-   "score": 5.74
-  },
-  {
-   "title": "Barmag Expands Service Portfolio In India And China",
-   "link": "https://www.textileworld.com/textile-world/fiber-world/2026/12/barmag-expands-service-portfolio-in-india-and-china/",
-   "excerpt": "REMSCHEID, Geramany — December 17, 2026 — The quality of yarn bobbins has a decisive impact on the efficiency of subsequent processing steps. The bobbin-winding process is highly complex, with numerous parameters influencing the…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/02/New-BARMAG-logo.gif",
-   "published": "2026-12-20T19:30:24Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "366ec7ad87cb",
-   "score": 4.94
   }
  ]
 }
