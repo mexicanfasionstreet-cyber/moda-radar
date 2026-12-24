@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Moda Radar · 2026-12-24</title>
-<meta name="description" content="Radar diario de noticias de la industria de la moda: 161 noticias de 56 fuentes.">
+<meta name="description" content="Radar diario de noticias de la industria de la moda: 160 noticias de 57 fuentes.">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{
@@ -144,12 +144,12 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="wordmark">
       <div>
         <h1>Moda<em>/</em>Radar</h1>
-        <p class="tagline">Industria de la moda · actualizado 24/12/2026 06:55 UTC · ventana de 4 días</p>
+        <p class="tagline">Industria de la moda · actualizado 24/12/2026 19:24 UTC · ventana de 4 días</p>
       </div>
     </div>
     <div class="kpis">
-      <div class="kpi"><b id="count">161</b><span>noticias</span></div>
-      <div class="kpi"><b>56</b><span>fuentes</span></div>
+      <div class="kpi"><b id="count">160</b><span>noticias</span></div>
+      <div class="kpi"><b>57</b><span>fuentes</span></div>
       <div class="kpi"><b>2026-12-24</b><span>edición</span></div>
     </div>
   </div>
@@ -157,42 +157,66 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </div></header>
 
 <div class="controls"><div class="wrap controls-in">
-  <div class="chips"><button class="chip on" data-cat="todo">Todo<span class="n">161</span></button><button class="chip" data-cat="negocio">Negocio<span class="n">24</span></button><button class="chip" data-cat="retail">Retail<span class="n">26</span></button><button class="chip" data-cat="pasarela">Pasarela<span class="n">11</span></button><button class="chip" data-cat="sostenibilidad">Sostenibilidad<span class="n">8</span></button><button class="chip" data-cat="belleza">Belleza<span class="n">10</span></button><button class="chip" data-cat="personas">Movimientos<span class="n">9</span></button><button class="chip" data-cat="cultura">Cultura<span class="n">8</span></button><button class="chip" data-cat="diseno">Diseño<span class="n">16</span></button><button class="chip" data-cat="calzado">Calzado<span class="n">16</span></button><button class="chip" data-cat="industria">Industria<span class="n">33</span></button><button class="chip trade-toggle" id="only-trade" title="Solo prensa especializada (BoF, WWD, Drapers, Retail Dive...)">Solo especializada</button><button class="chip trade-toggle" id="only-latam" title="Solo medios de México y Latinoamérica">México y LatAm</button></div>
+  <div class="chips"><button class="chip on" data-cat="todo">Todo<span class="n">160</span></button><button class="chip" data-cat="negocio">Negocio<span class="n">25</span></button><button class="chip" data-cat="retail">Retail<span class="n">30</span></button><button class="chip" data-cat="pasarela">Pasarela<span class="n">11</span></button><button class="chip" data-cat="sostenibilidad">Sostenibilidad<span class="n">7</span></button><button class="chip" data-cat="belleza">Belleza<span class="n">11</span></button><button class="chip" data-cat="personas">Movimientos<span class="n">8</span></button><button class="chip" data-cat="cultura">Cultura<span class="n">8</span></button><button class="chip" data-cat="diseno">Diseño<span class="n">15</span></button><button class="chip" data-cat="calzado">Calzado<span class="n">15</span></button><button class="chip" data-cat="industria">Industria<span class="n">30</span></button><button class="chip trade-toggle" id="only-trade" title="Solo prensa especializada (BoF, WWD, Drapers, Retail Dive...)">Solo especializada</button><button class="chip trade-toggle" id="only-latam" title="Solo medios de México y Latinoamérica">México y LatAm</button></div>
   <div class="search">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="Buscar ( / )" autocomplete="off">
   </div>
-  <select id="src" class="src"><option value="">Todas las fuentes</option><option value="BoF">BoF</option><option value="Dazed">Dazed</option><option value="Drapers">Drapers</option><option value="Elle">Elle</option><option value="Fashionista">Fashionista</option><option value="FashionNetwork">FashionNetwork</option><option value="Ferias">Ferias</option><option value="FN">FN</option><option value="Glossy">Glossy</option><option value="GQ MX">GQ MX</option><option value="Merca2.0">Merca2.0</option><option value="Modaes">Modaes</option><option value="NYT">NYT</option><option value="Pambianco">Pambianco</option><option value="Para Ti">Para Ti</option><option value="Pasarelas MX">Pasarelas MX</option><option value="Textil MX">Textil MX</option><option value="Textile Today">Textile Today</option><option value="Textile World">Textile World</option><option value="The Industry">The Industry</option><option value="Tijuana">Tijuana</option><option value="Vogue">Vogue</option><option value="Vogue ES">Vogue ES</option><option value="Vogue MX">Vogue MX</option><option value="Vogue UK">Vogue UK</option><option value="WWD">WWD</option></select>
+  <select id="src" class="src"><option value="">Todas las fuentes</option><option value="Bazaar">Bazaar</option><option value="Bazaar UK">Bazaar UK</option><option value="BoF">BoF</option><option value="Dazed">Dazed</option><option value="Drapers">Drapers</option><option value="Elle">Elle</option><option value="Elle ES">Elle ES</option><option value="Fashionista">Fashionista</option><option value="FashionNetwork">FashionNetwork</option><option value="Ferias">Ferias</option><option value="FN">FN</option><option value="Glossy">Glossy</option><option value="GQ MX">GQ MX</option><option value="Marie Claire MX">Marie Claire MX</option><option value="Merca2.0">Merca2.0</option><option value="Modaes">Modaes</option><option value="NYT">NYT</option><option value="Pambianco">Pambianco</option><option value="Para Ti">Para Ti</option><option value="Pasarelas MX">Pasarelas MX</option><option value="Streetwear">Streetwear</option><option value="Textil MX">Textil MX</option><option value="Textile Today">Textile Today</option><option value="Textile World">Textile World</option><option value="The Industry">The Industry</option><option value="Tijuana">Tijuana</option><option value="Vogue ES">Vogue ES</option><option value="Vogue MX">Vogue MX</option><option value="Vogue UK">Vogue UK</option><option value="WWD">WWD</option></select>
 </div></div>
 
 <div class="hero"><div class="wrap">
   <h2>Lo esencial</h2>
-  <div class="hero-grid"><a class="lead" href="https://wwd.com/business-news/retail/mackintosh-london-flagship-burlington-arcade-1239507686/" target="_blank" rel="noopener" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="WWD" data-ts="2026-12-21T11:19:42Z" data-text="Mackintosh Moves London Flagship to Burlington Arcade The British outerwear specialist has relocated after a decade on Conduit Street, taking its heritage-led offering to the historic, upscale Mayfair shopping destination. WWD">
-  <img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T145107.255-150x150.png" alt="" referrerpolicy="no-referrer"><span class="shade"></span>
+  <div class="hero-grid"><a class="lead" href="https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/" target="_blank" rel="noopener" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="WWD" data-ts="2026-12-23T21:16:12Z" data-text="Arnault Family Proposes Tender Offer for Shares of Christian Dior The move is part of the possible simplification of the family’s group structures. WWD">
+  <img src="https://www.theindustry.fashion/wp-content/uploads/2026/01/SELFRIDGES-©-KRISTEN-PELOU-6-150x150.jpg" alt="" referrerpolicy="no-referrer"><span class="shade"></span>
   <div class="txt">
-    <div class="eyebrow">WWD · Retail</div>
-    <h3>Mackintosh Moves London Flagship to Burlington Arcade</h3>
-    <p>The British outerwear specialist has relocated after a decade on Conduit Street, taking its heritage-led offering to the historic, upscale Mayfair shopping destination.</p>
-  </div>
-</a><div class="sec-col"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="WWD" data-ts="2026-12-23T21:16:12Z" data-text="Arnault Family Proposes Tender Offer for Shares of Christian Dior The move is part of the possible simplification of the family’s group structures. WWD negocio">
-  <a class="thumb noimg" href="https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
-  <div class="body">
-    <h3><a href="https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/" target="_blank" rel="noopener">Arnault Family Proposes Tender Offer for Shares of Christian Dior</a></h3>
+    <div class="eyebrow">WWD · Negocio</div>
+    <h3>Arnault Family Proposes Tender Offer for Shares of Christian Dior</h3>
     <p>The move is part of the possible simplification of the family’s group structures.</p>
-    <div class="meta"><time data-ts="2026-12-23T21:16:12Z">2026-12-23</time><span class="sep"></span><span class="tag">Negocio</span></div>
   </div>
-</article><article class="card" data-card data-latam="0" data-kind="trade" data-cat="pasarela" data-src="WWD" data-ts="2026-12-24T06:01:00Z" data-text="Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more. WWD pasarela">
-  <a class="thumb noimg" href="https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+</a><div class="sec-col"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="WWD" data-ts="2026-12-24T14:00:00Z" data-text="HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course) Ahead of the Christmas Day premiere, we’re embracing our childhood nostalgia with fashion collaborations that speak to our adult tastes. WWD industria">
+  <a class="thumb noimg" href="https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
   <div class="body">
-    <h3><a href="https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/" target="_blank" rel="noopener">Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut</a></h3>
-    <p>The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more.</p>
-    <div class="meta"><time data-ts="2026-12-24T06:01:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Pasarela</span></div>
+    <h3><a href="https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815/" target="_blank" rel="noopener">HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)</a></h3>
+    <p>Ahead of the Christmas Day premiere, we’re embracing our childhood nostalgia with fashion collaborations that speak to our adult tastes.</p>
+    <div class="meta"><time data-ts="2026-12-24T14:00:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Industria</span></div>
+  </div>
+</article><article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="WWD" data-ts="2026-12-24T12:56:25Z" data-text="Snap Into the Holidays With These Luxury Crackers Dress up dinner party tables with these luxury crackers from department stores like Fortnum &amp; Mason, Harrods, Selfridges and Claridge&#x27;s. WWD retail">
+  <a class="thumb noimg" href="https://wwd.com/fashion-news/fashion-scoops/holiday-crackers-fortnum-mason-harrods-selfridges-claridges-1239507812/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+  <div class="body">
+    <h3><a href="https://wwd.com/fashion-news/fashion-scoops/holiday-crackers-fortnum-mason-harrods-selfridges-claridges-1239507812/" target="_blank" rel="noopener">Snap Into the Holidays With These Luxury Crackers</a></h3>
+    <p>Dress up dinner party tables with these luxury crackers from department stores like Fortnum &amp; Mason, Harrods, Selfridges and Claridge&#x27;s.</p>
+    <div class="meta"><time data-ts="2026-12-24T12:56:25Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article></div></div>
 </div></div>
 <section class="sec" id="negocio"><div class="wrap">
-  <h2 class="block">Negocio <span style="color:var(--dim);font-size:12px">(23)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="Glossy" data-ts="2026-12-24T05:00:00Z" data-text="The 7 biggest fashion and luxury business stories of 2026 Department store restructuring, luxury acquisitions and the expansion of resale platforms changed how fashion brands reach customers in 2026. Saks Global emerged from bankruptcy under a new name, Prada Group rebranded itself as… Glossy negocio">
+  <h2 class="block">Negocio <span style="color:var(--dim);font-size:12px">(24)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="0" data-kind="consumer" data-cat="negocio" data-src="Bazaar" data-ts="2026-12-24T15:30:19Z" data-text="Duchess Meghan Shares a Clip of Princess Lilibet in Her New Holiday Post This season is all about family, after all Bazaar negocio">
+  <a class="thumb" href="https://www.harpersbazaar.com/celebrity/latest/a74790231/meghan-markle-shares-princess-lilibet-video-holiday-post-as-ever/" target="_blank" rel="noopener"><img src="https://hips.hearstapps.com/hmg-prod/images/37ea8414-dbb4-450e-9455-77ca45db0f19.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Bazaar</span></a>
+  <div class="body">
+    <h3><a href="https://www.harpersbazaar.com/celebrity/latest/a74790231/meghan-markle-shares-princess-lilibet-video-holiday-post-as-ever/" target="_blank" rel="noopener">Duchess Meghan Shares a Clip of Princess Lilibet in Her New Holiday Post</a></h3>
+    <p>This season is all about family, after all</p>
+    <div class="meta"><time data-ts="2026-12-24T15:30:19Z">2026-12-24</time><span class="sep"></span><span class="tag">Negocio</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="consumer" data-cat="negocio" data-src="Bazaar UK" data-ts="2026-12-24T11:19:00Z" data-text="&quot;I did everything that I could&quot;: Serena WIlliams shares the mistakes that made her As she stars in a new documentary about her life and legacy, the tennis champion reflects on some of her defining moments Bazaar UK negocio">
+  <a class="thumb" href="https://www.harpersbazaar.com/uk/culture/a74788886/serena-williams-mistakes-that-made-me/" target="_blank" rel="noopener"><img src="https://hips.hearstapps.com/hmg-prod/images/7d0f7bdb-e0a6-42c0-8dbe-943036474807.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Bazaar UK</span></a>
+  <div class="body">
+    <h3><a href="https://www.harpersbazaar.com/uk/culture/a74788886/serena-williams-mistakes-that-made-me/" target="_blank" rel="noopener">&quot;I did everything that I could&quot;: Serena WIlliams shares the mistakes that made her</a></h3>
+    <p>As she stars in a new documentary about her life and legacy, the tennis champion reflects on some of her defining moments</p>
+    <div class="meta"><time data-ts="2026-12-24T11:19:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Negocio</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="Textile Today" data-ts="2026-12-24T08:34:00Z" data-text="Rahman Sports Wear Ltd. selects SCLAVOS dyeing technology through Plyvora Solutions partnership Rahman Sports Wear Limited has selected advanced fabric dyeing technology from SCLAVOS S.A. through a new collaboration with Plyvora Solutions. The partnership brings together Rahman Sports Wear Limited, Plyvora Solutions and… Textile Today negocio">
+  <a class="thumb" href="https://textiletoday.com.bd/rahman-sports-wear-limited-selects-sclavos-dyeing-technology-through-plyvora-solutions-partnership" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu50617003761798101424667_17981014254849.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
+  <div class="body">
+    <h3><a href="https://textiletoday.com.bd/rahman-sports-wear-limited-selects-sclavos-dyeing-technology-through-plyvora-solutions-partnership" target="_blank" rel="noopener">Rahman Sports Wear Ltd. selects SCLAVOS dyeing technology through Plyvora Solutions partnership</a></h3>
+    <p>Rahman Sports Wear Limited has selected advanced fabric dyeing technology from SCLAVOS S.A. through a new collaboration with Plyvora Solutions. The partnership brings together Rahman Sports Wear Limited, Plyvora Solutions and…</p>
+    <div class="meta"><time data-ts="2026-12-24T08:34:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Negocio</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="Glossy" data-ts="2026-12-24T05:00:00Z" data-text="The 7 biggest fashion and luxury business stories of 2026 Department store restructuring, luxury acquisitions and the expansion of resale platforms changed how fashion brands reach customers in 2026. Saks Global emerged from bankruptcy under a new name, Prada Group rebranded itself as… Glossy negocio">
   <a class="thumb noimg" href="https://www.glossy.co/fashion/luxury/biggest-fashion-luxury-business-stories-2026/" target="_blank" rel="noopener"><span>G</span><span class="src-badge">Glossy</span></a>
   <div class="body">
     <h3><a href="https://www.glossy.co/fashion/luxury/biggest-fashion-luxury-business-stories-2026/" target="_blank" rel="noopener">The 7 biggest fashion and luxury business stories of 2026</a></h3>
@@ -336,14 +360,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-21T14:36:52Z">2026-12-21</time><span class="sep"></span><span class="tag">Negocio</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="The Industry" data-ts="2026-12-21T10:12:28Z" data-text="Nike to freeze most hiring as CFO warns of lost market share Nike plans to freeze most hiring during the second half of its 2027 financial year and reduce business travel as it seeks to cut costs amid declining sales and market share. Chief Financial Officer Dave Denton outlined the… The Industry negocio">
-  <a class="thumb" href="https://www.theindustry.fashion/nike-to-freeze-most-hiring-as-cfo-warns-of-lost-market-share/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-71-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
-  <div class="body">
-    <h3><a href="https://www.theindustry.fashion/nike-to-freeze-most-hiring-as-cfo-warns-of-lost-market-share/" target="_blank" rel="noopener">Nike to freeze most hiring as CFO warns of lost market share</a></h3>
-    <p>Nike plans to freeze most hiring during the second half of its 2027 financial year and reduce business travel as it seeks to cut costs amid declining sales and market share. Chief Financial Officer Dave Denton outlined the…</p>
-    <div class="meta"><time data-ts="2026-12-21T10:12:28Z">2026-12-21</time><span class="sep"></span><span class="tag">Negocio</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="BoF" data-ts="2026-12-21T10:06:35Z" data-text="Kering to Record €1.2 Billion Impairment on Valentino Stake  BoF negocio">
   <a class="thumb noimg" href="https://www.businessoffashion.com/news/luxury/kering-to-record-12-billion-impairment-on-valentino-stake/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
   <div class="body">
@@ -367,19 +383,67 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <p>BELMONT, N.C. — December 16, 2026 — College’s Textile Technology Program has been selected to receive funding support from the Accelerator for Community Colleges in the Innovation Economy (Accelerator). The funds will be used to…</p>
     <div class="meta"><time data-ts="2026-12-20T19:43:28Z">2026-12-20</time><span class="sep"></span><span class="tag">Negocio</span></div>
   </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="negocio" data-src="Textile World" data-ts="2026-12-20T19:22:53Z" data-text="EDANA Confirms Geneva As Home Of INDEX™29 And Strengthens Its Long-Term Partnership With Palexpo BRUSSELS, Belgium — December 16, 2026 — EDANA, the international association representing the nonwovens and related industries, yesterday signed a contract with Palexpo SA for the organisation of INDEX 29, the World’s Leading… Textile World negocio">
-  <a class="thumb" href="https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/edana-confirms-geneva-as-home-of-index29-and-strengthens-its-long-term-partnership-with-palexpo/" target="_blank" rel="noopener"><img src="https://wordpress.textileworld.com/wp-content/uploads/2024/09/Edana-logo.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile World</span></a>
-  <div class="body">
-    <h3><a href="https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/edana-confirms-geneva-as-home-of-index29-and-strengthens-its-long-term-partnership-with-palexpo/" target="_blank" rel="noopener">EDANA Confirms Geneva As Home Of INDEX™29 And Strengthens Its Long-Term Partnership With Palexpo</a></h3>
-    <p>BRUSSELS, Belgium — December 16, 2026 — EDANA, the international association representing the nonwovens and related industries, yesterday signed a contract with Palexpo SA for the organisation of INDEX 29, the World’s Leading…</p>
-    <div class="meta"><time data-ts="2026-12-20T19:22:53Z">2026-12-20</time><span class="sep"></span><span class="tag">Negocio</span></div>
-  </div>
 </article></div>
 </div></section>
 <section class="sec" id="retail"><div class="wrap">
-  <h2 class="block">Retail <span style="color:var(--dim);font-size:12px">(25)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Glossy" data-ts="2026-12-24T05:00:00Z" data-text="The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation The American mall had a dynamic year in 2026, thanks in part to beauty-minded Gen Z shoppers. “People want to get out of the house. They want to move. They want to see other people. They want to be in a new space,” Pauline Brown… Glossy retail">
+  <h2 class="block">Retail <span style="color:var(--dim);font-size:12px">(29)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-24T10:35:23Z" data-text="Festive footfall ‘drags its heels’ on last full day of pre-Christmas trading Yesterday, 23 December, the final full shopping day before Christmas, saw a 68% week-on-week boost from last-minute shoppers. However, year-on-year UK retail footfall for the same day fell by 5.8%. High streets experienced the… The Industry retail">
+  <a class="thumb" href="https://www.theindustry.fashion/festive-footfall-drags-its-heels-on-last-full-day-of-pre-christmas-trading/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2024/11/Christmas-150x150.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+  <div class="body">
+    <h3><a href="https://www.theindustry.fashion/festive-footfall-drags-its-heels-on-last-full-day-of-pre-christmas-trading/" target="_blank" rel="noopener">Festive footfall ‘drags its heels’ on last full day of pre-Christmas trading</a></h3>
+    <p>Yesterday, 23 December, the final full shopping day before Christmas, saw a 68% week-on-week boost from last-minute shoppers. However, year-on-year UK retail footfall for the same day fell by 5.8%. High streets experienced the…</p>
+    <div class="meta"><time data-ts="2026-12-24T10:35:23Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-24T10:00:45Z" data-text="In Review 2026: Fashion&#x27;s biggest store openings, refurbs and expansions From Hermès opening its largest European store on New Bond Street to Inditex choosing Liverpool for Lefties’ UK debut, some of fashion’s biggest names made significant investments in their retail estates in 2026. New store… The Industry retail">
+  <a class="thumb" href="https://www.theindustry.fashion/in-review-2026-fashions-biggest-store-openings-refurbs-and-expansions/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T133413.264-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+  <div class="body">
+    <h3><a href="https://www.theindustry.fashion/in-review-2026-fashions-biggest-store-openings-refurbs-and-expansions/" target="_blank" rel="noopener">In Review 2026: Fashion&#x27;s biggest store openings, refurbs and expansions</a></h3>
+    <p>From Hermès opening its largest European store on New Bond Street to Inditex choosing Liverpool for Lefties’ UK debut, some of fashion’s biggest names made significant investments in their retail estates in 2026. New store…</p>
+    <div class="meta"><time data-ts="2026-12-24T10:00:45Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="consumer" data-cat="retail" data-src="Elle ES" data-ts="2026-12-24T08:15:00Z" data-text="Un nuevo hotel boutique de lujo frente a la Giralda en uno de los edificios residenciales más emblemáticos del regionalismo andaluz Serras Sevilla abre en plena Avenida de la Constitución, en la antigua Casa de Álvaro Dávila. El hotel recupera un edificio regionalista del arquitecto de la Plaza de España y suma a su propuesta el restaurante Fismuler. Elle ES retail">
+  <a class="thumb" href="https://www.elle.com/es/living/viajes/a74687948/serras-sevilla-hotel-anibal-gonzalez-fismuler/" target="_blank" rel="noopener"><img src="https://hips.hearstapps.com/hmg-prod/images/e18ac452-352e-48e8-91e2-247ee55c460e.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Elle ES</span></a>
+  <div class="body">
+    <h3><a href="https://www.elle.com/es/living/viajes/a74687948/serras-sevilla-hotel-anibal-gonzalez-fismuler/" target="_blank" rel="noopener">Un nuevo hotel boutique de lujo frente a la Giralda en uno de los edificios residenciales más emblemáticos del regionalismo andaluz</a></h3>
+    <p>Serras Sevilla abre en plena Avenida de la Constitución, en la antigua Casa de Álvaro Dávila. El hotel recupera un edificio regionalista del arquitecto de la Plaza de España y suma a su propuesta el restaurante Fismuler.</p>
+    <div class="meta"><time data-ts="2026-12-24T08:15:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Drapers" data-ts="2026-12-24T08:00:25Z" data-text="Drapers daily news 24/12/2026 Here are today&#x27;s key fashion retail news stories… - Pre-Christmas footfall dips despite late surge drapersonline.com/smsx - Arnault family puts forward tender offer for remaining Dior shares drapersonline.com/dw6q - Cyber-attack… Drapers retail">
+  <a class="thumb noimg" href="https://www.drapersonline.com/news/drapers-daily-news-15-09-2026" target="_blank" rel="noopener"><span>D</span><span class="src-badge">Drapers</span></a>
+  <div class="body">
+    <h3><a href="https://www.drapersonline.com/news/drapers-daily-news-15-09-2026" target="_blank" rel="noopener">Drapers daily news 24/12/2026</a></h3>
+    <p>Here are today&#x27;s key fashion retail news stories… - Pre-Christmas footfall dips despite late surge drapersonline.com/smsx - Arnault family puts forward tender offer for remaining Dior shares drapersonline.com/dw6q - Cyber-attack…</p>
+    <div class="meta"><time data-ts="2026-12-24T08:00:25Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Drapers" data-ts="2026-12-24T07:49:24Z" data-text="Pre-Christmas footfall dips despite late surge Visits to UK retail destinations remained 3.8% lower year on year on 22 December, despite a sharp week-on-week rise, according to data from MRI Software. The post Pre-Christmas footfall dips despite late surge appeared first on… Drapers retail">
+  <a class="thumb noimg" href="https://www.drapersonline.com/news/pre-christmas-footfall-dips-despite-late-surge" target="_blank" rel="noopener"><span>D</span><span class="src-badge">Drapers</span></a>
+  <div class="body">
+    <h3><a href="https://www.drapersonline.com/news/pre-christmas-footfall-dips-despite-late-surge" target="_blank" rel="noopener">Pre-Christmas footfall dips despite late surge</a></h3>
+    <p>Visits to UK retail destinations remained 3.8% lower year on year on 22 December, despite a sharp week-on-week rise, according to data from MRI Software. The post Pre-Christmas footfall dips despite late surge appeared first on…</p>
+    <div class="meta"><time data-ts="2026-12-24T07:49:24Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-24T07:00:39Z" data-text="Faster parcel reform, a route back to Europe and lower costs: What fashion leaders want from Government in 2027 Faster action on cheap imports, a way back into Europe&#x27;s single market and a lid on costs. As the year draws to a close, the C hief Executives at ASOS, Superdry and the British Retail Consortium have set out what they want from… The Industry retail">
+  <a class="thumb" href="https://www.theindustry.fashion/what-fashion-leaders-from-asos-superdry-brc-want-from-government-in-2027/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T090533.784-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+  <div class="body">
+    <h3><a href="https://www.theindustry.fashion/what-fashion-leaders-from-asos-superdry-brc-want-from-government-in-2027/" target="_blank" rel="noopener">Faster parcel reform, a route back to Europe and lower costs: What fashion leaders want from Government in 2027</a></h3>
+    <p>Faster action on cheap imports, a way back into Europe&#x27;s single market and a lid on costs. As the year draws to a close, the C hief Executives at ASOS, Superdry and the British Retail Consortium have set out what they want from…</p>
+    <div class="meta"><time data-ts="2026-12-24T07:00:39Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-24T06:30:21Z" data-text="Boxing Day spending expected to fall as shoppers tighten festive budgets UK retail spending on Boxing Day is forecast to fall 2.1% year-on-year to £3.73 billion, although it is still expected to be the biggest sales day between Christmas Day and New Year’s Eve. Across the seven days from 25 to 31… The Industry retail">
+  <a class="thumb" href="https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2024/12/Christmas-150x150.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+  <div class="body">
+    <h3><a href="https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/" target="_blank" rel="noopener">Boxing Day spending expected to fall as shoppers tighten festive budgets</a></h3>
+    <p>UK retail spending on Boxing Day is forecast to fall 2.1% year-on-year to £3.73 billion, although it is still expected to be the biggest sales day between Christmas Day and New Year’s Eve. Across the seven days from 25 to 31…</p>
+    <div class="meta"><time data-ts="2026-12-24T06:30:21Z">2026-12-24</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Glossy" data-ts="2026-12-24T05:00:00Z" data-text="The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation The American mall had a dynamic year in 2026, thanks in part to beauty-minded Gen Z shoppers. “People want to get out of the house. They want to move. They want to see other people. They want to be in a new space,” Pauline Brown… Glossy retail">
   <a class="thumb noimg" href="https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation/" target="_blank" rel="noopener"><span>G</span><span class="src-badge">Glossy</span></a>
   <div class="body">
     <h3><a href="https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation/" target="_blank" rel="noopener">The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation</a></h3>
@@ -435,14 +499,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-23T08:12:21Z">2026-12-23</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Drapers" data-ts="2026-12-23T08:00:25Z" data-text="Drapers daily news 23/12/2026 Here are today&#x27;s key fashion retail news stories… - Citizens of Humanity Group makes menswear appointments drapersonline.com/xqlo - Retailers to see in-store sales push this Christmas Eve drapersonline.com/3pkx - Mackintosh… Drapers retail">
-  <a class="thumb noimg" href="https://www.drapersonline.com/news/drapers-daily-news-15-09-2026" target="_blank" rel="noopener"><span>D</span><span class="src-badge">Drapers</span></a>
-  <div class="body">
-    <h3><a href="https://www.drapersonline.com/news/drapers-daily-news-15-09-2026" target="_blank" rel="noopener">Drapers daily news 23/12/2026</a></h3>
-    <p>Here are today&#x27;s key fashion retail news stories… - Citizens of Humanity Group makes menswear appointments drapersonline.com/xqlo - Retailers to see in-store sales push this Christmas Eve drapersonline.com/3pkx - Mackintosh…</p>
-    <div class="meta"><time data-ts="2026-12-23T08:00:25Z">2026-12-23</time><span class="sep"></span><span class="tag">Retail</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="WWD" data-ts="2026-12-23T05:01:00Z" data-text="The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants While designer brands have long been skeptical of Amazon and the other big online marketplace businesses, their scale and consumer access are becoming harder to ignore. WWD retail">
   <a class="thumb noimg" href="https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
   <div class="body">
@@ -491,14 +547,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T16:14:38Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Drapers" data-ts="2026-12-22T16:00:52Z" data-text="The challenges facing fashion retail in 2027 As 2027 approaches, Drapers explores some of the biggest challenges facing the fashion retail sector in the coming year. The post The challenges facing fashion retail in 2027 appeared first on Drapers . Drapers retail">
-  <a class="thumb noimg" href="https://www.drapersonline.com/insight/analysis/the-challenges-facing-fashion-retail-in-2027" target="_blank" rel="noopener"><span>D</span><span class="src-badge">Drapers</span></a>
-  <div class="body">
-    <h3><a href="https://www.drapersonline.com/insight/analysis/the-challenges-facing-fashion-retail-in-2027" target="_blank" rel="noopener">The challenges facing fashion retail in 2027</a></h3>
-    <p>As 2027 approaches, Drapers explores some of the biggest challenges facing the fashion retail sector in the coming year. The post The challenges facing fashion retail in 2027 appeared first on Drapers .</p>
-    <div class="meta"><time data-ts="2026-12-22T16:00:52Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="consumer" data-cat="retail" data-src="NYT" data-ts="2026-12-22T15:17:18Z" data-text="Shoppers Are Returning to Malls This Holiday Season In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said. NYT retail">
   <a class="thumb" href="https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html" target="_blank" rel="noopener"><img src="https://static01.nyt.com/images/2026/12/24/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">NYT</span></a>
   <div class="body">
@@ -523,14 +571,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T11:15:14Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-22T09:00:39Z" data-text="Faster parcel reform, a route back to Europe and lower costs: What fashion leaders want from Government in 2027 Faster action on cheap imports, a way back into Europe&#x27;s single market and a lid on costs. As the year draws to a close, the C hief Executives at ASOS, Superdry and the British Retail Consortium have set out what they want from… The Industry retail">
-  <a class="thumb" href="https://www.theindustry.fashion/what-fashion-leaders-from-asos-superdry-brc-want-from-government-in-2027/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T090533.784-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
-  <div class="body">
-    <h3><a href="https://www.theindustry.fashion/what-fashion-leaders-from-asos-superdry-brc-want-from-government-in-2027/" target="_blank" rel="noopener">Faster parcel reform, a route back to Europe and lower costs: What fashion leaders want from Government in 2027</a></h3>
-    <p>Faster action on cheap imports, a way back into Europe&#x27;s single market and a lid on costs. As the year draws to a close, the C hief Executives at ASOS, Superdry and the British Retail Consortium have set out what they want from…</p>
-    <div class="meta"><time data-ts="2026-12-22T09:00:39Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-22T08:45:25Z" data-text="Garage to continue UK expansion with new store at Birmingham’s Bullring Cult Canadian activewear, athleisure and denim brand Garage is gearing up to open a new store at Birmingham’s Bullring on 29 January 2027, as its UK retail expansion gathers pace. Known for its elevated off-duty essentials and… The Industry retail">
   <a class="thumb" href="https://www.theindustry.fashion/garage-to-continue-uk-expansion-with-new-store-at-birminghams-bullring/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T124709.767-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
   <div class="body">
@@ -545,6 +585,14 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <h3><a href="https://www.theindustry.fashion/last-minute-christmas-eve-shoppers-expected-to-power-1-3bn-in-uk-store-sales/" target="_blank" rel="noopener">Last-minute Christmas Eve shoppers expected to power £1.3bn in UK store sales</a></h3>
     <p>Physical stores are forecast to account for around 86% of UK retail spending on Christmas Eve, with shoppers expected to spend £1.3 billion in stores and a further £220 million online. Total spending on 24 December is forecast to…</p>
     <div class="meta"><time data-ts="2026-12-22T08:00:55Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-22T07:47:55Z" data-text="Mackintosh relocates Mayfair flagship to Burlington Arcade Heritage Scottish outerwear brand Mackintosh has relocated from its flagship store at 19 Conduit Street to a unit at 68-69 Burlington Arcade, also located in London’s Mayfair. It’s not the first time Mackintosh has relocated its… The Industry retail">
+  <a class="thumb" href="https://www.theindustry.fashion/mackintosh-relocates-mayfair-flagship-to-burlington-arcade/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T145107.255-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+  <div class="body">
+    <h3><a href="https://www.theindustry.fashion/mackintosh-relocates-mayfair-flagship-to-burlington-arcade/" target="_blank" rel="noopener">Mackintosh relocates Mayfair flagship to Burlington Arcade</a></h3>
+    <p>Heritage Scottish outerwear brand Mackintosh has relocated from its flagship store at 19 Conduit Street to a unit at 68-69 Burlington Arcade, also located in London’s Mayfair. It’s not the first time Mackintosh has relocated its…</p>
+    <div class="meta"><time data-ts="2026-12-22T07:47:55Z">2026-12-22</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Glossy" data-ts="2026-12-22T05:00:00Z" data-text="Fashion’s AI shopping agents need a better brief from brands J.Crew’s Style Advisor suggests complete outfits. At Couper, a multibrand retailer that carries independent and emerging designers, shoppers can describe an occasion and find pieces that suit it. Zalando’s assistant helps… Glossy retail">
@@ -563,14 +611,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-21T17:11:18Z">2026-12-21</time><span class="sep"></span><span class="tag">Retail</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="The Industry" data-ts="2026-12-21T10:10:12Z" data-text="In Pictures: Rodd &amp; Gunn unveils new Guildford store as UK expansion continues New Zealand-based menswear brand Rodd &amp; Gunn has unveiled its newest store at 98-100 High Street in Guildford, Surrey, at the entrance to the historic market town’s Tunsgate Quarter shopping centre. Following the brand’s ‘Lodge’… The Industry retail">
-  <a class="thumb" href="https://www.theindustry.fashion/in-pictures-rodd-gunn-unveils-new-guildford-store-as-uk-expansion-continues/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-96-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
-  <div class="body">
-    <h3><a href="https://www.theindustry.fashion/in-pictures-rodd-gunn-unveils-new-guildford-store-as-uk-expansion-continues/" target="_blank" rel="noopener">In Pictures: Rodd &amp; Gunn unveils new Guildford store as UK expansion continues</a></h3>
-    <p>New Zealand-based menswear brand Rodd &amp; Gunn has unveiled its newest store at 98-100 High Street in Guildford, Surrey, at the entrance to the historic market town’s Tunsgate Quarter shopping centre. Following the brand’s ‘Lodge’…</p>
-    <div class="meta"><time data-ts="2026-12-21T10:10:12Z">2026-12-21</time><span class="sep"></span><span class="tag">Retail</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="retail" data-src="Textile World" data-ts="2026-12-20T19:53:25Z" data-text="Competitive Advantages And Measurable Savings From Monforts MÖNCHENGLADBACH, Germany — December 16, 2026 — Following highly successful appearances by company specialists at both ITMA Asia + CITME in Shanghai and India ITME in Greater Noida, the Monforts Advanced Technology Center (ATC) in… Textile World retail">
   <a class="thumb" href="https://www.textileworld.com/textile-world/2026/12/competitive-advantages-and-measurable-savings-from-monforts/" target="_blank" rel="noopener"><img src="https://wordpress.textileworld.com/wp-content/uploads/2024/03/A.-Monforts-Textilmaschinen-GmbH-Co.-KG-logo.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile World</span></a>
   <div class="body">
@@ -581,8 +621,16 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="pasarela"><div class="wrap">
-  <h2 class="block">Pasarela <span style="color:var(--dim);font-size:12px">(10)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="1" data-kind="trade" data-cat="pasarela" data-src="Pasarelas MX" data-ts="2026-12-24T05:18:58Z" data-text="Azahel Marmolejo lleva a tres marcas mexicanas a la semana de la moda de Harbin, en China Publicado por FashionNetwork México. Pasarelas MX pasarela">
+  <h2 class="block">Pasarela <span style="color:var(--dim);font-size:12px">(11)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="pasarela" data-src="WWD" data-ts="2026-12-24T06:01:00Z" data-text="Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more. WWD pasarela">
+  <a class="thumb noimg" href="https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+  <div class="body">
+    <h3><a href="https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/" target="_blank" rel="noopener">Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut</a></h3>
+    <p>The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more.</p>
+    <div class="meta"><time data-ts="2026-12-24T06:01:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Pasarela</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="1" data-kind="trade" data-cat="pasarela" data-src="Pasarelas MX" data-ts="2026-12-24T05:18:58Z" data-text="Azahel Marmolejo lleva a tres marcas mexicanas a la semana de la moda de Harbin, en China Publicado por FashionNetwork México. Pasarelas MX pasarela">
   <a class="thumb noimg" href="https://mx.fashionnetwork.com/news/Azahel-marmolejo-lleva-a-tres-marcas-mexicanas-a-la-semana-de-la-moda-de-harbin-en-china,1898245.html" target="_blank" rel="noopener"><span>PM</span><span class="src-badge">Pasarelas MX · FashionNetwork México</span></a>
   <div class="body">
     <h3><a href="https://mx.fashionnetwork.com/news/Azahel-marmolejo-lleva-a-tres-marcas-mexicanas-a-la-semana-de-la-moda-de-harbin-en-china,1898245.html" target="_blank" rel="noopener">Azahel Marmolejo lleva a tres marcas mexicanas a la semana de la moda de Harbin, en China</a></h3>
@@ -606,28 +654,20 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-23T20:43:53Z">2026-12-23</time><span class="sep"></span><span class="tag">Pasarela</span></div>
   </div>
 </article>
+<article class="card" data-card data-latam="1" data-kind="trade" data-cat="pasarela" data-src="Tijuana" data-ts="2026-12-23T18:54:57Z" data-text="Cecilie Bahnsen - Fashion Week - atmosphere - Mujer - Otoño/Invierno 2026/2027 - París Publicado por FashionNetwork México. Tijuana pasarela">
+  <a class="thumb noimg" href="https://mx.fashionnetwork.com/fotogalerien/photos/Cecilie-Bahnsen,75003.html" target="_blank" rel="noopener"><span>T</span><span class="src-badge">Tijuana · FashionNetwork México</span></a>
+  <div class="body">
+    <h3><a href="https://mx.fashionnetwork.com/fotogalerien/photos/Cecilie-Bahnsen,75003.html" target="_blank" rel="noopener">Cecilie Bahnsen - Fashion Week - atmosphere - Mujer - Otoño/Invierno 2026/2027 - París</a></h3>
+    <p>Publicado por FashionNetwork México.</p>
+    <div class="meta"><time data-ts="2026-12-23T18:54:57Z">2026-12-23</time><span class="sep"></span><span class="tag">Pasarela</span></div>
+  </div>
+</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="pasarela" data-src="Pambianco" data-ts="2026-12-23T13:31:39Z" data-text="Big in tour. Così le fashion week si riposizionano L ’ elenco è lungo: Chanel , Dior , Louis Vuitton , ma anche Zegna e Gucci . Sono alcuni dei big del lusso che hanno ormai sdoganato il format della sfilata itinerante, intesa come défilé fuori dai momenti canonici e dal… Pambianco pasarela">
   <a class="thumb noimg" href="https://www.pambianconews.com/2026/12/23/big-in-tour-cosi-le-fashion-week-si-riposizionano-503911/" target="_blank" rel="noopener"><span>P</span><span class="src-badge">Pambianco</span></a>
   <div class="body">
     <h3><a href="https://www.pambianconews.com/2026/12/23/big-in-tour-cosi-le-fashion-week-si-riposizionano-503911/" target="_blank" rel="noopener">Big in tour. Così le fashion week si riposizionano</a></h3>
     <p>L ’ elenco è lungo: Chanel , Dior , Louis Vuitton , ma anche Zegna e Gucci . Sono alcuni dei big del lusso che hanno ormai sdoganato il format della sfilata itinerante, intesa come défilé fuori dai momenti canonici e dal…</p>
     <div class="meta"><time data-ts="2026-12-23T13:31:39Z">2026-12-23</time><span class="sep"></span><span class="tag">Pasarela</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="1" data-kind="trade" data-cat="pasarela" data-src="Tijuana" data-ts="2026-12-23T04:36:05Z" data-text="Kim Shui - Fashion Week - atmosphere - Mujer - Primavera/Verano 2026 - New York Publicado por FashionNetwork México. Tijuana pasarela">
-  <a class="thumb noimg" href="https://mx.fashionnetwork.com/fotogalerien/photos/Kim-Shui,72810.html" target="_blank" rel="noopener"><span>T</span><span class="src-badge">Tijuana · FashionNetwork México</span></a>
-  <div class="body">
-    <h3><a href="https://mx.fashionnetwork.com/fotogalerien/photos/Kim-Shui,72810.html" target="_blank" rel="noopener">Kim Shui - Fashion Week - atmosphere - Mujer - Primavera/Verano 2026 - New York</a></h3>
-    <p>Publicado por FashionNetwork México.</p>
-    <div class="meta"><time data-ts="2026-12-23T04:36:05Z">2026-12-23</time><span class="sep"></span><span class="tag">Pasarela</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="1" data-kind="trade" data-cat="pasarela" data-src="Tijuana" data-ts="2026-12-23T02:43:52Z" data-text="Luisa Beccaria - Fashion Week - atmosphere - Mujer - Otoño/Invierno 2026/2027 - Milán Publicado por FashionNetwork México. Tijuana pasarela">
-  <a class="thumb noimg" href="https://mx.fashionnetwork.com/fotogalerien/photos/Luisa-Beccaria,74724.html" target="_blank" rel="noopener"><span>T</span><span class="src-badge">Tijuana · FashionNetwork México</span></a>
-  <div class="body">
-    <h3><a href="https://mx.fashionnetwork.com/fotogalerien/photos/Luisa-Beccaria,74724.html" target="_blank" rel="noopener">Luisa Beccaria - Fashion Week - atmosphere - Mujer - Otoño/Invierno 2026/2027 - Milán</a></h3>
-    <p>Publicado por FashionNetwork México.</p>
-    <div class="meta"><time data-ts="2026-12-23T02:43:52Z">2026-12-23</time><span class="sep"></span><span class="tag">Pasarela</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="pasarela" data-src="FashionNetwork" data-ts="2026-12-22T23:24:13Z" data-text="Daniela Ferrari - Fashion Week - Desfiles - Mujer - Primavera/Verano 2013 - Ciudad de México  FashionNetwork pasarela">
@@ -654,6 +694,14 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T16:47:36Z">2026-12-22</time><span class="sep"></span><span class="tag">Pasarela</span></div>
   </div>
 </article>
+<article class="card" data-card data-latam="1" data-kind="consumer" data-cat="pasarela" data-src="Marie Claire MX" data-ts="2026-12-22T14:48:27Z" data-text="‘The Pitt 3’: Todo lo que sabemos sobre la nueva temporada de HBO Max La espera terminó para los seguidores de ‘The Pitt’ , HBO Max presentó el tráiler oficial de la tercera temporada de la aclamada serie médica protagonizada por Noah Wyle. Tras conquistar a la crítica y convertirse en uno de los… Marie Claire MX pasarela">
+  <a class="thumb" href="https://marieclaire.com.mx/the-pitt-3-fecha-estreno-trailer-elenco/" target="_blank" rel="noopener"><img src="https://marieclaire.com.mx/wp-content/uploads/2026/12/the-pitt-3-fecha-estreno-trailer-elenco-1-1024x546.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Marie Claire MX</span></a>
+  <div class="body">
+    <h3><a href="https://marieclaire.com.mx/the-pitt-3-fecha-estreno-trailer-elenco/" target="_blank" rel="noopener">‘The Pitt 3’: Todo lo que sabemos sobre la nueva temporada de HBO Max</a></h3>
+    <p>La espera terminó para los seguidores de ‘The Pitt’ , HBO Max presentó el tráiler oficial de la tercera temporada de la aclamada serie médica protagonizada por Noah Wyle. Tras conquistar a la crítica y convertirse en uno de los…</p>
+    <div class="meta"><time data-ts="2026-12-22T14:48:27Z">2026-12-22</time><span class="sep"></span><span class="tag">Pasarela</span></div>
+  </div>
+</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="pasarela" data-src="Fashionista" data-ts="2026-12-22T13:15:00Z" data-text="These 8 Pre-Fall 2027 Trends Reveal What Fashion Will Look Like Next Year Not even in December does fashion get a break from new collection debuts. Designers have been unveiling their Pre-Fall 2027 collections — intended to satiate shoppers in between spring and fall of next year — over the last few… Fashionista pasarela">
   <a class="thumb" href="https://fashionista.com/2026/12/pre-fall-2027-top-fashion-trends" target="_blank" rel="noopener"><img src="https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMTE5/pre-fall-2027-trends.png?profile=rss" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Fashionista</span></a>
   <div class="body">
@@ -664,7 +712,7 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="sostenibilidad"><div class="wrap">
-  <h2 class="block">Sostenibilidad <span style="color:var(--dim);font-size:12px">(8)</span></h2>
+  <h2 class="block">Sostenibilidad <span style="color:var(--dim);font-size:12px">(7)</span></h2>
   <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="sostenibilidad" data-src="Textile Today" data-ts="2026-12-23T03:36:00Z" data-text="From factory problems to practical research: What Bangladesh’s textile &amp; apparel sector needs Insights Factory problems should guide research priorities, with manufacturers providing access to data, equipment and production trials. Small research circles can bring academics, factory teams and students together to address… Textile Today sostenibilidad">
   <a class="thumb" href="https://textiletoday.com.bd/from-factory-problems-to-practical-research-what-bangladeshs-textile-apparel-sector-needs" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu2781942111798000419338_17980004184530.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
   <div class="body">
@@ -713,14 +761,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T04:50:00Z">2026-12-22</time><span class="sep"></span><span class="tag">Sostenibilidad</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="sostenibilidad" data-src="Textile Today" data-ts="2026-12-22T04:01:00Z" data-text="bluesign introduces independent certification for the Bluepass label Bluesign has introduced independent third-party certification for its Bluepass label to strengthen verification of environmental and chemical compliance across textile production. SGS Fimko Oy has become the first approved… Textile Today sostenibilidad">
-  <a class="thumb" href="https://textiletoday.com.bd/bluesign-introduces-independent-certification-for-the-bluepass-label" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu17164603411797911988176_1797911988600.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
-  <div class="body">
-    <h3><a href="https://textiletoday.com.bd/bluesign-introduces-independent-certification-for-the-bluepass-label" target="_blank" rel="noopener">bluesign introduces independent certification for the Bluepass label</a></h3>
-    <p>Bluesign has introduced independent third-party certification for its Bluepass label to strengthen verification of environmental and chemical compliance across textile production. SGS Fimko Oy has become the first approved…</p>
-    <div class="meta"><time data-ts="2026-12-22T04:01:00Z">2026-12-22</time><span class="sep"></span><span class="tag">Sostenibilidad</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="sostenibilidad" data-src="Textile World" data-ts="2026-12-21T16:59:09Z" data-text="Global Nonwovens Alliance Takes Quality And Product Safety Programs Global BRUSSELS, Belgium and CARY, N.C. — December 17, 2026 — The Board of the Global Nonwovens Alliance (GNA), founded by EDANA and INDA, today confirmed that the Quality and Audit Program (QAP) and the Stewardship Programs for… Textile World sostenibilidad">
   <a class="thumb" href="https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/global-nonwovens-alliance-takes-quality-and-product-safety-programs-global/" target="_blank" rel="noopener"><img src="https://wordpress.textileworld.com/wp-content/uploads/2026/12/GNA-QAP-and-Stewardship-Program-PR-Graphic.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile World</span></a>
   <div class="body">
@@ -731,8 +771,16 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="belleza"><div class="wrap">
-  <h2 class="block">Belleza <span style="color:var(--dim);font-size:12px">(10)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="1" data-kind="trade" data-cat="belleza" data-src="Merca2.0" data-ts="2026-12-24T05:29:08Z" data-text="Dove turns four 2027 fashion trends into a new beauty collection featuring shampoo, deodorant, and more Imagen generada con IA Gothic romanticism, early 2000s aesthetics, country living, and 1960s coastal fashion are the four aesthetic trends that inspired Dove to develop a new collection of beauty and personal care products. On… Merca2.0 belleza">
+  <h2 class="block">Belleza <span style="color:var(--dim);font-size:12px">(11)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="1" data-kind="trade" data-cat="belleza" data-src="Merca2.0" data-ts="2026-12-24T09:30:18Z" data-text="Korean skincare brand MDP+ names ATEEZ’s SAN global ambassador, announces giveaways featuring signed postcards Imagen generada con IA The Korean beauty industry and K-pop are joining forces once again. This time, Korean skincare brand MDP+ has named SAN , a member of the South Korean group ATEEZ , its new global ambassador as part of its… Merca2.0 belleza">
+  <a class="thumb" href="https://www.merca20.com/korean-skincare-brand-mdp-names-ateezs-san-global-ambassador-announces-giveaways-featuring-signed-postcards/" target="_blank" rel="noopener"><img src="https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm2a68863525164d8fb02e2fd66971bd8c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Merca2.0</span></a>
+  <div class="body">
+    <h3><a href="https://www.merca20.com/korean-skincare-brand-mdp-names-ateezs-san-global-ambassador-announces-giveaways-featuring-signed-postcards/" target="_blank" rel="noopener">Korean skincare brand MDP+ names ATEEZ’s SAN global ambassador, announces giveaways featuring signed postcards</a></h3>
+    <p>Imagen generada con IA The Korean beauty industry and K-pop are joining forces once again. This time, Korean skincare brand MDP+ has named SAN , a member of the South Korean group ATEEZ , its new global ambassador as part of its…</p>
+    <div class="meta"><time data-ts="2026-12-24T09:30:18Z">2026-12-24</time><span class="sep"></span><span class="tag">Belleza</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="1" data-kind="trade" data-cat="belleza" data-src="Merca2.0" data-ts="2026-12-24T05:29:08Z" data-text="Dove turns four 2027 fashion trends into a new beauty collection featuring shampoo, deodorant, and more Imagen generada con IA Gothic romanticism, early 2000s aesthetics, country living, and 1960s coastal fashion are the four aesthetic trends that inspired Dove to develop a new collection of beauty and personal care products. On… Merca2.0 belleza">
   <a class="thumb" href="https://www.merca20.com/dove-turns-four-2027-fashion-trends-into-a-new-beauty-collection-featuring-shampoo-deodorant-and-more/" target="_blank" rel="noopener"><img src="https://files.merca20.com/uploads/2026/12/ilustracion-editorial-generada-para-merca-2-0-noticias-ipm305ff2841bf04d159bcc8a2805b6069e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Merca2.0</span></a>
   <div class="body">
     <h3><a href="https://www.merca20.com/dove-turns-four-2027-fashion-trends-into-a-new-beauty-collection-featuring-shampoo-deodorant-and-more/" target="_blank" rel="noopener">Dove turns four 2027 fashion trends into a new beauty collection featuring shampoo, deodorant, and more</a></h3>
@@ -814,7 +862,7 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="personas"><div class="wrap">
-  <h2 class="block">Movimientos <span style="color:var(--dim);font-size:12px">(9)</span></h2>
+  <h2 class="block">Movimientos <span style="color:var(--dim);font-size:12px">(8)</span></h2>
   <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="personas" data-src="The Industry" data-ts="2026-12-23T12:00:52Z" data-text="Barbour warns customers after cyber attack on former reviews provider British clothing and lifestyle brand Barbour has become the latest fashion business to warn customers that hackers accessed their personal information in a cyber attack on Yotpo, its former product reviews provider. The South… The Industry personas">
   <a class="thumb" href="https://www.theindustry.fashion/barbour-warns-customers-after-cyber-attack-on-former-reviews-provider/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/01/Untitled-design-72-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
   <div class="body">
@@ -837,14 +885,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <h3><a href="https://www.glossy.co/fashion/were-getting-our-gap-back-how-ceo-richard-dickson-is-making-gap-cool-again/" target="_blank" rel="noopener">‘We’re getting our Gap back’: How CEO Richard Dickson is making Gap cool again</a></h3>
     <p>This story was originally part of the 2026 Glossy 50 feature. Click here to see all of this year’s honorees. When joining Gap Inc. as president and CEO in 2023, Richard Dickson visited the company’s archives. “It was like a…</p>
     <div class="meta"><time data-ts="2026-12-23T05:00:00Z">2026-12-23</time><span class="sep"></span><span class="tag">Movimientos</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="consumer" data-cat="personas" data-src="Vogue" data-ts="2026-12-23T02:41:40Z" data-text="Actor and Director Clint Eastwood Has Died at 96 Clint Eastwood, the Oscar-winning director and producer whose body of work left an indelible mark on American culture, died on Tuesday at his Carmel, California, home, according to a statement from his family spokesperson. He was… Vogue personas">
-  <a class="thumb noimg" href="https://www.vogue.com/slideshow/clint-eastwood-vintage-pictures" target="_blank" rel="noopener"><span>V</span><span class="src-badge">Vogue</span></a>
-  <div class="body">
-    <h3><a href="https://www.vogue.com/slideshow/clint-eastwood-vintage-pictures" target="_blank" rel="noopener">Actor and Director Clint Eastwood Has Died at 96</a></h3>
-    <p>Clint Eastwood, the Oscar-winning director and producer whose body of work left an indelible mark on American culture, died on Tuesday at his Carmel, California, home, according to a statement from his family spokesperson. He was…</p>
-    <div class="meta"><time data-ts="2026-12-23T02:41:40Z">2026-12-23</time><span class="sep"></span><span class="tag">Movimientos</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="personas" data-src="WWD" data-ts="2026-12-22T18:11:42Z" data-text="Valentino Appoints New Chief Financial Officer Iacopo Martini will join the couture house from Damiani Group next month, succeeding Paolo Brichese, who held the role for 17 years. WWD personas">
@@ -879,12 +919,12 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-21T10:20:55Z">2026-12-21</time><span class="sep"></span><span class="tag">Movimientos</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="personas" data-src="The Industry" data-ts="2026-12-21T10:00:37Z" data-text="Kering CEO reportedly criticises ‘depressed’ Gucci staff as group announces €1.2bn Valentino write-down Kering CEO Luca de Meo has reportedly blamed Gucci’s stalled turnaround on “depressed” employees, accusing them of failing to take a constructive approach to the Italian fashion house’s transformation, according to the Financial… The Industry personas">
-  <a class="thumb" href="https://www.theindustry.fashion/kering-ceo-reportedly-criticises-depressed-gucci-staff-as-group-announces-e1-2bn-valentino-write-down/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2-5-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="personas" data-src="BoF" data-ts="2026-12-21T05:30:00Z" data-text="Inside New Bulgari CEO Laura Burdese’s Plans to Bolster House Icons  BoF personas">
+  <a class="thumb noimg" href="https://www.businessoffashion.com/articles/luxury/inside-new-bulgari-ceo-laura-burdeses-plans-to-bolster-house-icons/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
   <div class="body">
-    <h3><a href="https://www.theindustry.fashion/kering-ceo-reportedly-criticises-depressed-gucci-staff-as-group-announces-e1-2bn-valentino-write-down/" target="_blank" rel="noopener">Kering CEO reportedly criticises ‘depressed’ Gucci staff as group announces €1.2bn Valentino write-down</a></h3>
-    <p>Kering CEO Luca de Meo has reportedly blamed Gucci’s stalled turnaround on “depressed” employees, accusing them of failing to take a constructive approach to the Italian fashion house’s transformation, according to the Financial…</p>
-    <div class="meta"><time data-ts="2026-12-21T10:00:37Z">2026-12-21</time><span class="sep"></span><span class="tag">Movimientos</span></div>
+    <h3><a href="https://www.businessoffashion.com/articles/luxury/inside-new-bulgari-ceo-laura-burdeses-plans-to-bolster-house-icons/" target="_blank" rel="noopener">Inside New Bulgari CEO Laura Burdese’s Plans to Bolster House Icons</a></h3>
+    
+    <div class="meta"><time data-ts="2026-12-21T05:30:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Movimientos</span></div>
   </div>
 </article></div>
 </div></section>
@@ -956,8 +996,32 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="diseno"><div class="wrap">
-  <h2 class="block">Diseño <span style="color:var(--dim);font-size:12px">(16)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="Textile Today" data-ts="2026-12-24T04:25:00Z" data-text="D&amp;S Pretty Fashions achieves LEED Platinum certification with 91 points D&amp;S Pretty Fashions Ltd., a concern of Pretty Group located in Kapasia, Gazipur, has achieved LEED Platinum certification from the U.S. Green Building Council (USGBC) under the LEED v4.1 Building Design and Construction (BD+C)… Textile Today diseno">
+  <h2 class="block">Diseño <span style="color:var(--dim);font-size:12px">(15)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="1" data-kind="consumer" data-cat="diseno" data-src="Para Ti" data-ts="2026-12-24T15:50:06Z" data-text="Pancho Dotto puso en venta su icónica mansión en San Fernando: 1.200 metros cuadrados de terreno, 4 plantas, vista al río y diseño de autor Hay propiedades que cuentan historias. Y la icónica casa de Pancho Dotto , ubicada en Punta Chica, San Fernando, es una de ellas. Testigo de los años de esplendor del empresario como representante de modelos, la residencia supo… Para Ti diseno">
+  <a class="thumb" href="https://www.parati.com.ar/deco/pancho-dotto-puso-en-venta-su-iconica-mansion-en-san-fernando-asi-es-por-dentro/" target="_blank" rel="noopener"><img src="https://www.parati.com.ar/wp-content/uploads/2022/05/DESTACADA-dotto.jpg.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Para Ti</span></a>
+  <div class="body">
+    <h3><a href="https://www.parati.com.ar/deco/pancho-dotto-puso-en-venta-su-iconica-mansion-en-san-fernando-asi-es-por-dentro/" target="_blank" rel="noopener">Pancho Dotto puso en venta su icónica mansión en San Fernando: 1.200 metros cuadrados de terreno, 4 plantas, vista al río y diseño de autor</a></h3>
+    <p>Hay propiedades que cuentan historias. Y la icónica casa de Pancho Dotto , ubicada en Punta Chica, San Fernando, es una de ellas. Testigo de los años de esplendor del empresario como representante de modelos, la residencia supo…</p>
+    <div class="meta"><time data-ts="2026-12-24T15:50:06Z">2026-12-24</time><span class="sep"></span><span class="tag">Diseño</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="WWD" data-ts="2026-12-24T15:06:41Z" data-text="EssilorLuxottica Agrees to Acquire New Look Vision Group The transaction will widen the eyewear giant’s presence in North America. WWD diseno">
+  <a class="thumb noimg" href="https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+  <div class="body">
+    <h3><a href="https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/" target="_blank" rel="noopener">EssilorLuxottica Agrees to Acquire New Look Vision Group</a></h3>
+    <p>The transaction will widen the eyewear giant’s presence in North America.</p>
+    <div class="meta"><time data-ts="2026-12-24T15:06:41Z">2026-12-24</time><span class="sep"></span><span class="tag">Diseño</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="WWD" data-ts="2026-12-24T12:34:28Z" data-text="Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing Codacons is asking regulators to investigate whether Gucci’s pricing and product claims misled buyers, following videos of CEO Francesca Bellettini discussing the price and leather costs of the GG Marmont bag. WWD diseno">
+  <a class="thumb noimg" href="https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+  <div class="body">
+    <h3><a href="https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/" target="_blank" rel="noopener">Italian Consumer Association Files Antitrust Complaint Over Gucci Bag Pricing</a></h3>
+    <p>Codacons is asking regulators to investigate whether Gucci’s pricing and product claims misled buyers, following videos of CEO Francesca Bellettini discussing the price and leather costs of the GG Marmont bag.</p>
+    <div class="meta"><time data-ts="2026-12-24T12:34:28Z">2026-12-24</time><span class="sep"></span><span class="tag">Diseño</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="Textile Today" data-ts="2026-12-24T04:25:00Z" data-text="D&amp;S Pretty Fashions achieves LEED Platinum certification with 91 points D&amp;S Pretty Fashions Ltd., a concern of Pretty Group located in Kapasia, Gazipur, has achieved LEED Platinum certification from the U.S. Green Building Council (USGBC) under the LEED v4.1 Building Design and Construction (BD+C)… Textile Today diseno">
   <a class="thumb" href="https://textiletoday.com.bd/ds-pretty-fashions-achieves-leed-platinum-certification-with-91-points" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu9930518911798086102560_17980858534399.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
   <div class="body">
     <h3><a href="https://textiletoday.com.bd/ds-pretty-fashions-achieves-leed-platinum-certification-with-91-points" target="_blank" rel="noopener">D&amp;S Pretty Fashions achieves LEED Platinum certification with 91 points</a></h3>
@@ -971,14 +1035,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <h3><a href="https://textiletoday.com.bd/us-recyclers-seek-new-trade-rules-to-expand-secondhand-clothing-exports-to-mexico" target="_blank" rel="noopener">US recyclers seek new trade rules to expand secondhand clothing exports to Mexico</a></h3>
     <p>The US secondhand clothing industry is seeking improved access to Mexico’s market through the 2027 review of the United States-Mexico-Canada Agreement (USMCA). The industry wants formal import channels and revised rules of origin…</p>
     <div class="meta"><time data-ts="2026-12-24T04:24:19Z">2026-12-24</time><span class="sep"></span><span class="tag">Diseño</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="1" data-kind="consumer" data-cat="diseno" data-src="Para Ti" data-ts="2026-12-24T02:01:15Z" data-text="El look de cumpleaños de Eva Bargiela: denim, corsetería y un detalle de plumas que marcó la diferencia Este 22 de diciembre, Eva Bargiela cumplió 34 años y celebró la fecha con un encuentro familiar al aire libre. La modelo y creadora de contenido compartió algunos momentos de la noche, en la que estuvo acompañada por sus seres… Para Ti diseno">
-  <a class="thumb" href="https://www.parati.com.ar/moda/el-look-de-cumpleanos-de-eva-bargiela-denim-corseteria-y-un-detalle-de-plumas-que-marco-la-diferencia/" target="_blank" rel="noopener"><img src="https://www.parati.com.ar/wp-content/uploads/2026/11/PORTADA-fautino-545x415.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Para Ti</span></a>
-  <div class="body">
-    <h3><a href="https://www.parati.com.ar/moda/el-look-de-cumpleanos-de-eva-bargiela-denim-corseteria-y-un-detalle-de-plumas-que-marco-la-diferencia/" target="_blank" rel="noopener">El look de cumpleaños de Eva Bargiela: denim, corsetería y un detalle de plumas que marcó la diferencia</a></h3>
-    <p>Este 22 de diciembre, Eva Bargiela cumplió 34 años y celebró la fecha con un encuentro familiar al aire libre. La modelo y creadora de contenido compartió algunos momentos de la noche, en la que estuvo acompañada por sus seres…</p>
-    <div class="meta"><time data-ts="2026-12-24T02:01:15Z">2026-12-24</time><span class="sep"></span><span class="tag">Diseño</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="Fashionista" data-ts="2026-12-23T13:00:00Z" data-text="Are Fashion Students Designing for the Algorithm? (Best of 2026) As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in May. Parsons professor Geoffrey Gertz remembers the days when… Fashionista diseno">
@@ -1053,14 +1109,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T04:03:00Z">2026-12-22</time><span class="sep"></span><span class="tag">Diseño</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="1" data-kind="consumer" data-cat="diseno" data-src="Vogue MX" data-ts="2026-12-21T23:45:51Z" data-text="3 regalos Montblanc para escritores y amantes del diseño atemporal ¿Qué regalar a alguien que escribe sus mejores ideas a mano? La colección Montblanc Happy Holidays 2026 tiene las piezas perfectas para amantes de la escritura. Vogue MX diseno">
-  <a class="thumb" href="https://www.vogue.mx/articulo/regalos-navidad-mont-blanc-para-mujer" target="_blank" rel="noopener"><img src="https://media.vogue.mx/photos/6b18f536a2227f749d14b072/master/pass/Xin-Zhilei---The-Writing-Traveler-(black)-(3).jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Vogue MX</span></a>
-  <div class="body">
-    <h3><a href="https://www.vogue.mx/articulo/regalos-navidad-mont-blanc-para-mujer" target="_blank" rel="noopener">3 regalos Montblanc para escritores y amantes del diseño atemporal</a></h3>
-    <p>¿Qué regalar a alguien que escribe sus mejores ideas a mano? La colección Montblanc Happy Holidays 2026 tiene las piezas perfectas para amantes de la escritura.</p>
-    <div class="meta"><time data-ts="2026-12-21T23:45:51Z">2026-12-21</time><span class="sep"></span><span class="tag">Diseño</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="1" data-kind="consumer" data-cat="diseno" data-src="GQ MX" data-ts="2026-12-21T19:02:00Z" data-text="Nike Kobe 6 Protro Black and Venom Green: los tenis con diseño de piel de serpiente Diseño, tecnología y legado se encuentran en los Nike Kobe 6 Protro Black and Venom Green. Conoce su inspiración, características, precio y fecha de lanzamiento. GQ MX diseno">
   <a class="thumb" href="https://www.gq.com.mx/articulo/kobe-6-protro-black-and-venom-green-precio-fotos-lanzamiento" target="_blank" rel="noopener"><img src="https://media.gq.com.mx/photos/6b28bc26613d2e8118055897/master/pass/Nike-Kobe-6-Protro-Black-and-Venom-Green-trasera.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">GQ MX</span></a>
   <div class="body">
@@ -1068,27 +1116,19 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <p>Diseño, tecnología y legado se encuentran en los Nike Kobe 6 Protro Black and Venom Green. Conoce su inspiración, características, precio y fecha de lanzamiento.</p>
     <div class="meta"><time data-ts="2026-12-21T19:02:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Diseño</span></div>
   </div>
-</article>
-<article class="card" data-card data-latam="1" data-kind="consumer" data-cat="diseno" data-src="GQ MX" data-ts="2026-12-21T15:03:00Z" data-text="Patek Philippe Nautilus: 50 años siendo el reloj que todos quieren Repasamos los 50 años de historia del Patek Philippe Nautilus, las claves de su éxito y las ediciones especiales con las que celebra su aniversario. GQ MX diseno">
-  <a class="thumb" href="https://www.gq.com.mx/articulo/patek-philippe-nautilus-historia-50-aniversario" target="_blank" rel="noopener"><img src="https://media.gq.com.mx/photos/6b2192df79e99c4517c909e2/master/pass/Patek_Philippe_Nautilus.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">GQ MX</span></a>
-  <div class="body">
-    <h3><a href="https://www.gq.com.mx/articulo/patek-philippe-nautilus-historia-50-aniversario" target="_blank" rel="noopener">Patek Philippe Nautilus: 50 años siendo el reloj que todos quieren</a></h3>
-    <p>Repasamos los 50 años de historia del Patek Philippe Nautilus, las claves de su éxito y las ediciones especiales con las que celebra su aniversario.</p>
-    <div class="meta"><time data-ts="2026-12-21T15:03:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Diseño</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="diseno" data-src="The Industry" data-ts="2026-12-21T10:00:55Z" data-text="In Review: The fashion M&amp;A deals that shaped 2026 In 2026, Frasers was at the centre of fashion retail’s dealmaking, with the retail group acquiring Harvey Nichols out of administration and taking majority ownership of Hugo Boss as it set out its luxury strategy. The group also… The Industry diseno">
-  <a class="thumb" href="https://www.theindustry.fashion/in-review-the-fashion-ma-deals-that-shaped-2026/" target="_blank" rel="noopener"><img src="https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-93-150x150.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">The Industry</span></a>
-  <div class="body">
-    <h3><a href="https://www.theindustry.fashion/in-review-the-fashion-ma-deals-that-shaped-2026/" target="_blank" rel="noopener">In Review: The fashion M&amp;A deals that shaped 2026</a></h3>
-    <p>In 2026, Frasers was at the centre of fashion retail’s dealmaking, with the retail group acquiring Harvey Nichols out of administration and taking majority ownership of Hugo Boss as it set out its luxury strategy. The group also…</p>
-    <div class="meta"><time data-ts="2026-12-21T10:00:55Z">2026-12-21</time><span class="sep"></span><span class="tag">Diseño</span></div>
-  </div>
 </article></div>
 </div></section>
 <section class="sec" id="calzado"><div class="wrap">
-  <h2 class="block">Calzado <span style="color:var(--dim);font-size:12px">(16)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-24T02:08:01Z" data-text="Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands For those who have taken holiday procrastination to new heights, these digital gift cards can arrive as late as Christmas morning and accommodate budgets big and small. WWD calzado">
+  <h2 class="block">Calzado <span style="color:var(--dim);font-size:12px">(15)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-24T10:00:00Z" data-text="Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals The &quot;Queen of Christmas&quot; brings her high-glamour approach to holiday dress on and offstage in Gucci, Giuseppe Zanotti and more. WWD calzado">
+  <a class="thumb noimg" href="https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+  <div class="body">
+    <h3><a href="https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/" target="_blank" rel="noopener">Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals</a></h3>
+    <p>The &quot;Queen of Christmas&quot; brings her high-glamour approach to holiday dress on and offstage in Gucci, Giuseppe Zanotti and more.</p>
+    <div class="meta"><time data-ts="2026-12-24T10:00:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Calzado</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-24T02:08:01Z" data-text="Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands For those who have taken holiday procrastination to new heights, these digital gift cards can arrive as late as Christmas morning and accommodate budgets big and small. WWD calzado">
   <a class="thumb noimg" href="https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
   <div class="body">
     <h3><a href="https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550/" target="_blank" rel="noopener">Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands</a></h3>
@@ -1096,24 +1136,8 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-24T02:08:01Z">2026-12-24</time><span class="sep"></span><span class="tag">Calzado</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-23T21:32:09Z" data-text="Zazie Beetz’s Maternity Shoe Rotation Gets a Sheer Update With Andrea Wazen’s Bow-Trimmed Mules The actress has also favored ruby red Herbert Levine mules and lacy Christian Louboutin boots during her pregnancy. WWD calzado">
-  <a class="thumb noimg" href="https://wwd.com/footwear-news/shoe-trends/zazie-beetz-andrea-wazen-mules-maternity-style-1239511664/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
-  <div class="body">
-    <h3><a href="https://wwd.com/footwear-news/shoe-trends/zazie-beetz-andrea-wazen-mules-maternity-style-1239511664/" target="_blank" rel="noopener">Zazie Beetz’s Maternity Shoe Rotation Gets a Sheer Update With Andrea Wazen’s Bow-Trimmed Mules</a></h3>
-    <p>The actress has also favored ruby red Herbert Levine mules and lacy Christian Louboutin boots during her pregnancy.</p>
-    <div class="meta"><time data-ts="2026-12-23T21:32:09Z">2026-12-23</time><span class="sep"></span><span class="tag">Calzado</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-23T20:53:59Z" data-text="13 Last-Minute New Year’s Eve Looks That Will Deliver Before the Ball Drop Sequins, fringe, and sky-high heels, oh my! These party-ready looks are guaranteed to arrive before 2027. WWD calzado">
-  <a class="thumb noimg" href="https://wwd.com/shop/shop-fashion/best-last-minute-new-years-eve-outfit-ideas-2026-buy-online-1239510671/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
-  <div class="body">
-    <h3><a href="https://wwd.com/shop/shop-fashion/best-last-minute-new-years-eve-outfit-ideas-2026-buy-online-1239510671/" target="_blank" rel="noopener">13 Last-Minute New Year’s Eve Looks That Will Deliver Before the Ball Drop</a></h3>
-    <p>Sequins, fringe, and sky-high heels, oh my! These party-ready looks are guaranteed to arrive before 2027.</p>
-    <div class="meta"><time data-ts="2026-12-23T20:53:59Z">2026-12-23</time><span class="sep"></span><span class="tag">Calzado</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="WWD" data-ts="2026-12-23T20:32:45Z" data-text="Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style The sneaker&#x27;s retro campaign will continue well into 2027. WWD calzado">
-  <a class="thumb noimg" href="https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="calzado" data-src="FN" data-ts="2026-12-23T20:32:45Z" data-text="Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style The sneaker&#x27;s retro campaign will continue well into 2027. FN calzado">
+  <a class="thumb noimg" href="https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/" target="_blank" rel="noopener"><span>F</span><span class="src-badge">FN</span></a>
   <div class="body">
     <h3><a href="https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644/" target="_blank" rel="noopener">Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style</a></h3>
     <p>The sneaker&#x27;s retro campaign will continue well into 2027.</p>
@@ -1218,21 +1242,29 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
 </article></div>
 </div></section>
 <section class="sec" id="industria"><div class="wrap">
-  <h2 class="block">Industria <span style="color:var(--dim);font-size:12px">(33)</span></h2>
-  <div class="grid"><article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="WWD" data-ts="2026-12-23T22:03:31Z" data-text="Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo&#x27;s namesake label in October. WWD industria">
+  <h2 class="block">Industria <span style="color:var(--dim);font-size:12px">(29)</span></h2>
+  <div class="grid"><article class="card" data-card data-latam="1" data-kind="trade" data-cat="industria" data-src="Streetwear" data-ts="2026-12-24T19:10:35Z" data-text="D1 Milano × AAPE: relojes exclusivos en Lust México Publicado por Gritaradio.com. Streetwear industria">
+  <a class="thumb noimg" href="https://gritaradio.com/d1-milano-x-aape-presentan-una-coleccion-de-relojes-de-edicion-limitada-que-fusiona-lujo-y-streetwear/" target="_blank" rel="noopener"><span>S</span><span class="src-badge">Streetwear · Gritaradio.com</span></a>
+  <div class="body">
+    <h3><a href="https://gritaradio.com/d1-milano-x-aape-presentan-una-coleccion-de-relojes-de-edicion-limitada-que-fusiona-lujo-y-streetwear/" target="_blank" rel="noopener">D1 Milano × AAPE: relojes exclusivos en Lust México</a></h3>
+    <p>Publicado por Gritaradio.com.</p>
+    <div class="meta"><time data-ts="2026-12-24T19:10:35Z">2026-12-24</time><span class="sep"></span><span class="tag">Industria</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Textile Today" data-ts="2026-12-24T08:27:00Z" data-text="NSDA skill training at Jamalpur Textile Institute targets industry productivity A four-day Apparel Screen Printing Level-2 training and assessment program began at Jamalpur Textile Institute on December 23, focusing on industry-ready skills and productivity. “Made in Bangladesh should come first” was a key… Textile Today industria">
+  <a class="thumb" href="https://textiletoday.com.bd/made-in-bangladesh-comes-first-textile-directorate-emphasizes-skilled-workforce-development" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu26093074221798100690650_17981006907871.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
+  <div class="body">
+    <h3><a href="https://textiletoday.com.bd/made-in-bangladesh-comes-first-textile-directorate-emphasizes-skilled-workforce-development" target="_blank" rel="noopener">NSDA skill training at Jamalpur Textile Institute targets industry productivity</a></h3>
+    <p>A four-day Apparel Screen Printing Level-2 training and assessment program began at Jamalpur Textile Institute on December 23, focusing on industry-ready skills and productivity. “Made in Bangladesh should come first” was a key…</p>
+    <div class="meta"><time data-ts="2026-12-24T08:27:00Z">2026-12-24</time><span class="sep"></span><span class="tag">Industria</span></div>
+  </div>
+</article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="WWD" data-ts="2026-12-23T22:03:31Z" data-text="Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo&#x27;s namesake label in October. WWD industria">
   <a class="thumb noimg" href="https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
   <div class="body">
     <h3><a href="https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688/" target="_blank" rel="noopener">Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York</a></h3>
     <p>Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo&#x27;s namesake label in October.</p>
     <div class="meta"><time data-ts="2026-12-23T22:03:31Z">2026-12-23</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="WWD" data-ts="2026-12-23T20:27:57Z" data-text="Isabel May Is Ready to Grow Up After years of playing teenagers in “1883” and beyond, the 26-year-old actor is embracing a new chapter of her career with “Mr. Irrelevant,” the story of an unlikely NFL player. WWD industria">
-  <a class="thumb noimg" href="https://wwd.com/eye/people/isabel-may-mr-irrelevant-karoshi-1239509669/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
-  <div class="body">
-    <h3><a href="https://wwd.com/eye/people/isabel-may-mr-irrelevant-karoshi-1239509669/" target="_blank" rel="noopener">Isabel May Is Ready to Grow Up</a></h3>
-    <p>After years of playing teenagers in “1883” and beyond, the 26-year-old actor is embracing a new chapter of her career with “Mr. Irrelevant,” the story of an unlikely NFL player.</p>
-    <div class="meta"><time data-ts="2026-12-23T20:27:57Z">2026-12-23</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="FN" data-ts="2026-12-23T16:32:58Z" data-text="Michael Jordan’s Beloved Air Jordan 11 Is Getting a New ‘Chocolate’ Release, but Not Everyone Will Be Able to Wear It Find early info on next year&#x27;s holiday Air Jordan 11 here. FN industria">
@@ -1315,6 +1347,14 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T23:33:11Z">2026-12-22</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="BoF" data-ts="2026-12-22T22:21:49Z" data-text="SharkNinja Sinks After FDA Reviews LED Masks for Burns, Blisters  BoF industria">
+  <a class="thumb noimg" href="https://www.businessoffashion.com/news/beauty/sharkninja-led-mask-burns-blisters-fda/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
+  <div class="body">
+    <h3><a href="https://www.businessoffashion.com/news/beauty/sharkninja-led-mask-burns-blisters-fda/" target="_blank" rel="noopener">SharkNinja Sinks After FDA Reviews LED Masks for Burns, Blisters</a></h3>
+    
+    <div class="meta"><time data-ts="2026-12-22T22:21:49Z">2026-12-22</time><span class="sep"></span><span class="tag">Industria</span></div>
+  </div>
+</article>
 <article class="card" data-card data-latam="1" data-kind="trade" data-cat="industria" data-src="Ferias" data-ts="2026-12-22T21:44:28Z" data-text="Capitalización bursátil de PT Humpuss Intermoda Transportasi Tbk: IDX:HITS Obtenga datos actuales e históricos sobre la capitalización bursátil de PT Humpuss Intermoda Transportasi Tbk. Consulte la evolución anual del precio de las acciones de HITS y su clasificación por países. Ferias industria">
   <a class="thumb" href="https://es.tradingview.com/symbols/IDX-HITS/financials-market-cap/" target="_blank" rel="noopener"><img src="https://static.tradingview.com/static/images/financials-social.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Ferias · TradingView</span></a>
   <div class="body">
@@ -1379,10 +1419,10 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-22T05:30:00Z">2026-12-22</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="BoF" data-ts="2026-12-22T05:30:00Z" data-text="Chanel’s Unstoppable Year  BoF industria">
-  <a class="thumb noimg" href="https://www.businessoffashion.com/articles/luxury/chanels-unstoppable-year/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
+<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="BoF" data-ts="2026-12-22T05:30:00Z" data-text="Fashion Learns to Live With Uncertainty  BoF industria">
+  <a class="thumb noimg" href="https://www.businessoffashion.com/articles/sustainability/fashion-learns-to-live-with-uncertainty/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
   <div class="body">
-    <h3><a href="https://www.businessoffashion.com/articles/luxury/chanels-unstoppable-year/" target="_blank" rel="noopener">Chanel’s Unstoppable Year</a></h3>
+    <h3><a href="https://www.businessoffashion.com/articles/sustainability/fashion-learns-to-live-with-uncertainty/" target="_blank" rel="noopener">Fashion Learns to Live With Uncertainty</a></h3>
     
     <div class="meta"><time data-ts="2026-12-22T05:30:00Z">2026-12-22</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
@@ -1395,28 +1435,12 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-21T22:40:12Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="1" data-kind="trade" data-cat="industria" data-src="Tijuana" data-ts="2026-12-21T19:07:03Z" data-text="Academia Popeyes gana campeonato en la Liga Champagnat de Tijuana con equipo invicto La academia participó con tres equipos en las categorías Premini y Pasarela; uno de sus conjuntos se coronó campeón, otro obtuvo el cuarto lugar y el tercer Tijuana industria">
-  <a class="thumb" href="https://verazinforma.com/academia-popeyes-gana-campeonato-en-la-liga-champagnat-de-tijuana-con-equipo-invicto/" target="_blank" rel="noopener"><img src="https://verazinforma.com/wp-content/uploads/2026/12/Academia-Popeyes-gana-campeonato-en-la-Liga-Champagnat-de-Tijuana-con-equipo-invicto.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Tijuana · VerazInforma.com</span></a>
-  <div class="body">
-    <h3><a href="https://verazinforma.com/academia-popeyes-gana-campeonato-en-la-liga-champagnat-de-tijuana-con-equipo-invicto/" target="_blank" rel="noopener">Academia Popeyes gana campeonato en la Liga Champagnat de Tijuana con equipo invicto</a></h3>
-    <p>La academia participó con tres equipos en las categorías Premini y Pasarela; uno de sus conjuntos se coronó campeón, otro obtuvo el cuarto lugar y el tercer</p>
-    <div class="meta"><time data-ts="2026-12-21T19:07:03Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Fashionista" data-ts="2026-12-21T15:00:00Z" data-text="Inside Fashion’s &#x27;Niche Cool Girl&#x27; Obsession (Best of 2026) As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in May . If you consider yourself a fashion enthusiast, find… Fashionista industria">
   <a class="thumb" href="https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2" target="_blank" rel="noopener"><img src="https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg0Mzc2/ella-mae.jpg?profile=rss&amp;x=53&amp;y=59" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Fashionista</span></a>
   <div class="body">
     <h3><a href="https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2" target="_blank" rel="noopener">Inside Fashion’s &#x27;Niche Cool Girl&#x27; Obsession (Best of 2026)</a></h3>
     <p>As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in May . If you consider yourself a fashion enthusiast, find…</p>
     <div class="meta"><time data-ts="2026-12-21T15:00:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Textile Today" data-ts="2026-12-21T10:17:00Z" data-text="Bangladesh eyes high-value jute products to boost exports Bangladesh must move beyond traditional jute products and focus on high-value manufacturing to boost exports, Commerce Minister Khandakar Abdul Muktadir said. He emphasized stronger international branding and market… Textile Today industria">
-  <a class="thumb" href="https://textiletoday.com.bd/bangladesh-eyes-high-value-jute-products-to-boost-exports" target="_blank" rel="noopener"><img src="https://textiletoday.com.bd/storage/uploads/2026/12/mceu4445812921797866217924_17978662188533.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile Today</span></a>
-  <div class="body">
-    <h3><a href="https://textiletoday.com.bd/bangladesh-eyes-high-value-jute-products-to-boost-exports" target="_blank" rel="noopener">Bangladesh eyes high-value jute products to boost exports</a></h3>
-    <p>Bangladesh must move beyond traditional jute products and focus on high-value manufacturing to boost exports, Commerce Minister Khandakar Abdul Muktadir said. He emphasized stronger international branding and market…</p>
-    <div class="meta"><time data-ts="2026-12-21T10:17:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Modaes" data-ts="2026-12-21T09:36:00Z" data-text="Colombia pacta con EEUU el regreso del arancel cero para el textil y la confección Inexmoda prevé que las exportaciones de prendas crezcan un 5% en 2027 sin el recargo del 12,5%. El acuerdo comercial sigue pendiente de formalización… Modaes industria">
@@ -1427,28 +1451,12 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <div class="meta"><time data-ts="2026-12-21T09:36:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="BoF" data-ts="2026-12-21T05:36:00Z" data-text="What’s Worth the Splurge for Gen Z  BoF industria">
-  <a class="thumb noimg" href="https://www.businessoffashion.com/articles/retail/gen-z-fashion-beauty-gifts-holiday-2026/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
-  <div class="body">
-    <h3><a href="https://www.businessoffashion.com/articles/retail/gen-z-fashion-beauty-gifts-holiday-2026/" target="_blank" rel="noopener">What’s Worth the Splurge for Gen Z</a></h3>
-    
-    <div class="meta"><time data-ts="2026-12-21T05:36:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Glossy" data-ts="2026-12-21T05:00:00Z" data-text="Land, air, sea and screen: Why Elemis was everywhere in 2026 British skin-care brand Elemis spent 2026 doubling down on its stateside awareness through a who’s who of partnerships spanning hospitality, luxury, sports, air travel, subscription boxes and more. “The U.S. is very much our… Glossy industria">
   <a class="thumb noimg" href="https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/" target="_blank" rel="noopener"><span>G</span><span class="src-badge">Glossy</span></a>
   <div class="body">
     <h3><a href="https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/" target="_blank" rel="noopener">Land, air, sea and screen: Why Elemis was everywhere in 2026</a></h3>
     <p>British skin-care brand Elemis spent 2026 doubling down on its stateside awareness through a who’s who of partnerships spanning hospitality, luxury, sports, air travel, subscription boxes and more. “The U.S. is very much our…</p>
     <div class="meta"><time data-ts="2026-12-21T05:00:00Z">2026-12-21</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="BoF" data-ts="2026-12-20T20:49:15Z" data-text="Modelling Agencies Urge Fashion Brands to Disclose Use of AI-Generated Models  BoF industria">
-  <a class="thumb noimg" href="https://www.businessoffashion.com/articles/technology/modelling-agencies-urge-fashion-brands-to-disclose-use-of-ai-generated-models/" target="_blank" rel="noopener"><span>B</span><span class="src-badge">BoF · The Business of Fashion</span></a>
-  <div class="body">
-    <h3><a href="https://www.businessoffashion.com/articles/technology/modelling-agencies-urge-fashion-brands-to-disclose-use-of-ai-generated-models/" target="_blank" rel="noopener">Modelling Agencies Urge Fashion Brands to Disclose Use of AI-Generated Models</a></h3>
-    
-    <div class="meta"><time data-ts="2026-12-20T20:49:15Z">2026-12-20</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article>
 <article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Textile World" data-ts="2026-12-20T20:09:26Z" data-text="ACTING FORWARD Is Intertextile Apparel’s Progressive Trend Message For Spring / Summer 2028 SHANGHAI — December 16, 2026 — As the world grows increasingly complex, progress is no longer measured by speed alone, but also by a meaningful existence. Consumers are looking for balance from digital overload, and ACTING… Textile World industria">
@@ -1465,22 +1473,6 @@ footer .row{display:flex; justify-content:space-between; gap:16px; flex-wrap:wra
     <h3><a href="https://www.textileworld.com/textile-world/fiber-world/2026/12/barmag-expands-service-portfolio-in-india-and-china/" target="_blank" rel="noopener">Barmag Expands Service Portfolio In India And China</a></h3>
     <p>REMSCHEID, Geramany — December 17, 2026 — The quality of yarn bobbins has a decisive impact on the efficiency of subsequent processing steps. The bobbin-winding process is highly complex, with numerous parameters influencing the…</p>
     <div class="meta"><time data-ts="2026-12-20T19:30:24Z">2026-12-20</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="Textile World" data-ts="2026-12-20T19:12:23Z" data-text="A New Standard: The TSA Tactile Sensation Analyzer’s Measuring Principle Designed By emtec Becomes A Recognized Textile Test Method In China LEIPZIG, Germany — December 17, 2026 — In 2004 the TSA Tactile Sensation Analyzer was first developed by Leipzig-based manufacturer emtec Electronic GmbH to optimize pulp and paper products, but its measuring principle found its… Textile World industria">
-  <a class="thumb" href="https://www.textileworld.com/textile-world/knitting-apparel/2026/12/a-new-standard-the-tsa-tactile-sensation-analyzers-measuring-principle-designed-by-emtec-becomes-a-recognized-textile-test-method-in-china/" target="_blank" rel="noopener"><img src="https://wordpress.textileworld.com/wp-content/uploads/2025/01/emtec_logo_mit_Slogan.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="src-badge">Textile World</span></a>
-  <div class="body">
-    <h3><a href="https://www.textileworld.com/textile-world/knitting-apparel/2026/12/a-new-standard-the-tsa-tactile-sensation-analyzers-measuring-principle-designed-by-emtec-becomes-a-recognized-textile-test-method-in-china/" target="_blank" rel="noopener">A New Standard: The TSA Tactile Sensation Analyzer’s Measuring Principle Designed By emtec Becomes A Recognized Textile Test Method In China</a></h3>
-    <p>LEIPZIG, Germany — December 17, 2026 — In 2004 the TSA Tactile Sensation Analyzer was first developed by Leipzig-based manufacturer emtec Electronic GmbH to optimize pulp and paper products, but its measuring principle found its…</p>
-    <div class="meta"><time data-ts="2026-12-20T19:12:23Z">2026-12-20</time><span class="sep"></span><span class="tag">Industria</span></div>
-  </div>
-</article>
-<article class="card" data-card data-latam="0" data-kind="trade" data-cat="industria" data-src="WWD" data-ts="2026-12-20T17:07:31Z" data-text="Christopher King Creates a Showcase for Ultra Luxury His passion for Italian artisanship, antiques and natural materials comes to life at his Manhattan town house, which launched this month. WWD industria">
-  <a class="thumb noimg" href="https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/" target="_blank" rel="noopener"><span>W</span><span class="src-badge">WWD</span></a>
-  <div class="body">
-    <h3><a href="https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/" target="_blank" rel="noopener">Christopher King Creates a Showcase for Ultra Luxury</a></h3>
-    <p>His passion for Italian artisanship, antiques and natural materials comes to life at his Manhattan town house, which launched this month.</p>
-    <div class="meta"><time data-ts="2026-12-20T17:07:31Z">2026-12-20</time><span class="sep"></span><span class="tag">Industria</span></div>
   </div>
 </article></div>
 </div></section>
