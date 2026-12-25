@@ -1,13 +1,182 @@
 {
- "generated": "2026-12-25T07:14:25.523674Z",
+ "generated": "2026-12-25T19:13:05.385897Z",
  "days": 4,
- "count": 142,
- "sources_ok": 56,
+ "count": 132,
+ "sources_ok": 55,
  "sources_failed": [
-  "Drapers",
-  "Hypebeast"
+  "The Industry",
+  "Hypebeast",
+  "Intermoda y ferias"
  ],
  "items": [
+  {
+   "title": "Have a Look at London’s Coolest Hipster Hangouts",
+   "link": "https://wwd.com/eye/lifestyle/london-coolest-hipster-hangouts-neighborhood-bars-plates-1239511438/",
+   "excerpt": "From natural wine bars to subterranean spots, here are six London addresses worth visiting.",
+   "image": "",
+   "published": "2026-12-25T18:53:50Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "b2b79c3e2522",
+   "score": 8.75
+  },
+  {
+   "title": "Bridgerton temporada 5: Fecha de estreno confirmada, episodios y protagonistas",
+   "link": "https://www.vogue.mx/articulo/bridgerton-temporada-5",
+   "excerpt": "La temporada 5 de Bridgerton ya está confirmada. La producción ha comenzado, Francesca y Michaela serán la pareja protagonista.",
+   "image": "https://media.vogue.mx/photos/6b29dbe7aaa31d652a17c244/master/pass/bridgerton-temporada-5-netflix.jpg",
+   "published": "2026-12-25T13:40:14Z",
+   "source": "Vogue MX",
+   "source_name": "Vogue México",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "",
+   "also": [],
+   "id": "62c20fe0c20e",
+   "score": 7.8
+  },
+  {
+   "title": "Princess of Wales Dons Spanish Label Maria de la Orden for Christmas Day Walk to Church in Norfolk",
+   "link": "https://wwd.com/fashion-news/fashion-features/princess-wales-spanish-label-maria-de-la-orden-christmas-1239512164/",
+   "excerpt": "The royal family made their way to Christmas service on the Sandringham estate in Norfolk, England on Friday morning, dressed in a wintry shades of cinnamon, navy blue and burgundy.",
+   "image": "",
+   "published": "2026-12-25T13:17:30Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "d72cdc801b6f",
+   "score": 8.75
+  },
+  {
+   "title": "Hector Serna - Fashion Week - Desfiles - Mujer - Primavera/Verano 2013 - Ciudad de México",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Hector-Serna,12223.html",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-25T12:07:35Z",
+   "source": "FashionNetwork",
+   "source_name": "FashionNetwork España",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "FashionNetwork España",
+   "also": [],
+   "id": "fdccffaebb1d",
+   "score": 6.65
+  },
+  {
+   "title": "Abel Lopez - Fashion Week - Desfiles - Mujer - Primavera/Verano 2020 - Ciudad de México",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Abel-Lopez,35319.html",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-25T11:43:21Z",
+   "source": "FashionNetwork",
+   "source_name": "FashionNetwork España",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "FashionNetwork España",
+   "also": [],
+   "id": "0818aa0294b2",
+   "score": 6.65
+  },
+  {
+   "title": "Worldwide news - Página 850",
+   "link": "https://es.fashionnetwork.com/news-worldwide/?page=850",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-25T10:29:07Z",
+   "source": "FashionNetwork",
+   "source_name": "FashionNetwork España",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "FashionNetwork España",
+   "also": [],
+   "id": "257f79f94786",
+   "score": 6.6
+  },
+  {
+   "title": "Por qué los pantalones jacquard, brocados y bordados son la compra más especial del invierno",
+   "link": "https://www.elle.com/es/moda/tendencias/a74587262/como-llevar-pantalones-jacquard-brocados-bordados-invierno/",
+   "excerpt": "Más que pantalones, estos diseños son joyas de la confección que prometen hacerte brillar estas fiestas e incluso integrarse en tus looks de diario. Cómo llevarlos y dónde encontrarlos, a continuación.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/921f7f21-0733-4702-bc05-6069e44ad08d.jpg",
+   "published": "2026-12-25T08:51:00Z",
+   "source": "Elle ES",
+   "source_name": "Elle España",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 3.4,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "b7d053043479",
+   "score": 7.38
+  },
+  {
+   "title": "Kris Goyri - Fashion Week - Desfiles - Mujer - Primavera/Verano 2020 - Ciudad de México",
+   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Kris-Goyri,35331.html",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-25T07:10:10Z",
+   "source": "FashionNetwork",
+   "source_name": "FashionNetwork España",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "pasarela"
+   ],
+   "via": "FashionNetwork España",
+   "also": [],
+   "id": "1485eca87217",
+   "score": 6.65
+  },
   {
    "title": "Medicina estética con menos intervención y mejores resultados: la filosofía de Merz Aesthetics",
    "link": "https://www.vogue.es/articulos/medicina-estetica-ultherapy-prime-merz-aesthetics",
@@ -27,7 +196,7 @@
    "via": "",
    "also": [],
    "id": "4f67ec5684ca",
-   "score": 8.7
+   "score": 8.1
   },
   {
    "title": "Luxurious Makeup Packages for the Holiday Season",
@@ -48,7 +217,7 @@
    "via": "",
    "also": [],
    "id": "75279103a3fb",
-   "score": 8.45
+   "score": 7.85
   },
   {
    "title": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet",
@@ -69,7 +238,7 @@
    "via": "",
    "also": [],
    "id": "4e837d038e78",
-   "score": 8.35
+   "score": 7.75
   },
   {
    "title": "BGMEA supports garment workers' children with free textbooks for 2027",
@@ -90,7 +259,7 @@
    "via": "",
    "also": [],
    "id": "42c93d93bcaf",
-   "score": 6.86
+   "score": 6.26
   },
   {
    "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
@@ -111,7 +280,7 @@
    "via": "",
    "also": [],
    "id": "28a8e662a316",
-   "score": 8.95
+   "score": 8.45
   },
   {
    "title": "D1 Milano × AAPE: relojes exclusivos en Lust México",
@@ -132,7 +301,28 @@
    "via": "Gritaradio.com",
    "also": [],
    "id": "384a54ac46d1",
-   "score": 5.75
+   "score": 5.25
+  },
+  {
+   "title": "BoF Careers | Find Jobs in Fashion and Beauty | Search All Jobs",
+   "link": "https://www.businessoffashion.com/careers/jobs/",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-24T18:54:26Z",
+   "source": "BoF",
+   "source_name": "Business of Fashion",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "global",
+   "tags": [
+    "belleza"
+   ],
+   "via": "The Business of Fashion",
+   "also": [],
+   "id": "9175e94aa485",
+   "score": 7.15
   },
   {
    "title": "Duchess Meghan Shares a Clip of Princess Lilibet in Her New Holiday Post",
@@ -153,7 +343,7 @@
    "via": "",
    "also": [],
    "id": "ae1c5a4c588d",
-   "score": 7.38
+   "score": 6.88
   },
   {
    "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
@@ -174,7 +364,7 @@
    "via": "",
    "also": [],
    "id": "d86ed40cc46d",
-   "score": 7.85
+   "score": 7.35
   },
   {
    "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
@@ -195,7 +385,7 @@
    "via": "",
    "also": [],
    "id": "0d3e32fc156a",
-   "score": 8.15
+   "score": 7.65
   },
   {
    "title": "Snap Into the Holidays With These Luxury Crackers",
@@ -240,6 +430,27 @@
    "score": 7.35
   },
   {
+   "title": "Bangladesh Bank offers 7% loans to RMG factories for two months’ wage payments",
+   "link": "https://textiletoday.com.bd/bangladesh-bank-offers-7-loans-to-rmg-factories-for-two-months-wage-payments",
+   "excerpt": "Bangladesh Bank (BB) has introduced a special loan facility for export-oriented readymade garment (RMG) factories to ensure timely payment of workers’ wages and allowances. In a circular issued on December 23, the central bank…",
+   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu67316976321798223213666_17982232142400.jpg",
+   "published": "2026-12-24T11:22:00Z",
+   "source": "Textile Today",
+   "source_name": "Textile Today",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 2.8,
+   "lang": "en",
+   "region": "bd",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "13c246c33d40",
+   "score": 5.76
+  },
+  {
    "title": "\"I did everything that I could\": Serena WIlliams shares the mistakes that made her",
    "link": "https://www.harpersbazaar.com/uk/culture/a74788886/serena-williams-mistakes-that-made-me/",
    "excerpt": "As she stars in a new documentary about her life and legacy, the tennis champion reflects on some of her defining moments",
@@ -259,48 +470,6 @@
    "also": [],
    "id": "116193c6936b",
    "score": 6.76
-  },
-  {
-   "title": "Festive footfall ‘drags its heels’ on last full day of pre-Christmas trading",
-   "link": "https://www.theindustry.fashion/festive-footfall-drags-its-heels-on-last-full-day-of-pre-christmas-trading/",
-   "excerpt": "Yesterday, 23 December, the final full shopping day before Christmas, saw a 68% week-on-week boost from last-minute shoppers. However, year-on-year UK retail footfall for the same day fell by 5.8%. High streets experienced the…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2024/11/Christmas-150x150.jpg",
-   "published": "2026-12-24T10:35:23Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "5c8e5676b281",
-   "score": 7.64
-  },
-  {
-   "title": "In Review 2026: Fashion's biggest store openings, refurbs and expansions",
-   "link": "https://www.theindustry.fashion/in-review-2026-fashions-biggest-store-openings-refurbs-and-expansions/",
-   "excerpt": "From Hermès opening its largest European store on New Bond Street to Inditex choosing Liverpool for Lefties’ UK debut, some of fashion’s biggest names made significant investments in their retail estates in 2026. New store…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T133413.264-150x150.png",
-   "published": "2026-12-24T10:00:45Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "9377a43a1775",
-   "score": 7.64
   },
   {
    "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
@@ -408,67 +577,46 @@
    "score": 6.53
   },
   {
-   "title": "Faster parcel reform, a route back to Europe and lower costs: What fashion leaders want from Government in 2027",
-   "link": "https://www.theindustry.fashion/what-fashion-leaders-from-asos-superdry-brc-want-from-government-in-2027/",
-   "excerpt": "Faster action on cheap imports, a way back into Europe's single market and a lid on costs. As the year draws to a close, the C hief Executives at ASOS, Superdry and the British Retail Consortium have set out what they want from…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T090533.784-150x150.png",
-   "published": "2026-12-24T07:00:39Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "1f4e1f1c54bc",
-   "score": 7.64
-  },
-  {
-   "title": "Boxing Day spending expected to fall as shoppers tighten festive budgets",
-   "link": "https://www.theindustry.fashion/boxing-day-spending-expected-to-fall-as-shoppers-tighten-festive-budgets/",
-   "excerpt": "UK retail spending on Boxing Day is forecast to fall 2.1% year-on-year to £3.73 billion, although it is still expected to be the biggest sales day between Christmas Day and New Year’s Eve. Across the seven days from 25 to 31…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2024/12/Christmas-150x150.jpg",
-   "published": "2026-12-24T06:30:21Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "129c20e2d843",
-   "score": 7.64
-  },
-  {
-   "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
-   "link": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/",
-   "excerpt": "The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more.",
+   "title": "Drapers daily news 24/12/2026",
+   "link": "https://www.drapersonline.com/news/drapers-daily-news-15-09-2026",
+   "excerpt": "Here are today's key fashion retail news stories… - Pre-Christmas footfall dips despite late surge drapersonline.com/smsx - Arnault family puts forward tender offer for remaining Dior shares drapersonline.com/dw6q - Cyber-attack…",
    "image": "",
-   "published": "2026-12-24T06:01:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
+   "published": "2026-12-24T08:00:25Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
-   "weight": 5.0,
+   "weight": 4.2,
    "lang": "en",
-   "region": "us",
+   "region": "uk",
    "tags": [
-    "pasarela"
+    "retail"
    ],
    "via": "",
    "also": [],
-   "id": "0702ff384d0a",
-   "score": 7.55
+   "id": "f46ca210f338",
+   "score": 7.14
+  },
+  {
+   "title": "Pre-Christmas footfall dips despite late surge",
+   "link": "https://www.drapersonline.com/news/pre-christmas-footfall-dips-despite-late-surge",
+   "excerpt": "Visits to UK retail destinations remained 3.8% lower year on year on 22 December, despite a sharp week-on-week rise, according to data from MRI Software. The post Pre-Christmas footfall dips despite late surge appeared first on…",
+   "image": "",
+   "published": "2026-12-24T07:49:24Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "1f232a089d73",
+   "score": 7.29
   },
   {
    "title": "Dove turns four 2027 fashion trends into a new beauty collection featuring shampoo, deodorant, and more",
@@ -489,7 +637,7 @@
    "via": "",
    "also": [],
    "id": "9fe9b94c83f6",
-   "score": 5.3
+   "score": 4.8
   },
   {
    "title": "Azahel Marmolejo lleva a tres marcas mexicanas a la semana de la moda de Harbin, en China",
@@ -510,28 +658,7 @@
    "via": "FashionNetwork México",
    "also": [],
    "id": "20127e92dba5",
-   "score": 5.87
-  },
-  {
-   "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
-   "link": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/",
-   "excerpt": "Named the Red Carpet Makeup Artist of the Year at WWD’s upcoming Style Awards, Vanngo has prepped A-listers from Anne Hathaway to Selena Gomez and beyond.",
-   "image": "",
-   "published": "2026-12-24T05:01:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "cultura"
-   ],
-   "via": "",
-   "also": [],
-   "id": "a5219406f235",
-   "score": 7.25
+   "score": 5.37
   },
   {
    "title": "The 7 biggest fashion and luxury business stories of 2026",
@@ -552,7 +679,7 @@
    "via": "",
    "also": [],
    "id": "68917206990c",
-   "score": 7.13
+   "score": 6.63
   },
   {
    "title": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation",
@@ -573,7 +700,7 @@
    "via": "",
    "also": [],
    "id": "68db1db7f49b",
-   "score": 6.93
+   "score": 6.43
   },
   {
    "title": "D&S Pretty Fashions achieves LEED Platinum certification with 91 points",
@@ -594,7 +721,7 @@
    "via": "",
    "also": [],
    "id": "94a2ec9bc8c4",
-   "score": 5.06
+   "score": 4.56
   },
   {
    "title": "US recyclers seek new trade rules to expand secondhand clothing exports to Mexico",
@@ -615,7 +742,7 @@
    "via": "",
    "also": [],
    "id": "3fd978c7086d",
-   "score": 5.06
+   "score": 4.56
   },
   {
    "title": "Dove convierte cuatro tendencias de moda de 2027 en una colección de productos de belleza, shampoo, desodorantes y más",
@@ -636,13 +763,13 @@
    "via": "",
    "also": [],
    "id": "cf869c734746",
-   "score": 5.35
+   "score": 4.85
   },
   {
    "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
    "link": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
    "excerpt": "The move is part of the possible simplification of the family’s group structures.",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/01/SELFRIDGES-©-KRISTEN-PELOU-6-150x150.jpg",
+   "image": "",
    "published": "2026-12-23T21:16:12Z",
    "source": "WWD",
    "source_name": "WWD Business",
@@ -656,31 +783,10 @@
    ],
    "via": "",
    "also": [
-    "The Industry"
+    "Drapers"
    ],
    "id": "ec80feaece8a",
-   "score": 8.95
-  },
-  {
-   "title": "Trend Vision By Wella - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2010 - Ciudad de México",
-   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Trend-Vision-By-Wella,11224.html",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-23T20:43:53Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "e21f31c606e1",
-   "score": 6.15
+   "score": 8.1
   },
   {
    "title": "How the week after Christmas became a sales period that rivals Black Friday",
@@ -701,7 +807,7 @@
    "via": "",
    "also": [],
    "id": "e549ccfd2766",
-   "score": 7.13
+   "score": 6.63
   },
   {
    "title": "Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style",
@@ -722,7 +828,7 @@
    "via": "",
    "also": [],
    "id": "d131a4917631",
-   "score": 6.01
+   "score": 5.51
   },
   {
    "title": "Every Air Jordan Sneaker Releasing in January",
@@ -743,7 +849,7 @@
    "via": "",
    "also": [],
    "id": "2219802e722b",
-   "score": 6.01
+   "score": 5.51
   },
   {
    "title": "While Ulta Beauty sells Japanese &honey hair care products individually, Costco offers them in bundles",
@@ -764,7 +870,7 @@
    "via": "",
    "also": [],
    "id": "2f106a121009",
-   "score": 5.3
+   "score": 4.8
   },
   {
    "title": "Price Shoes lleva la colección de Checo Pérez y Tommy Hilfiger a la venta por catálogo en México con descuentos del 20 por ciento",
@@ -785,7 +891,7 @@
    "via": "",
    "also": [],
    "id": "4a1547f6b89d",
-   "score": 5.25
+   "score": 4.75
   },
   {
    "title": "JCPenney Narrows Q3 Net Loss but Sales Still Slipping",
@@ -806,7 +912,7 @@
    "via": "",
    "also": [],
    "id": "75de2cd5206f",
-   "score": 7.85
+   "score": 7.35
   },
   {
    "title": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet",
@@ -956,6 +1062,48 @@
    "score": 6.18
   },
   {
+   "title": "In pictures: Karen Millen expands bridal range",
+   "link": "https://www.drapersonline.com/news/in-pictures-karen-millen-expands-bridal-range",
+   "excerpt": "Karen Millen is launching a 73-piece bridal range on Boxing Day, expanding on the 17-piece trial launched in June. The post In pictures: Karen Millen expands bridal range appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-23T15:31:39Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "6c972f4d6962",
+   "score": 6.19
+  },
+  {
+   "title": "Your Christmas gift from Drapers",
+   "link": "https://www.drapersonline.com/news/your-christmas-gift-from-drapers-2",
+   "excerpt": "We hope you enjoy a relaxing festive break, and a happy new year. The post Your Christmas gift from Drapers appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-23T15:00:27Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "industria"
+   ],
+   "via": "",
+   "also": [],
+   "id": "5f1394c67f80",
+   "score": 6.19
+  },
+  {
    "title": "Coilé Crown: A Textured Hair-Care Brand Making 'Luxurious' Botanical Oil-Based Formulas",
    "link": "https://fashionista.com/2026/12/coile-crown-hair-care-brand",
    "excerpt": "HQ: Miami, FL Founder: Aniquila Grant Social: Instagram Category: Hair Care E-comm: coilecrown.com Price Range: $40-$100 Hero Product: The Type IV Restorative Lipid Serum ($60) PR Representation: In-house How to get in touch…",
@@ -1061,25 +1209,46 @@
    "score": 6.0
   },
   {
-   "title": "Barbour warns customers after cyber attack on former reviews provider",
-   "link": "https://www.theindustry.fashion/barbour-warns-customers-after-cyber-attack-on-former-reviews-provider/",
-   "excerpt": "British clothing and lifestyle brand Barbour has become the latest fashion business to warn customers that hackers accessed their personal information in a cyber attack on Yotpo, its former product reviews provider. The South…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/01/Untitled-design-72-150x150.png",
-   "published": "2026-12-23T12:00:52Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "JD Sports opens 50th New York area store",
+   "link": "https://www.drapersonline.com/news/jd-sports-opens-50th-new-york-area-store",
+   "excerpt": "JD Sports has opened a new store at Queens Center Mall in Elmhurst, Queens, marking its 50th in the New York area. The post JD Sports opens 50th New York area store appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-23T12:49:10Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
    "lang": "en",
    "region": "uk",
    "tags": [
-    "personas"
+    "retail"
    ],
    "via": "",
    "also": [],
-   "id": "fe1cba6e0bc2",
-   "score": 6.74
+   "id": "7fee17dbe1d2",
+   "score": 6.79
+  },
+  {
+   "title": "Cyber-attack tracker: Barbour is the latest fashion retailer hit",
+   "link": "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit",
+   "excerpt": "tracks the latest cyber-attacks hitting the fashion retail sector. The post Cyber-attack tracker: Barbour is the latest fashion retailer hit appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-23T11:41:14Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "2c89c8f8297d",
+   "score": 6.79
   },
   {
    "title": "Un 2027 prudente per l’alto di gamma. Trainano gioielli e Usa, moda debole",
@@ -1229,27 +1398,6 @@
    "score": 6.75
   },
   {
-   "title": "In Pictures: Karen Millen set to relaunch bridal wear on Boxing Day",
-   "link": "https://www.theindustry.fashion/in-pictures-karen-millen-set-to-relaunch-bridal-wear-on-boxing-day/",
-   "excerpt": "Karen Millen is gearing to relaunch bridal wear online at 9am on Boxing Day, 26 December. Under the title of ‘The Art of Forever’, the collection aims to “empower women to embrace their individuality and celebrate their love…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-23T124102.669-150x150.png",
-   "published": "2026-12-23T10:00:14Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "cultura"
-   ],
-   "via": "",
-   "also": [],
-   "id": "2c29bcedf60e",
-   "score": 6.14
-  },
-  {
    "title": "La moda in Borsa archivia un anno in profondo rosso",
    "link": "https://www.pambianconews.com/2026/12/23/la-moda-in-borsa-archivia-un-anno-controcorrente-gelata-per-il-lusso-504121/",
    "excerpt": "Il 2026 della moda quotata si può definire a ragione un anno decisamente controcorrente. Nei primi undici mesi e mezzo dell’anno, più precisamente dallo scorso primo gennaio al 18 dicembre 2026, i 50 titoli del comparto…",
@@ -1269,27 +1417,6 @@
    "also": [],
    "id": "4120f70b50c4",
    "score": 6.0
-  },
-  {
-   "title": "In Review 2026: This year's big fashion appointments",
-   "link": "https://www.theindustry.fashion/in-review-2026-this-years-big-fashion-appointments/",
-   "excerpt": "Primark made Eoin Tonge’s appointment permanent, Martine Rose became Balenciaga’s first female Creative Director, and Louis Vuitton named its Deputy CEO as its next Chief Executive. Here are our picks of the leadership…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T151609.175-150x150.png",
-   "published": "2026-12-23T09:55:12Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "diseno"
-   ],
-   "via": "",
-   "also": [],
-   "id": "24a753ba5ffd",
-   "score": 6.24
   },
   {
    "title": "Trinasolar Vertex N G3 modules selected for 380 MWp KN Srêpốk 3 floating solar project in Vietnam",
@@ -1376,6 +1503,27 @@
    "score": 5.66
   },
   {
+   "title": "Retailers to see in-store sales push this Christmas Eve",
+   "link": "https://www.drapersonline.com/news/retailers-to-see-in-store-sales-push-this-christmas-eve",
+   "excerpt": "Shoppers are expected to spend £1.3bn in stores on Christmas Eve, new research has found, with £220m being spent online. The post Retailers to see in-store sales push this Christmas Eve appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-23T08:12:21Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "cb4d6e1aa8e0",
+   "score": 6.79
+  },
+  {
    "title": "Clint Eastwood fallece a los 96 años",
    "link": "https://www.vogue.es/galerias/clint-eastwood-fallece-96-anos",
    "excerpt": "El actor y director, protagonista de películas como Harry el sucio, ha fallecido en su casa en California",
@@ -1395,27 +1543,6 @@
    "also": [],
    "id": "bea7c6ba510f",
    "score": 6.15
-  },
-  {
-   "title": "Frasers Group lifts Burberry exposure to 8.10% through put options as luxury ambitions gather pace",
-   "link": "https://www.theindustry.fashion/frasers-group-lifts-burberry-exposure-to-8-10-through-put-options/",
-   "excerpt": "Frasers Group has increased its financial exposure to Burberry through contracts that could require it to buy shares. Those contracts now cover shares representing 8.10% of Burberry’s voting rights, up from 6.05% in the previous…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/03/Untitled-design-2026-03-26T150059.223-150x150.png",
-   "published": "2026-12-23T06:24:56Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "814819b36bc4",
-   "score": 7.34
   },
   {
    "title": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
@@ -1817,27 +1944,6 @@
    "score": 7.38
   },
   {
-   "title": "Capitalización bursátil de PT Humpuss Intermoda Transportasi Tbk: IDX:HITS",
-   "link": "https://es.tradingview.com/symbols/IDX-HITS/financials-market-cap/",
-   "excerpt": "Obtenga datos actuales e históricos sobre la capitalización bursátil de PT Humpuss Intermoda Transportasi Tbk. Consulte la evolución anual del precio de las acciones de HITS y su clasificación por países.",
-   "image": "https://static.tradingview.com/static/images/financials-social.png",
-   "published": "2026-12-22T21:44:28Z",
-   "source": "Ferias",
-   "source_name": "Intermoda y ferias",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.4,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "industria"
-   ],
-   "via": "TradingView",
-   "also": [],
-   "id": "0794cbd3ead5",
-   "score": 5.58
-  },
-  {
    "title": "This Nike SB Dunk Low Is Inspired By Luke Skywalker’s Flight Suit and an Old Yoda Sneaker",
    "link": "https://wwd.com/footwear-news/sneaker-news/nike-sb-dunk-low-mesa-orange-luke-skywalker-release-date-1239510453/",
    "excerpt": "The same color-blocking is expected from the 2004 \"Jedi\" Dunk.",
@@ -1919,7 +2025,7 @@
    "via": "",
    "also": [],
    "id": "e454c46b1f52",
-   "score": 5.16
+   "score": 4.76
   },
   {
    "title": "Pineda Covalín - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2016 - Ciudad de México",
@@ -1940,34 +2046,13 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "dcf4aa7b5886",
-   "score": 5.65
-  },
-  {
-   "title": "Manicura navideña brillante, en color canela y azúcar caramelizada, las uñas del cierre de año 2026",
-   "link": "https://www.vogue.mx/articulo/manicura-brillante-en-color-canela-y-azucar-caramelizada-para-fin-de-ano-2026",
-   "excerpt": "Se llaman \"Cinnamon Sugar\" y es la manicura de cierre de 2026, con un acabado brillante en delicados tonos de marrón claro que, en sus reflejos, recuerda a un rollo de canela con azúcar caramelizada.",
-   "image": "https://media.vogue.mx/photos/6b2abbd5f6dc27b6fd5c764a/master/pass/unghie-cinnamon-sugar-manicure-2.jpg",
-   "published": "2026-12-22T18:14:05Z",
-   "source": "Vogue MX",
-   "source_name": "Vogue México",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "6623ae2ebc8f",
-   "score": 6.9
+   "score": 5.25
   },
   {
    "title": "Valentino Appoints New Chief Financial Officer",
    "link": "https://wwd.com/business-news/human-resources/valentino-new-chief-financial-officer-1239509940/",
    "excerpt": "Iacopo Martini will join the couture house from Damiani Group next month, succeeding Paolo Brichese, who held the role for 17 years.",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2024/09/Valentino-150x150.jpg",
+   "image": "",
    "published": "2026-12-22T18:11:42Z",
    "source": "WWD",
    "source_name": "WWD Business",
@@ -1981,10 +2066,10 @@
    ],
    "via": "",
    "also": [
-    "The Industry"
+    "Drapers"
    ],
    "id": "a9a6df8d2bac",
-   "score": 7.85
+   "score": 7.1
   },
   {
    "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
@@ -2005,7 +2090,7 @@
    "via": "",
    "also": [],
    "id": "1eb4a73a71e3",
-   "score": 7.35
+   "score": 6.95
   },
   {
    "title": "Arsenal midfielder Eberechi Eze shares his fragrance secrets",
@@ -2026,7 +2111,7 @@
    "via": "",
    "also": [],
    "id": "d36e25979a2d",
-   "score": 5.9
+   "score": 5.5
   },
   {
    "title": "Must Read: Lily-Rose Depp Covers Elle, Model Agencies Push for AI Labels",
@@ -2047,7 +2132,7 @@
    "via": "",
    "also": [],
    "id": "bbd21752c08b",
-   "score": 5.9
+   "score": 5.5
   },
   {
    "title": "Héctor Serna - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2013 - Ciudad de México",
@@ -2068,7 +2153,7 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "4ce1ad215e22",
-   "score": 5.65
+   "score": 5.25
   },
   {
    "title": "Hoff avanza en su despliegue internacional y aterriza en México con una tienda insignia en la capital",
@@ -2089,7 +2174,28 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "10aec2d7652b",
-   "score": 6.35
+   "score": 5.95
+  },
+  {
+   "title": "Frasers Group expands Everlast Gyms estate to Birmingham",
+   "link": "https://www.drapersonline.com/news/frasers-group-expands-everlast-gyms-estate-to-birmingham",
+   "excerpt": "Frasers Group has expanded its fitness business with a 25,000 sq ft Everlast Gyms site in central Birmingham, marking the chain’s final opening of 2026. The post Frasers Group expands Everlast Gyms estate to Birmingham appeared…",
+   "image": "",
+   "published": "2026-12-22T16:14:38Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "17bee64030db",
+   "score": 6.39
   },
   {
    "title": "The K-Beauty Hair-Care Boom Is Coming — But Is It Leaving Black Shoppers Behind? (Best of 2026)",
@@ -2110,7 +2216,7 @@
    "via": "",
    "also": [],
    "id": "dcb9f30e17ca",
-   "score": 6.0
+   "score": 5.6
   },
   {
    "title": "UNIFI®, Makers Of REPREVE®, Announces New $80 Million Asset-Based Credit Facility",
@@ -2131,7 +2237,7 @@
    "via": "",
    "also": [],
    "id": "4c8301223a96",
-   "score": 6.14
+   "score": 5.74
   },
   {
    "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
@@ -2152,7 +2258,7 @@
    "via": "",
    "also": [],
    "id": "5bf5a785b628",
-   "score": 7.1
+   "score": 6.7
   },
   {
    "title": "Shoppers Are Returning to Malls This Holiday Season",
@@ -2173,7 +2279,7 @@
    "via": "",
    "also": [],
    "id": "c926bea2c5b9",
-   "score": 7.38
+   "score": 6.98
   },
   {
    "title": "Did 'The Devil Wears Prada 2' Kill the Fashion Editor Fantasy? (Best of 2026)",
@@ -2194,7 +2300,7 @@
    "via": "",
    "also": [],
    "id": "9fec6f442cf7",
-   "score": 5.9
+   "score": 5.5
   },
   {
    "title": "24 Years Later, Justin Timberlake And Britney Spears Are Still Denied Closure",
@@ -2215,7 +2321,7 @@
    "via": "",
    "also": [],
    "id": "a421981b3baa",
-   "score": 6.67
+   "score": 6.27
   },
   {
    "title": "‘The Pitt 3’: Todo lo que sabemos sobre la nueva temporada de HBO Max",
@@ -2236,7 +2342,7 @@
    "via": "",
    "also": [],
    "id": "45d1d85d2c67",
-   "score": 5.0
+   "score": 4.6
   },
   {
    "title": "La industria del vestido en México se achica: una de cada cinco empresas baja la cortina",
@@ -2257,7 +2363,7 @@
    "via": "Industry & Energy Magazine",
    "also": [],
    "id": "72087120ed8f",
-   "score": 5.58
+   "score": 5.18
   },
   {
    "title": "Shoes from Spain",
@@ -2278,7 +2384,7 @@
    "via": "",
    "also": [],
    "id": "ae569ff3f399",
-   "score": 6.2
+   "score": 5.8
   },
   {
    "title": "The 27 Best Fashion Purchases Fashionista Editors Made in 2026",
@@ -2299,7 +2405,7 @@
    "via": "",
    "also": [],
    "id": "5a97fa2d3d16",
-   "score": 6.3
+   "score": 5.9
   },
   {
    "title": "These 8 Pre-Fall 2027 Trends Reveal What Fashion Will Look Like Next Year",
@@ -2320,7 +2426,7 @@
    "via": "",
    "also": [],
    "id": "de60fbc33120",
-   "score": 6.2
+   "score": 5.8
   },
   {
    "title": "An Esthetician and Longevity Expert on the Treatment That Can 'Really Turn Back the Clock'",
@@ -2341,28 +2447,7 @@
    "via": "",
    "also": [],
    "id": "0791a874a3f1",
-   "score": 6.0
-  },
-  {
-   "title": "The Creative Director Shake-Up: Who’s In, Who’s Out, and What Comes Next?",
-   "link": "https://www.elle.com/fashion/a74643606/creative-director-shakeup-2027/",
-   "excerpt": "From Martine Rose at Balenciaga to Pieter Mulier at Versace, these are the designer debuts to know.",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/b58efcea-70a0-4106-8756-e0d8945df3e3.jpg",
-   "published": "2026-12-22T13:00:00Z",
-   "source": "Elle",
-   "source_name": "Elle",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.4,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "66c1c3ca44e5",
-   "score": 5.78
+   "score": 5.6
   },
   {
    "title": "Government aims to turn electricity consumers into renewable energy producers",
@@ -2383,7 +2468,7 @@
    "via": "",
    "also": [],
    "id": "78c70afa6ede",
-   "score": 5.26
+   "score": 4.86
   },
   {
    "title": "Visa Report: Holiday Retail Sales Up 5 Percent",
@@ -2404,7 +2489,7 @@
    "via": "",
    "also": [],
    "id": "ef81f6dc7363",
-   "score": 7.35
+   "score": 6.95
   },
   {
    "title": "Epr tessile, il modello made in Italy ancora in stand-by. Intanto l’Ue corre",
@@ -2425,7 +2510,7 @@
    "via": "",
    "also": [],
    "id": "8d87e664f17d",
-   "score": 5.75
+   "score": 5.35
   },
   {
    "title": "Nike rompe con la stella del basket Kevin Durant dopo quasi vent’anni",
@@ -2446,7 +2531,7 @@
    "via": "",
    "also": [],
    "id": "47f6b5fcee0b",
-   "score": 6.75
+   "score": 6.35
   },
   {
    "title": "Coin chiude per un anno in piazza Cinque Giornate. Riaprirà dimezzata",
@@ -2467,7 +2552,7 @@
    "via": "",
    "also": [],
    "id": "7220da83264d",
-   "score": 6.55
+   "score": 6.15
   },
   {
    "title": "Lvmh-Dior, dall’Amf le deroghe all’Opa: avanti il riassetto di casa Arnault",
@@ -2488,7 +2573,7 @@
    "via": "",
    "also": [],
    "id": "d057759fa2c9",
-   "score": 5.95
+   "score": 5.55
   },
   {
    "title": "Vogue allarga i confini: debutto in Irlanda nel 2027 con la 31esima edizione",
@@ -2509,7 +2594,7 @@
    "via": "",
    "also": [],
    "id": "187fc9faa26c",
-   "score": 6.75
+   "score": 6.35
   },
   {
    "title": "Nike Ends Lifetime Sponsorship Deal With NBA’s Kevin Durant",
@@ -2530,7 +2615,7 @@
    "via": "The Business of Fashion",
    "also": [],
    "id": "c9a5ba01d579",
-   "score": 7.75
+   "score": 7.35
   },
   {
    "title": "H&M ends $600mn recycled polyester deal with Syre",
@@ -2551,91 +2636,7 @@
    "via": "",
    "also": [],
    "id": "94ee11ad7531",
-   "score": 5.26
-  },
-  {
-   "title": "Vinted blocks fraudulent advertiser after scam ad targets UK users",
-   "link": "https://www.theindustry.fashion/vinted-blocks-fraudulent-advertiser-after-scam-ad-targets-uk-users/",
-   "excerpt": "Vinted has blocked the advertiser behind a fraudulent advert in its app, along with associated accounts and matching advert designs across its platforms, after users reported being directed to a website designed to collect their…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2025/04/vinted-150x150.jpg",
-   "published": "2026-12-22T08:45:33Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "0bd5913c9609",
-   "score": 6.54
-  },
-  {
-   "title": "Garage to continue UK expansion with new store at Birmingham’s Bullring",
-   "link": "https://www.theindustry.fashion/garage-to-continue-uk-expansion-with-new-store-at-birminghams-bullring/",
-   "excerpt": "Cult Canadian activewear, athleisure and denim brand Garage is gearing up to open a new store at Birmingham’s Bullring on 29 January 2027, as its UK retail expansion gathers pace. Known for its elevated off-duty essentials and…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T124709.767-150x150.png",
-   "published": "2026-12-22T08:45:25Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "ed7e2ed4230d",
-   "score": 7.14
-  },
-  {
-   "title": "Last-minute Christmas Eve shoppers expected to power £1.3bn in UK store sales",
-   "link": "https://www.theindustry.fashion/last-minute-christmas-eve-shoppers-expected-to-power-1-3bn-in-uk-store-sales/",
-   "excerpt": "Physical stores are forecast to account for around 86% of UK retail spending on Christmas Eve, with shoppers expected to spend £1.3 billion in stores and a further £220 million online. Total spending on 24 December is forecast to…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Bond-street-London-2-150x150.jpg",
-   "published": "2026-12-22T08:00:55Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "2b6ddc6bedaa",
-   "score": 7.14
-  },
-  {
-   "title": "Mackintosh relocates Mayfair flagship to Burlington Arcade",
-   "link": "https://www.theindustry.fashion/mackintosh-relocates-mayfair-flagship-to-burlington-arcade/",
-   "excerpt": "Heritage Scottish outerwear brand Mackintosh has relocated from its flagship store at 19 Conduit Street to a unit at 68-69 Burlington Arcade, also located in London’s Mayfair. It’s not the first time Mackintosh has relocated its…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T145107.255-150x150.png",
-   "published": "2026-12-22T07:47:55Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "15a996549561",
-   "score": 7.14
+   "score": 4.86
   },
   {
    "title": "Bangladesh-Japan EPA could safeguard $1.17bn in RMG exports, save $109m annually: BUILD",
@@ -2656,7 +2657,7 @@
    "via": "",
    "also": [],
    "id": "4874b064340f",
-   "score": 5.66
+   "score": 5.26
   },
   {
    "title": "The Year Fashion Rebranded Sustainability",
@@ -2678,27 +2679,6 @@
    "also": [],
    "id": "4b8872a6ce7b",
    "score": 6.95
-  },
-  {
-   "title": "Luxury’s Status Symbols Lose Their Grip",
-   "link": "https://www.businessoffashion.com/articles/luxury/luxurys-status-symbols-lose-their-grip/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-22T05:30:00Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "industria"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "e635fd7613d4",
-   "score": 6.55
   },
   {
    "title": "The Defining Fashion Stories of 2026",
@@ -2785,27 +2765,6 @@
    "score": 5.13
   },
   {
-   "title": "Dynex technology offers new possibilities for fast fashion waste management",
-   "link": "https://textiletoday.com.bd/dynex-technology-offers-new-possibilities-for-fast-fashion-waste-management",
-   "excerpt": "Fast fashion has fundamentally transformed the way clothing is produced and consumed worldwide. While it has made clothing more affordable, accessible and responsive to changing consumer demands, its environmental consequences…",
-   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu74051828431797915123358_17979151246821.jpg",
-   "published": "2026-12-22T04:50:00Z",
-   "source": "Textile Today",
-   "source_name": "Textile Today",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 2.8,
-   "lang": "en",
-   "region": "bd",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "efe345b06a3c",
-   "score": 4.86
-  },
-  {
    "title": "Mujeres y empresas familiares precursoras y contemporáneas de la industria textil en San Miguel el Alto, Jalisco",
    "link": "https://www.scielo.org.mx/j/cunorte/a/Hd8DKmqJJ6D7nGD4q9tMzzP/?lang=es",
    "excerpt": "Este artículo analiza los aportes, dinámicas e itinerarios de vida de cuatro empresarias en...",
@@ -2825,174 +2784,6 @@
    "also": [],
    "id": "ab466d454404",
    "score": 5.18
-  },
-  {
-   "title": "Nike Kobe 6 Protro Black and Venom Green: los tenis con diseño de piel de serpiente",
-   "link": "https://www.gq.com.mx/articulo/kobe-6-protro-black-and-venom-green-precio-fotos-lanzamiento",
-   "excerpt": "Diseño, tecnología y legado se encuentran en los Nike Kobe 6 Protro Black and Venom Green. Conoce su inspiración, características, precio y fecha de lanzamiento.",
-   "image": "https://media.gq.com.mx/photos/6b28bc26613d2e8118055897/master/pass/Nike-Kobe-6-Protro-Black-and-Venom-Green-trasera.jpg",
-   "published": "2026-12-21T19:02:00Z",
-   "source": "GQ MX",
-   "source_name": "GQ México",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "diseno"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3e46199e646c",
-   "score": 4.64
-  },
-  {
-   "title": "Professor Marc Kreutzbruck Appointed To The German Institutes Of Textile And Fiber Research Denkendorf (DITF) Executive Board",
-   "link": "https://www.textileworld.com/textile-world/fiber-world/2026/12/professor-marc-kreutzbruck-appointed-to-the-german-institutes-of-textile-and-fiber-research-denkendorf-ditf-executive-board/",
-   "excerpt": "DENKENDORF, Germany — December 21, 2026 — On December 9, 2026, the Board of Trustees of the German Institutes of Textile and Fiber Research Denkendorf (DITF) appointed Professor Dr. rer. nat. habil. Marc Kreutzbruck as an…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2024/03/The-Deutsche-Institute-fur-Textil-und-Faserforschung-DITF-logo.png",
-   "published": "2026-12-21T17:24:38Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "0bab27095f2b",
-   "score": 4.99
-  },
-  {
-   "title": "Congress Votes To Renew Medical Stockpile In Health Care Bill — American Manufacturers Say Funding Comes Next",
-   "link": "https://www.textileworld.com/textile-world/2026/12/congress-votes-to-renew-medical-stockpile-in-health-care-bill-american-manufacturers-say-funding-comes-next/",
-   "excerpt": "WASHINGTON, D.C. — December 21, 2026 — Just before the end of the 119th Congress, lawmakers passed legislation that would renew the nation’s medical stockpile programs through fiscal 2028. In addition, the Senate cleared a number…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2024/10/AMMA-logo.png",
-   "published": "2026-12-21T17:13:39Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "16335c91bcd9",
-   "score": 5.74
-  },
-  {
-   "title": "Global Nonwovens Alliance Takes Quality And Product Safety Programs Global",
-   "link": "https://www.textileworld.com/textile-world/nonwovens-technical-textiles/2026/12/global-nonwovens-alliance-takes-quality-and-product-safety-programs-global/",
-   "excerpt": "BRUSSELS, Belgium and CARY, N.C. — December 17, 2026 — The Board of the Global Nonwovens Alliance (GNA), founded by EDANA and INDA, today confirmed that the Quality and Audit Program (QAP) and the Stewardship Programs for…",
-   "image": "https://wordpress.textileworld.com/wp-content/uploads/2026/12/GNA-QAP-and-Stewardship-Program-PR-Graphic.jpg",
-   "published": "2026-12-21T16:59:09Z",
-   "source": "Textile World",
-   "source_name": "Textile World",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "5f7694ea833a",
-   "score": 5.34
-  },
-  {
-   "title": "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
-   "link": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2",
-   "excerpt": "As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in May . If you consider yourself a fashion enthusiast, find…",
-   "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg0Mzc2/ella-mae.jpg?profile=rss&x=53&y=59",
-   "published": "2026-12-21T15:00:00Z",
-   "source": "Fashionista",
-   "source_name": "Fashionista",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "8c95bf84e0f9",
-   "score": 5.9
-  },
-  {
-   "title": "The Eric Musgrave Interview: Johnstons of Elgin CEO Chris Gaffney is taking the long view",
-   "link": "https://www.theindustry.fashion/the-eric-musgrave-interview-johnstons-of-elgin-ceo-chris-gaffney-is-taking-the-long-view/",
-   "excerpt": "Employing more than 1,000 people, Johnstons of Elgin is probably the largest employer in the UK textiles industry. Privately owned by the Urquhart family, it is regarded as a bellwether for the entire sector. Founded by Alexander…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/The-Elgin-mill-shop-is-an-impressive-showcase-for-Johnstons-of-Elgins-own-products-150x150.jpg",
-   "published": "2026-12-21T10:20:55Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "3f90c911a50b",
-   "score": 6.34
-  },
-  {
-   "title": "Kering to Record €1.2 Billion Impairment on Valentino Stake",
-   "link": "https://www.businessoffashion.com/news/luxury/kering-to-record-12-billion-impairment-on-valentino-stake/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-21T10:06:35Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "negocio"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "671e65373848",
-   "score": 7.35
-  },
-  {
-   "title": "Colombia pacta con EEUU el regreso del arancel cero para el textil y la confección",
-   "link": "https://www.modaes.com/entorno/colombia-pacta-con-eeuu-el-regreso-del-arancel-cero-para-el-textil-y-la-confeccion",
-   "excerpt": "Inexmoda prevé que las exportaciones de prendas crezcan un 5% en 2027 sin el recargo del 12,5%. El acuerdo comercial sigue pendiente de formalización…",
-   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTc4NDU3Njd9/files/2026/17-redaccion-recursos/textil-telas-colores-1200.jpg",
-   "published": "2026-12-21T09:36:00Z",
-   "source": "Modaes",
-   "source_name": "Modaes",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "Modaes",
-   "also": [],
-   "id": "11e765f3a6f3",
-   "score": 5.9
   }
  ]
 }
