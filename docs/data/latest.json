@@ -1,13 +1,116 @@
 {
- "generated": "2026-12-30T20:03:46.036906Z",
+ "generated": "2026-12-31T00:19:08.628694Z",
  "days": 4,
- "count": 98,
- "sources_ok": 56,
+ "count": 89,
+ "sources_ok": 37,
  "sources_failed": [
-  "Drapers",
-  "Hypebeast"
+  "Business of Fashion",
+  "The Industry",
+  "Hypebeast",
+  "Marie Claire México",
+  "Pasarelas México",
+  "Moda en Tijuana",
+  "Modaes",
+  "FashionNetwork España",
+  "Diseñadores mexicanos",
+  "Diseño y pasarela en Tijuana",
+  "Ropa de segunda mano",
+  "Bazares de diseño",
+  "Takeovers y pop-ups",
+  "Fashion shows México",
+  "Streetwear mexicano",
+  "Textil artesanal",
+  "Intermoda y ferias",
+  "Moda en Baja California",
+  "Moda en San Diego",
+  "Industria textil México",
+  "Modelos mexicanas"
  ],
  "items": [
+  {
+   "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+   "link": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/",
+   "excerpt": "A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second thoughts.",
+   "image": "https://imgproxy.divecdn.com/Z_IeZKeG9wxClClYUceqce3ZwdE4iCkr5jeXN9vBCHI/g:nowe:0:81/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fOS5qcGVn.webp",
+   "published": "2026-12-30T22:14:00Z",
+   "source": "Retail Dive",
+   "source_name": "Retail Dive",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.1,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "97dd6d2d798e",
+   "score": 8.82
+  },
+  {
+   "title": "Carbitex Forms Customization Division",
+   "link": "https://wwd.com/footwear-news/shoe-industry-news/flexible-carbon-fiber-insole-customization-division-1239516443/",
+   "excerpt": "Flexible carbon fiber insole maker Carbitex is expanding operations through a new customization division.",
+   "image": "",
+   "published": "2026-12-30T21:25:03Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "92919ff1e057",
+   "score": 9.15
+  },
+  {
+   "title": "Sidney Kimmel, Founder of Jones New York, Film Producer and Philanthropist, Dies at 98",
+   "link": "https://wwd.com/business-news/markets/sidney-kimmel-founder-chairman-ceo-of-jones-new-york-dies-98-1236242300/",
+   "excerpt": "Kimmel went on to have a second career in film production, founding and chairing Sidney Kimmel Entertainment, now SK Global Entertainment.",
+   "image": "",
+   "published": "2026-12-30T20:12:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "cultura"
+   ],
+   "via": "",
+   "also": [],
+   "id": "d60f8549d3be",
+   "score": 8.35
+  },
+  {
+   "title": "Ronda Rousey Looks Cozy in Ribbed Mauve Sweater Dress at Ironcrew Season 3 Premiere in Los Angeles",
+   "link": "https://wwd.com/pop-culture/celebrity-news/ronda-rousey-ribbed-sweater-dress-ironcrew-los-angeles-1239516509/",
+   "excerpt": "The Olympic athlete wore a knit ribbed sweater with a comfy pair of sneaker boots.",
+   "image": "",
+   "published": "2026-12-30T20:11:39Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "calzado"
+   ],
+   "via": "",
+   "also": [],
+   "id": "e253781a8a44",
+   "score": 8.55
+  },
   {
    "title": "Kelly Rowland Showcases the Snakeskin Shoe Trend at Lakers Game With Prada Platforms",
    "link": "https://wwd.com/footwear-news/shoe-trends/kelly-rowland-snakeskin-prada-heels-lakers-game-1239516209/",
@@ -111,7 +214,7 @@
    "via": "",
    "also": [],
    "id": "482405700a89",
-   "score": 8.35
+   "score": 7.75
   },
   {
    "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes to Wear to Ring in 2027",
@@ -132,7 +235,7 @@
    "via": "",
    "also": [],
    "id": "5a976c8203d9",
-   "score": 8.55
+   "score": 7.95
   },
   {
    "title": "Vans’ Hottest Collaborator Is Going Tropical for Its Next Sneaker",
@@ -153,49 +256,7 @@
    "via": "",
    "also": [],
    "id": "42a02d40908c",
-   "score": 8.55
-  },
-  {
-   "title": "Breaking Down Queen Camilla’s Best Brooch Moments of 2026",
-   "link": "https://wwd.com/pop-culture/celebrity-news/queen-camilla-brooches-2026-van-cleef-arpels-more-jewelry-1239515997/",
-   "excerpt": "The United Kingdom's queen wore pieces by Van Cleef & Arpels, historic jewels and more.",
-   "image": "",
-   "published": "2026-12-30T17:13:41Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "bf3e8c48f66b",
-   "score": 8.75
-  },
-  {
-   "title": "Rita Ora Takes a Spin in Platform Louboutins and Croc-Embossed Tom Ford Boots in New York City",
-   "link": "https://wwd.com/footwear-news/shoe-trends/rita-ora-tom-ford-boots-christian-louboutin-platforms-1239515878/",
-   "excerpt": "Ora is set to cohost \"Dick Clark's New Year's Rockin Eve\" on Thursday.",
-   "image": "",
-   "published": "2026-12-30T17:10:16Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "calzado"
-   ],
-   "via": "",
-   "also": [],
-   "id": "28a60f050680",
-   "score": 8.55
+   "score": 7.95
   },
   {
    "title": "Tenis adidas: Los 6 modelos más bonitos que dominaron las calles en 2026",
@@ -216,28 +277,7 @@
    "via": "",
    "also": [],
    "id": "cd0f00548127",
-   "score": 6.84
-  },
-  {
-   "title": "UniUni Receiver Winds Down Carrier as 160,000 UPS Mailers Remain Stuck",
-   "link": "https://wwd.com/sourcing-journal/logistics/uniuni-receiver-winds-down-carrier-160000-ups-mailers-gofo-delivery-1239516111/",
-   "excerpt": "After shuttering its U.S. operations, the last-mile courier is winding down deliveries in Canada, according to UniUni partners.",
-   "image": "",
-   "published": "2026-12-30T17:02:47Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "947ac0556518",
-   "score": 8.75
+   "score": 6.24
   },
   {
    "title": "From On to JD Sports, These Were the 10 Biggest Footwear CEO Changes of 2026",
@@ -258,7 +298,7 @@
    "via": "",
    "also": [],
    "id": "bbf5b897a559",
-   "score": 7.51
+   "score": 6.91
   },
   {
    "title": "Nike’s Classic Air Max Got a Limited-edition Patchwork Leather Update — but It’s Only Available From Select Stores",
@@ -279,7 +319,28 @@
    "via": "",
    "also": [],
    "id": "1e79fb338b13",
-   "score": 7.91
+   "score": 7.31
+  },
+  {
+   "title": "How are suppliers approaching 2027?",
+   "link": "https://www.drapersonline.com/news/how-are-suppliers-approaching-2027",
+   "excerpt": "As the new year fast approaches, suppliers share their plans and predictions for 2027. The post How are suppliers approaching 2027? appeared first on Drapers .",
+   "image": "",
+   "published": "2026-12-30T16:00:53Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "388f17370342",
+   "score": 7.59
   },
   {
    "title": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
@@ -300,7 +361,7 @@
    "via": "",
    "also": [],
    "id": "bde5c62f513a",
-   "score": 7.6
+   "score": 7.0
   },
   {
    "title": "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
@@ -321,7 +382,7 @@
    "via": "",
    "also": [],
    "id": "e634f76a46f3",
-   "score": 7.6
+   "score": 7.0
   },
   {
    "title": "Gene Yoon, Founder and Honorary Chairman of Misto Holdings Corp., Dies at 81",
@@ -342,7 +403,7 @@
    "via": "",
    "also": [],
    "id": "d9376d5b109b",
-   "score": 8.35
+   "score": 7.75
   },
   {
    "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos",
@@ -363,7 +424,7 @@
    "via": "",
    "also": [],
    "id": "d3ffc70985b5",
-   "score": 8.34
+   "score": 7.74
   },
   {
    "title": "How Top Shoe Brands Were Impacted by Bankrupt Retailers in 2026",
@@ -427,27 +488,6 @@
    "also": [],
    "id": "ee03bb320165",
    "score": 7.0
-  },
-  {
-   "title": "Multiópticas acelera su expansión internacional y alcanza los 560 puntos de venta en 2026",
-   "link": "https://www.modaes.com/equipamiento/multiopticas-acelera-su-expansion-internacional-y-alcanza-los-560-puntos-de-venta-en-2026",
-   "excerpt": "La compañía española especializada en el sector óptico concluye el año con cinco aperturas internacionales y doce nuevas tiendas en España. Para 2027,…",
-   "image": "https://www.modaes.com/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTg2MzU1ODZ9/files/2026/15-redaccion-empresas/multiopticas/mo-multioptica-tienda-1200.jpg",
-   "published": "2026-12-30T13:05:00Z",
-   "source": "Modaes",
-   "source_name": "Modaes",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "Modaes",
-   "also": [],
-   "id": "a88533762310",
-   "score": 7.3
   },
   {
    "title": "Olivia Jade Is Heading Into 2027 With Vintage Bags and a Signature Scent",
@@ -555,34 +595,13 @@
    "score": 6.66
   },
   {
-   "title": "Gucci CEO apologises for GG Marmont handbag remarks as new video of Kering boss emerges",
-   "link": "https://www.theindustry.fashion/gucci-ceo-apologises-for-gg-marmont-handbag-remarks-as-new-video-of-kering-boss-emerges/",
-   "excerpt": "Gucci President and CEO Francesca Bellettini has apologised after telling staff the luxury house “cheated the customer” by raising the price of its GG Marmont handbag while lowering its quality. Her apology comes as a further…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/11/embedded36c07d990a094d0eba4235691b6363d9-scaled_cropped-150x150.jpg",
-   "published": "2026-12-30T10:23:06Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "1719ee8ab3c7",
-   "score": 7.74
-  },
-  {
-   "title": "Paris department store BHV Marais closed for good more than two weeks early",
-   "link": "https://www.theindustry.fashion/bhv-marais-closed-for-good-more-than-two-weeks-early/",
-   "excerpt": "Paris department store BHV Marais, which stocked British brands such as Burberry and Dr. Martens, permanently closed its flagship on Rue de Rivoli as well as its Parly 2 location on Sunday 27 December, bringing 170 years of…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/10/pexels-thefinalshot-38844786_cropped-150x150.jpg",
-   "published": "2026-12-30T10:00:05Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Irish retailer Dunnes Stores hit by cyber-attack",
+   "link": "https://www.drapersonline.com/news/irish-retailer-dunnes-stores-hit-by-cyber-attack",
+   "excerpt": "Irish retail chain Dunnes Stores has reportedly been hit by a cyber-attack, warning that personal details such as credit card information may have been accessed. The post Irish retailer Dunnes Stores hit by cyber-attack appeared…",
+   "image": "",
+   "published": "2026-12-30T08:21:38Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
@@ -593,29 +612,50 @@
    ],
    "via": "",
    "also": [],
-   "id": "3751f0d8ff67",
-   "score": 8.14
+   "id": "cd1d3b50abf4",
+   "score": 7.79
   },
   {
-   "title": "In Review 2026: Top 10 fashion interviews of the year",
-   "link": "https://www.theindustry.fashion/in-review-2026-top-10-fashion-interviews-of-the-year/",
-   "excerpt": "If you’re catching up on your reading between Christmas and New Year, here are ten of our favourite interviews from 2026. From John Smedley taking more control of how it sells to Harrods testing brands through pop-ups and Rise &…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-88-150x150.png",
-   "published": "2026-12-30T09:00:31Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Isabel Marant resumes creative direction of her label",
+   "link": "https://www.drapersonline.com/news/isabel-marant-resumes-creative-direction-of-her-label",
+   "excerpt": "Isabel Marant has reportedly revealed that Kim Bekker is stepping down from her position as artistic director and will be replaced by the founder of the French womenswear label. The post Isabel Marant resumes creative direction…",
+   "image": "",
+   "published": "2026-12-30T08:20:05Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
    "lang": "en",
    "region": "uk",
    "tags": [
-    "diseno"
+    "pasarela"
    ],
    "via": "",
    "also": [],
-   "id": "926aba0a6dbb",
-   "score": 7.24
+   "id": "85d635ac4847",
+   "score": 7.09
+  },
+  {
+   "title": "Drapers daily news 30/12/2026",
+   "link": "https://www.drapersonline.com/news/drapers-daily-news-15-09-2026",
+   "excerpt": "Here are today's key fashion retail news stories… - Isabel Marant resumes creative direction of her label drapersonline.com/272z - Irish retailer Dunnes Stores hit by cyber-attack drapersonline.com/6y4j - The Wonderful Websites…",
+   "image": "",
+   "published": "2026-12-30T08:00:25Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "f46ca210f338",
+   "score": 7.64
   },
   {
    "title": "Batliboi targets global textile markets with energy-efficient air engineering and automation",
@@ -699,7 +739,7 @@
    "via": "",
    "also": [],
    "id": "7c51c315be98",
-   "score": 6.73
+   "score": 6.23
   },
   {
    "title": "Why fashion and beauty executives jumped to other categories in 2026",
@@ -720,7 +760,7 @@
    "via": "",
    "also": [],
    "id": "e3c1c653a537",
-   "score": 6.53
+   "score": 6.03
   },
   {
    "title": "Bangladesh’s apparel industry shows signs of recovery amid challenges in 2026",
@@ -741,28 +781,7 @@
    "via": "",
    "also": [],
    "id": "be267fe9c414",
-   "score": 6.66
-  },
-  {
-   "title": "Worldwide news - Página 950",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=950&category=&country=&year=",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-30T01:27:30Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "876a8ec66365",
-   "score": 6.1
+   "score": 6.16
   },
   {
    "title": "¿Cómo crear el video del AI Fashion Show Trend? Paso a paso para hacerlo",
@@ -786,7 +805,7 @@
    "score": 5.98
   },
   {
-   "title": "A Darth Vader Adidas Superstar With Lightsaber Stripes Is Coming for ‘Star Wars’ 50th Anniversary",
+   "title": "A Darth Vader Adidas Superstar With Lightsaber Stripes Is Coming for the ‘Star Wars’ 50th Anniversary",
    "link": "https://wwd.com/footwear-news/sneaker-news/star-wars-adidas-superstar-darth-vader-release-date-1239515488/",
    "excerpt": "Expect many more sneakers to come from the franchise's longtime licensee.",
    "image": "",
@@ -870,27 +889,6 @@
    "score": 6.01
   },
   {
-   "title": "James Harden’s Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
-   "link": "https://wwd.com/footwear-news/sneaker-news/jah-jah-adidas-harden-vol-11-release-date-lb9018-1239514896/",
-   "excerpt": "Jah Jah is collaborating with Adidas for the third time in less than a year.",
-   "image": "",
-   "published": "2026-12-29T17:57:04Z",
-   "source": "FN",
-   "source_name": "Footwear News",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.8,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "belleza"
-   ],
-   "via": "",
-   "also": [],
-   "id": "74b4ec39369a",
-   "score": 5.91
-  },
-  {
    "title": "Kering Facing Another Controversial Online Video",
    "link": "https://wwd.com/business-news/business-features/kering-luca-de-meo-controversial-online-video-vics-1239514815/",
    "excerpt": "The video shows CEO Luca de Meo making comments about the group's VICs that are sparking backlash.",
@@ -912,46 +910,25 @@
    "score": 7.25
   },
   {
-   "title": "Todo lo que revelan las primeras imágenes de la temporada 5 de ‘Bridgerton’",
-   "link": "https://marieclaire.com.mx/bridgerton-temporada-5-primeras-imagenes/",
-   "excerpt": "La espera por la quinta temporada de ‘Bridgerton’ ya tiene fecha de estreno y un primer vistazo a lo que sucederá en Mayfair. Netflix reveló las primeras imágenes y el teaser oficial de la nueva entrega, que tendrá como…",
-   "image": "https://marieclaire.com.mx/wp-content/uploads/2026/12/bridgerton-temporada-5-primeras-imagenes-1-1024x546.jpg",
-   "published": "2026-12-29T17:02:29Z",
-   "source": "Marie Claire MX",
-   "source_name": "Marie Claire México",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "",
-   "also": [],
-   "id": "758b3adc30d2",
-   "score": 5.5
-  },
-  {
-   "title": "Isabel Marant returns to creative helm as Kim Bekker steps down",
-   "link": "https://www.theindustry.fashion/isabel-marant-returns-creative-helm/",
-   "excerpt": "Paris fashion house Isabel Marant has announced that Kim Bekker is stepping down as Artistic Director, with founder Isabel Marant returning to oversee the design and creative direction of its collections. By October 2025, Marant…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/00001-isabel-marant-pre-fall-2026-credit-brand.jpg_cropped-150x150.webp",
-   "published": "2026-12-29T15:59:52Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "A guide to employment law in 2027",
+   "link": "https://www.drapersonline.com/insight/comment/a-guide-to-employment-law-in-2027",
+   "excerpt": "Employment law partner David Williams of Fox Williams sums up the year’s biggest legal changes for fashion retailers and brands, and highlights what is coming down the track in 2027. The post A guide to employment law in 2027…",
+   "image": "",
+   "published": "2026-12-29T16:00:44Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
    "lang": "en",
    "region": "uk",
    "tags": [
-    "personas"
+    "industria"
    ],
    "via": "",
    "also": [],
-   "id": "445fd852c5cf",
-   "score": 7.24
+   "id": "2aa477752708",
+   "score": 6.69
   },
   {
    "title": "TEAM Group unveils third Sustainability Report, plans 1 MW of new solar",
@@ -1059,27 +1036,6 @@
    "score": 7.65
   },
   {
-   "title": "Diseñador salvadoreño Charlie Mendoza sorprende con su moda escultórica en México",
-   "link": "https://www.elsalvador.com/vida/moda-y-belleza/dise%C3%B1ador-salvadore%C3%B1o-moda-m%C3%A9xico/1310662/2026/",
-   "excerpt": "Diseñador salvadoreño Charlie Mendoza sorprende con su moda escultórica en México",
-   "image": "https://cdn-pro.elsalvador.com/wp-content/uploads/2026/12/charlie-mendoza-01.jpg",
-   "published": "2026-12-29T14:15:29Z",
-   "source": "Fashion shows",
-   "source_name": "Fashion shows México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "diseno"
-   ],
-   "via": "elsalvador.com",
-   "also": [],
-   "id": "c33e1da76886",
-   "score": 5.3
-  },
-  {
    "title": "Kim Bekker Exits Isabel Marant",
    "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
    "excerpt": "Isabel Marant will return to the creative leadership of the house.",
@@ -1143,27 +1099,6 @@
    "score": 7.2
   },
   {
-   "title": "Italian consumer group calls for Gucci investigation after CEO says brand ‘cheated’ customers",
-   "link": "https://www.theindustry.fashion/italian-consumer-group-calls-for-gucci-investigation-after-ceo-says-brand-cheated-customers/",
-   "excerpt": "Italian consumer group Codacons has asked the country’s competition authority to investigate Gucci after its President and CEO Francesca Bellettini told staff the luxury house “cheated the customer” by raising the price of its GG…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/10/embedded5dc8756c520a47ecacc2a75fa731d3e9-scaled_cropped-150x150.jpg",
-   "published": "2026-12-29T12:25:02Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "148d93020964",
-   "score": 7.24
-  },
-  {
    "title": "Mientras los mexicanos compran calzones rojos y amarillos para recibir Año Nuevo, en Italia algunas tradiciones recomiendan desechar la ropa interior roja después del 1 de enero",
    "link": "https://www.merca20.com/mientras-los-mexicanos-compran-calzones-rojos-y-amarillos-para-recibir-ano-nuevo-en-italia-algunas-tradiciones-recomiendan-desechar-la-ropa-interior-roja-despues-del-1-de-enero/",
    "excerpt": "Imagen generada con IA La llegada del Año Nuevo 2027 estará acompañada de rituales que combinan supersticiones, deseos de prosperidad y compras de temporada. Mientras los mexicanos acostumbran adquirir calzones rojos para atraer…",
@@ -1185,34 +1120,34 @@
    "score": 5.35
   },
   {
-   "title": "In Review 2026: 10 of the best fashion collaborations of the year",
-   "link": "https://www.theindustry.fashion/in-review-2026-10-of-the-best-fashion-collaborations-of-the-year/",
-   "excerpt": "The power of joining forces was once again prominent throughout 2026, with the usual serial collaborators such as Barbour, Adidas and Crocs all at it again, marrying their creativity with other brands and ‘faces’ to appeal to a…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/Title-1920-x-1080-px-2026-12-22T112027.392-150x150.png",
-   "published": "2026-12-29T09:00:29Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Gucci ‘cheated’ customers on handbag prices, CEO admits",
+   "link": "https://www.drapersonline.com/news/gucci-cheated-customers-on-handbag-prices-ceo-admits",
+   "excerpt": "Gucci CEO Francesca Bellettini has reportedly admitted the Italian luxury fashion house \"cheated\" its customers by increasing prices of handbags, despite the price of leather falling. The post Gucci ‘cheated’ customers on handbag…",
+   "image": "",
+   "published": "2026-12-29T08:38:58Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
    "lang": "en",
    "region": "uk",
    "tags": [
-    "diseno"
+    "personas"
    ],
    "via": "",
    "also": [],
-   "id": "ff9a4ef1b132",
-   "score": 6.74
+   "id": "61d5af4243c1",
+   "score": 6.39
   },
   {
-   "title": "Boxing Day footfall drops 15.5% on UK high streets as rain may have deterred shoppers",
-   "link": "https://www.theindustry.fashion/boxing-day-footfall-drops-15-5-on-uk-high-streets-as-rain-may-have-deterred-shoppers/",
-   "excerpt": "UK high streets saw a 15.5% drop in footfall during the Boxing Day sales compared with last year as downpours may have deterred shoppers. Footfall on Boxing Day, 26 December, fell 11% across all UK retail destinations by 5pm in…",
-   "image": "https://www.theindustry.fashion/wp-content/uploads/2026/12/01MAS1PEZHGAA5Q5R3VK85YZ9N_cropped-150x150.jpg",
-   "published": "2026-12-29T08:55:09Z",
-   "source": "The Industry",
-   "source_name": "The Industry",
+   "title": "Footfall tumbles in ‘subdued’ Boxing Day",
+   "link": "https://www.drapersonline.com/news/footfall-tumbles-in-subdued-boxing-day",
+   "excerpt": "Footfall on the historically busy Boxing Day Sales shopping day fell 11% across all UK retail destinations year on year by 5pm, new data from MRI Software has revealed. The post Footfall tumbles in ‘subdued’ Boxing Day appeared…",
+   "image": "",
+   "published": "2026-12-29T08:14:02Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
    "mirror": false,
    "weight": 4.2,
@@ -1223,8 +1158,8 @@
    ],
    "via": "",
    "also": [],
-   "id": "eab28f834a56",
-   "score": 7.64
+   "id": "c2c12741225d",
+   "score": 6.79
   },
   {
    "title": "Levis arrasa en ventas con su camisa de mujer tipo 'leñador' porque incluye unos acabados ultrafemeninos y de tendencia",
@@ -1332,27 +1267,6 @@
    "score": 5.66
   },
   {
-   "title": "Aduanas realizó 124 embargos en el sector textil por presunta subvaluación de mercancías en 2026",
-   "link": "https://www.infobae.com/mexico/2026/12/28/aduanas-realizo-124-embargos-en-el-sector-textil-por-presunta-subvaluacion-de-mercancias-en-2026/",
-   "excerpt": "78 de los procedimientos involucraron mercancías con valor superior a 51 millones de pesos",
-   "image": "https://www.infobae.com/resizer/v2/VLBW4RTAH5G6HKTHQB23GZENB4.png?auth=ef9a9f49059e90c84b74b2d3ce094c55e525d8c5516fa8d6215824b683711074&smart=true&width=1024&height=512&quality=85",
-   "published": "2026-12-28T22:07:00Z",
-   "source": "Textil MX",
-   "source_name": "Industria textil México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.4,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "industria"
-   ],
-   "via": "Infobae",
-   "also": [],
-   "id": "5d490ba63b03",
-   "score": 5.58
-  },
-  {
    "title": "Holiday Foot Traffic: The Ups and Downs",
    "link": "https://wwd.com/business-news/real-estate/holiday-2026-foot-traffic-reports-1239513807/",
    "excerpt": "Americans shopped more efficiently and visited malls, outlet and lifestyle centers not only to shop but also to see movies, dine out and hang out with friends and family.",
@@ -1372,27 +1286,6 @@
    "also": [],
    "id": "342aab621009",
    "score": 7.15
-  },
-  {
-   "title": "¿Cómo hacer el video viral de la pasarela de modas con IA? PASO A PASO para unirte al trend",
-   "link": "https://www.telediario.mx/tendencias/ia-fashion-show-trend-como-hacer-video-viral-pasarela-modas",
-   "excerpt": "Descubre cómo hacer el video viral de la pasarela de modas con inteligencia artificial que triunfa en TikTok. Te compartimos una guía paso a paso.",
-   "image": "https://cdn2.telediario.mx/uploads/media/2026/12/28/ai-fashion-show-trend-permite.jpg",
-   "published": "2026-12-28T20:30:00Z",
-   "source": "Fashion shows",
-   "source_name": "Fashion shows México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "Telediario",
-   "also": [],
-   "id": "d3270ee41488",
-   "score": 5.0
   },
   {
    "title": "Mike George Returns to QVC Group, What’s His Mission?",
@@ -1437,25 +1330,25 @@
    "score": 7.35
   },
   {
-   "title": "Cómo hacer tu video de ‘AI Fashion Show Trend’, la tendencia que famosos como Aaron Mercury y Kim Shantal aplican",
-   "link": "https://www.infobae.com/video/entretenimiento-mexico/como-hacer-tu-video-de-ai-fashion-show-trend-la-tendencia-que-famosos-como-aaron-mercury-y-kim-shantal-aplican/LzKXqWut/",
-   "excerpt": "El efecto anima el rostro, acerca la cámara y coloca al usuario entre invitados de un desfile",
-   "image": "https://cdn.jwplayer.com/v2/media/LzKXqWut/poster.jpg?width=1280",
-   "published": "2026-12-28T18:32:49Z",
-   "source": "Fashion shows",
-   "source_name": "Fashion shows México",
+   "title": "WRAP’s sustainability watchlist for 2027",
+   "link": "https://www.drapersonline.com/topics/sustainable-fashion/wraps-sustainability-watchlist-for-2027",
+   "excerpt": "As complex regulation and challenges loom, Mark Sumner – head of the textiles programme at WRAP (Waste and Resources Action Programme) – tells Drapers the issues to watch in 2027 and calls on fashion businesses to work together…",
+   "image": "",
+   "published": "2026-12-28T16:00:09Z",
+   "source": "Drapers",
+   "source_name": "Drapers",
    "kind": "trade",
-   "mirror": true,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "uk",
    "tags": [
-    "industria"
+    "sostenibilidad"
    ],
-   "via": "Infobae",
+   "via": "",
    "also": [],
-   "id": "6c19d105394d",
-   "score": 5.1
+   "id": "e096eb0a9e1b",
+   "score": 6.59
   },
   {
    "title": "Rieter SERVOpack: Sistema Modular para un Embalaje Eficiente",
@@ -1563,27 +1456,6 @@
    "score": 6.3
   },
   {
-   "title": "Worldwide news - Página 917",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=917",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-28T13:35:03Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "88b3d23c328e",
-   "score": 5.6
-  },
-  {
    "title": "World's second-largest zipper manufacturer SBS starts exports from Mirsarai",
    "link": "https://textiletoday.com.bd/worlds-second-largest-zipper-manufacturer-sbs-starts-exports-from-mirsarai",
    "excerpt": "China's SBS Zipper, the world's second-largest zipper manufacturer, has started export operations from its factory at the BEPZA Economic Zone in Mirsarai, Chattogram, following an investment of $15.53 million. The company began…",
@@ -1666,27 +1538,6 @@
    "also": [],
    "id": "6e1313554a0e",
    "score": 5.26
-  },
-  {
-   "title": "Marca Nacional - Fashion Week - Desfiles - Mujer - Primavera/Verano 2020 - Ciudad de México",
-   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Marca-Nacional,35334.html",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-28T05:54:21Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "2b96a78e1422",
-   "score": 5.65
   },
   {
    "title": "Holiday Wrap: Retailers Praise Consumers and Overcome Macro Headwinds and the Weather",
@@ -2044,27 +1895,6 @@
    "also": [],
    "id": "d685ba0a111b",
    "score": 4.86
-  },
-  {
-   "title": "Julia & Renata - Fashion Week - Desfiles - Mujer - Otoño/Invierno 2019 - Ciudad de México",
-   "link": "https://es.fashionnetwork.com/fotogalerien/photos/Julia-Renata,34612.html",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-27T12:29:01Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "f43afa7faff3",
-   "score": 5.25
   }
  ]
 }
