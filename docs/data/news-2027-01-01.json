@@ -1,12 +1,159 @@
 {
- "generated": "2027-01-01T07:47:10.626756Z",
+ "generated": "2027-01-01T20:40:45.545563Z",
  "days": 4,
- "count": 118,
+ "count": 109,
  "sources_ok": 57,
  "sources_failed": [
   "Hypebeast"
  ],
  "items": [
+  {
+   "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
+   "link": "https://wwd.com/business-news/financial/fashion-stocks-performance-2026-winners-losers-1239510460/",
+   "excerpt": "Many of the companies that came out on top last year were bouncing back.",
+   "image": "",
+   "published": "2027-01-01T18:05:17Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "51eda027197f",
+   "score": 9.55
+  },
+  {
+   "title": "¿Cómo fue que aparecieron las joyas robadas del Louvre?",
+   "link": "https://www.vogue.mx/articulo/las-joyas-robadas-del-louvre-reinterpretadas-por-schiaparelli",
+   "excerpt": "Du cambriolage du Louvre au le podium de Schiaparelli, en passant par les Met Gala les bijoux volés du Louvre fascinent.",
+   "image": "",
+   "published": "2027-01-01T16:21:06Z",
+   "source": "Vogue MX",
+   "source_name": "Vogue México",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "mx",
+   "tags": [
+    "diseno"
+   ],
+   "via": "",
+   "also": [],
+   "id": "739415c4c689",
+   "score": 7.25
+  },
+  {
+   "title": "Personal Style Beats Trends in Shein Survey",
+   "link": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996/",
+   "excerpt": "New consumer data from the fashion retailer reveals shoppers are ditching fleeting fads in favor of affordable basics.",
+   "image": "",
+   "published": "2027-01-01T14:00:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "5210765d654e",
+   "score": 8.75
+  },
+  {
+   "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
+   "link": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202/",
+   "excerpt": "A Parloa and Dynata survey shows Gen Z and Millennials led a surge in AI-assisted holiday shopping.",
+   "image": "",
+   "published": "2027-01-01T13:00:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "b6b9561cba83",
+   "score": 8.75
+  },
+  {
+   "title": "CTG Port sets new record, handling over 3.5mn TEUs in 2026",
+   "link": "https://textiletoday.com.bd/ctg-port-sets-new-record-handling-over-35mn-teus-in-2026",
+   "excerpt": "Chittagong Port, Bangladesh's principal seaport, achieved a milestone in 2026, handling more than 3.5 million twenty-foot equivalent units (TEUs) of containers for the first time in a calendar year. According to data released by…",
+   "image": "https://textiletoday.com.bd/storage/uploads/2027/1/mceu764420611798807072384_17988070721788.jpg",
+   "published": "2027-01-01T12:35:00Z",
+   "source": "Textile Today",
+   "source_name": "Textile Today",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 2.8,
+   "lang": "en",
+   "region": "bd",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "2807289ee4f6",
+   "score": 6.66
+  },
+  {
+   "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
+   "link": "https://www.glossy.co/beauty/exclusive-sephora-reveals-its-2027-birthday-rewards-see-which-products-made-the-cut/",
+   "excerpt": "It’s a new year, and that means a new Sephora birthday lineup. On Friday, Sephora announced the 2027 lineup for its much-coveted Beauty Insider birthday gifts, available to its more than 46 million rewards members during their…",
+   "image": "",
+   "published": "2027-01-01T12:00:00Z",
+   "source": "Glossy",
+   "source_name": "Glossy",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 3.9,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "belleza"
+   ],
+   "via": "",
+   "also": [],
+   "id": "679e11aa4473",
+   "score": 6.53
+  },
+  {
+   "title": "A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s Yunnan Province",
+   "link": "https://www.vogue.com/article/yunnan-china-hotels",
+   "excerpt": "From Kunming’s lakeside retreats to Shangri-La’s 10,500-foot peaks, here’s where to stay—and what to see—across southern China’s cultural crossroads.",
+   "image": "https://assets.vogue.com/photos/6b37832ddbcc52a0f1b84cc5/master/pass/Shangri-La%20Kunming_28.jpeg",
+   "published": "2027-01-01T11:00:00Z",
+   "source": "Vogue",
+   "source_name": "Vogue",
+   "kind": "consumer",
+   "mirror": false,
+   "weight": 4.2,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "retail"
+   ],
+   "via": "",
+   "also": [],
+   "id": "b15a89aed011",
+   "score": 8.14
+  },
   {
    "title": "Sarah Harris Shares Her 7 Wardrobe Resolutions For 2027",
    "link": "https://www.vogue.co.uk/article/sarah-harris-style-rules-2027",
@@ -26,7 +173,7 @@
    "via": "",
    "also": [],
    "id": "409dfce955dc",
-   "score": 8.82
+   "score": 8.22
   },
   {
    "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
@@ -47,7 +194,7 @@
    "via": "",
    "also": [],
    "id": "e9f392979317",
-   "score": 8.45
+   "score": 7.85
   },
   {
    "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
@@ -68,7 +215,7 @@
    "via": "",
    "also": [],
    "id": "39e27bfb1322",
-   "score": 7.03
+   "score": 6.43
   },
   {
    "title": "BTKG 2027 to put textile industry modernization in focus",
@@ -89,7 +236,7 @@
    "via": "",
    "also": [],
    "id": "9945ce7bf3c6",
-   "score": 6.06
+   "score": 5.46
   },
   {
    "title": "Govt approves Tk 379 crore gas exploration project in Noakhali to boost domestic supply",
@@ -110,7 +257,7 @@
    "via": "",
    "also": [],
    "id": "cf4aff0d0fcd",
-   "score": 6.46
+   "score": 5.86
   },
   {
    "title": "Kylie Jenner and Alix Earle Bring Two Takes on Winter Shade to the Slopes in Aspen",
@@ -131,28 +278,7 @@
    "via": "",
    "also": [],
    "id": "0ad972bab743",
-   "score": 8.15
-  },
-  {
-   "title": "El look de novia de Micaela Retegui en su boda con Ezequiel Huss: diseño romántico con detalles boho chic",
-   "link": "https://www.parati.com.ar/moda/el-look-de-novia-de-micaela-retegui-en-su-boda-con-ezequiel-huss-diseno-romantico-con-detalles-boho-chic/",
-   "excerpt": "Micaela Retegui dio el sí con Ezequiel Huss el sábado 26 de diciembre, en una celebración realizada en San Fernando. Para la ocasión, la hija del entrenador Carlos \"Chapa\" Retegui eligió un vestido de novia color marfil que…",
-   "image": "https://www.parati.com.ar/wp-content/uploads/2026/12/El-Chapa-Retegui-compartio-un-mensaje-de-esperanza-sobre-el-momento-de-salud-que-atraviesa-545x415.png",
-   "published": "2026-12-31T22:00:00Z",
-   "source": "Para Ti",
-   "source_name": "Para Ti",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "ar",
-   "tags": [
-    "diseno"
-   ],
-   "via": "",
-   "also": [],
-   "id": "953ff6d6c33b",
-   "score": 5.8
+   "score": 7.65
   },
   {
    "title": "‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 Livestream: How to Watch the Ball Drop and Countdown Online for Free",
@@ -173,7 +299,28 @@
    "via": "",
    "also": [],
    "id": "ace355a6795e",
-   "score": 7.85
+   "score": 7.35
+  },
+  {
+   "title": "Some Gucci VICs Boycott Brand as Kering Backs De Meo",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEtFa2Q0Vzk3ZVE1NzVZM2xZTGFqRDJKTFpqb1Q0Z3RUUFV6YjZreWNpdE1kMjlucEFncnhjUUd1c0F2OUhhLWttYWpJY3E3eXg5WFBxbnBXQmFWcGZOMW14eG92MFM5MmlKOUVCWHIyR1RPMVlhbGxSWEtRYUEtM1pTNjdqTk92SDRTQWd5WjhKbUdmVHR1R2RwLUY2Sk9OWWtnQV93?oc=5",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-31T21:08:48Z",
+   "source": "BoF",
+   "source_name": "Business of Fashion",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "global",
+   "tags": [
+    "industria"
+   ],
+   "via": "The Business of Fashion",
+   "also": [],
+   "id": "c297c54ed231",
+   "score": 7.45
   },
   {
    "title": "Chapter Chianti Country Resort, la villa medieval italiana para quienes buscan una escapada tranquila en La Toscana",
@@ -194,7 +341,7 @@
    "via": "",
    "also": [],
    "id": "873d129c5c1f",
-   "score": 7.2
+   "score": 6.7
   },
   {
    "title": "Gen Z’s Changing the Meaning of Active Culture",
@@ -215,7 +362,7 @@
    "via": "",
    "also": [],
    "id": "2a2366a98163",
-   "score": 7.75
+   "score": 7.25
   },
   {
    "title": "The Resale Market Will Continue to Impact Consumer Spending in 2027",
@@ -236,28 +383,7 @@
    "via": "",
    "also": [],
    "id": "60a757a25abe",
-   "score": 8.55
-  },
-  {
-   "title": "Vidriera: de Ámbar de Benedictis a Sofía Solá, los looks de los famosos en la apertura de un local en Punta del Este",
-   "link": "https://www.parati.com.ar/news/vidriera-de-ambar-de-benedictis-a-sofia-sola-los-looks-de-los-famosos-en-la-apertura-de-un-local-en-punta-del-este/",
-   "excerpt": "En plena temporada esteña, Punta del Este se convierte en el epicentro de los encuentros sociales, las inauguraciones y los eventos que reúnen a las celebrities que disfrutan de sus vacaciones en la costa uruguaya. En esta…",
-   "image": "https://www.parati.com.ar/wp-content/uploads/2026/12/1.jpg.webp",
-   "published": "2026-12-31T19:08:55Z",
-   "source": "Para Ti",
-   "source_name": "Para Ti",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "ar",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "c2e17d1967e3",
-   "score": 6.55
+   "score": 8.05
   },
   {
    "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More",
@@ -278,7 +404,7 @@
    "via": "",
    "also": [],
    "id": "465a8ab94eff",
-   "score": 7.75
+   "score": 7.25
   },
   {
    "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
@@ -299,7 +425,7 @@
    "via": "",
    "also": [],
    "id": "6af098858a3a",
-   "score": 8.1
+   "score": 7.6
   },
   {
    "title": "Unifi Secures $80M Credit Facility to Refinance Debt and Advance Turnaround",
@@ -320,49 +446,7 @@
    "via": "",
    "also": [],
    "id": "16cf5a30d1da",
-   "score": 8.15
-  },
-  {
-   "title": "EXCLUSIVE: Chaumet Celebrates Chinese New Year in Joséphine’s Garden",
-   "link": "https://wwd.com/accessories-news/jewelry/chaumet-chinese-new-year-josephines-garden-1239514405/",
-   "excerpt": "Brand spokesperson Yosh Yu and French artist Jeanne Detallante joined forces in the LVMH-owned jeweler's latest animated short film ahead of Chinese New Year.",
-   "image": "",
-   "published": "2026-12-31T16:01:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "cultura"
-   ],
-   "via": "",
-   "also": [],
-   "id": "8060850903a5",
-   "score": 7.75
-  },
-  {
-   "title": "Mary J. Blige Closes Out 2026 in Textured Winter Whites and Bottega Veneta Thigh-High Boots",
-   "link": "https://wwd.com/footwear-news/shoe-trends/mary-j-blige-bottega-veneta-boots-winter-fest-2026-1239517073/",
-   "excerpt": "The singer wore the Italian label’s Canalazzo Intrecciato boots for Hot 97 Winter Fest in Brooklyn, where she shared the stage with Jadakiss and A Boogie wit da Hoodie.",
-   "image": "",
-   "published": "2026-12-31T16:00:38Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "calzado"
-   ],
-   "via": "",
-   "also": [],
-   "id": "587eb2a430ff",
-   "score": 7.95
+   "score": 7.65
   },
   {
    "title": "The 11 Best Air Jordans of 2026",
@@ -370,11 +454,11 @@
    "excerpt": "Including key historic releases and a healthy mix of collaborations.",
    "image": "",
    "published": "2026-12-31T16:00:00Z",
-   "source": "WWD",
-   "source_name": "WWD",
+   "source": "FN",
+   "source_name": "Footwear News",
    "kind": "trade",
    "mirror": false,
-   "weight": 5.0,
+   "weight": 3.8,
    "lang": "en",
    "region": "us",
    "tags": [
@@ -383,7 +467,7 @@
    "via": "",
    "also": [],
    "id": "74bf0265ab34",
-   "score": 8.15
+   "score": 6.21
   },
   {
    "title": "John Lewis Chair and former Schuh boss among fashion figures in New Year Honours",
@@ -404,7 +488,7 @@
    "via": "",
    "also": [],
    "id": "fe89c18c1dc6",
-   "score": 8.34
+   "score": 7.84
   },
   {
    "title": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
@@ -425,7 +509,28 @@
    "via": "",
    "also": [],
    "id": "02a7c1325dee",
-   "score": 7.31
+   "score": 6.81
+  },
+  {
+   "title": "Jobs in London (Greater)",
+   "link": "https://www.businessoffashion.com/careers/jobs/london-greater-/",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-31T15:12:53Z",
+   "source": "BoF",
+   "source_name": "Business of Fashion",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "global",
+   "tags": [
+    "industria"
+   ],
+   "via": "The Business of Fashion",
+   "also": [],
+   "id": "7bf608869669",
+   "score": 7.3
   },
   {
    "title": "Puma, Allbirds and More Brand Deals That Made Headlines in 2026",
@@ -446,7 +551,7 @@
    "via": "",
    "also": [],
    "id": "a3e8d1565b74",
-   "score": 7.51
+   "score": 7.01
   },
   {
    "title": "Worldwide news - Página 537",
@@ -467,7 +572,7 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "52450149f36e",
-   "score": 6.6
+   "score": 6.1
   },
   {
    "title": "Brunello Cucinelli confirms data theft after receiving ransom demand",
@@ -488,7 +593,7 @@
    "via": "",
    "also": [],
    "id": "f3cc9f38baab",
-   "score": 7.54
+   "score": 7.04
   },
   {
    "title": "The Great Retail Shakeup",
@@ -593,7 +698,7 @@
    "via": "",
    "also": [],
    "id": "1f13005ce3c1",
-   "score": 6.89
+   "score": 6.39
   },
   {
    "title": "John Lewis and Schuh bosses recognised in New Year Honours",
@@ -614,7 +719,7 @@
    "via": "",
    "also": [],
    "id": "fb6c625c5977",
-   "score": 7.49
+   "score": 6.99
   },
   {
    "title": "Poundstretcher on the verge of administration",
@@ -635,7 +740,7 @@
    "via": "",
    "also": [],
    "id": "b2b12fb21556",
-   "score": 7.49
+   "score": 6.99
   },
   {
    "title": "In Review 2026: Top 10 fashion features of the year",
@@ -656,7 +761,7 @@
    "via": "",
    "also": [],
    "id": "a0f14a62d692",
-   "score": 6.74
+   "score": 6.24
   },
   {
    "title": "UK card spending rises 0.9% in 2026 as confidence in personal finances falls",
@@ -677,7 +782,7 @@
    "via": "",
    "also": [],
    "id": "53ed7aec65be",
-   "score": 7.84
+   "score": 7.34
   },
   {
    "title": "In Review: Headline highlights from Strathberry, H&M, Balzac Paris and more...",
@@ -698,7 +803,7 @@
    "via": "",
    "also": [],
    "id": "86d6fddb1190",
-   "score": 6.74
+   "score": 6.24
   },
   {
    "title": "A Look at Burberry’s 2026 Textbook Turnaround Plan",
@@ -719,7 +824,7 @@
    "via": "",
    "also": [],
    "id": "812f3fa6e59c",
-   "score": 7.65
+   "score": 7.15
   },
   {
    "title": "How Garage became Gen Z’s favorite mall brand",
@@ -740,7 +845,7 @@
    "via": "",
    "also": [],
    "id": "624eebeb509f",
-   "score": 6.93
+   "score": 6.43
   },
   {
    "title": "The year nicotine entered the wellness chat",
@@ -761,7 +866,7 @@
    "via": "",
    "also": [],
    "id": "9a361717c421",
-   "score": 6.53
+   "score": 6.03
   },
   {
    "title": "‘Let’s Dance’: Why brands from NikeSkims to Nordstrom embraced dance in 2026",
@@ -782,7 +887,7 @@
    "via": "",
    "also": [],
    "id": "8c724cd23445",
-   "score": 6.23
+   "score": 5.73
   },
   {
    "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
@@ -803,7 +908,7 @@
    "via": "",
    "also": [],
    "id": "a2f3e3fa62cd",
-   "score": 7.48
+   "score": 6.98
   },
   {
    "title": "Continuing a legacy of technological advancement in Bangladesh’s apparel industry",
@@ -824,7 +929,7 @@
    "via": "",
    "also": [],
    "id": "f06a296c49f5",
-   "score": 6.16
+   "score": 5.66
   },
   {
    "title": "Skilled manpower and innovation are key to transforming Bangladesh’s textile industry",
@@ -845,7 +950,7 @@
    "via": "",
    "also": [],
    "id": "daf166bae1c5",
-   "score": 6.16
+   "score": 5.66
   },
   {
    "title": "Worldwide news - Página 409",
@@ -866,7 +971,28 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "184335af55c7",
-   "score": 6.1
+   "score": 5.6
+  },
+  {
+   "title": "Worldwide news - Página 994",
+   "link": "https://es.fashionnetwork.com/news-worldwide/?page=994",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-31T02:40:34Z",
+   "source": "FashionNetwork",
+   "source_name": "FashionNetwork España",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 4.0,
+   "lang": "es",
+   "region": "es",
+   "tags": [
+    "industria"
+   ],
+   "via": "FashionNetwork España",
+   "also": [],
+   "id": "567bd9cdcad4",
+   "score": 5.6
   },
   {
    "title": "Worldwide news - Página 980",
@@ -887,35 +1013,14 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "5319fe765cb4",
-   "score": 6.1
-  },
-  {
-   "title": "Worldwide news - Página 994",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=994&category=&country=&year=",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-31T01:50:10Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "67d38c6dfa8d",
-   "score": 6.1
+   "score": 5.6
   },
   {
    "title": "Worldwide news - Página 991",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=991",
+   "link": "https://es.fashionnetwork.com/news-worldwide/?page=991&category=&country=&year=",
    "excerpt": "",
    "image": "",
-   "published": "2026-12-31T00:46:07Z",
+   "published": "2026-12-31T00:23:42Z",
    "source": "FashionNetwork",
    "source_name": "FashionNetwork España",
    "kind": "trade",
@@ -928,8 +1033,8 @@
    ],
    "via": "FashionNetwork España",
    "also": [],
-   "id": "1eeaa35ec6df",
-   "score": 6.1
+   "id": "3290503f9968",
+   "score": 5.6
   },
   {
    "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
@@ -950,28 +1055,7 @@
    "via": "",
    "also": [],
    "id": "97dd6d2d798e",
-   "score": 7.72
-  },
-  {
-   "title": "Jobs in London (Greater)",
-   "link": "https://www.businessoffashion.com/careers/jobs/london-greater-/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-30T21:53:39Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "industria"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "7bf608869669",
-   "score": 7.3
+   "score": 7.22
   },
   {
    "title": "Carbitex Forms Customization Division",
@@ -992,7 +1076,7 @@
    "via": "",
    "also": [],
    "id": "92919ff1e057",
-   "score": 6.61
+   "score": 6.11
   },
   {
    "title": "Sidney Kimmel, Founder of Jones New York, Film Producer and Philanthropist, Dies at 98",
@@ -1013,7 +1097,7 @@
    "via": "",
    "also": [],
    "id": "d60f8549d3be",
-   "score": 6.65
+   "score": 6.15
   },
   {
    "title": "LVMH and Hermès Heir Nicolas Puech Settle Dispute Over Missing Billions",
@@ -1711,27 +1795,6 @@
    "score": 5.66
   },
   {
-   "title": "Worldwide news - Página 950",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=950&category=&country=&year=",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-30T01:27:30Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "876a8ec66365",
-   "score": 5.6
-  },
-  {
    "title": "How Mielle Organics Founder Monique Rodriguez Went From Nursing to Running a Million-Dollar Hair Care Business",
    "link": "https://www.elle.com/beauty/hair/a74806152/monique-rodriguez-mielle-organics-founder-interview/",
    "excerpt": "She has also expanded into longevity and philanthropy.",
@@ -1750,7 +1813,7 @@
    "via": "",
    "also": [],
    "id": "f7efdaedf071",
-   "score": 6.38
+   "score": 5.98
   },
   {
    "title": "Kering Facing Another Controversial Online Video",
@@ -1771,7 +1834,7 @@
    "via": "",
    "also": [],
    "id": "d0a0ec3f16f9",
-   "score": 6.75
+   "score": 6.35
   },
   {
    "title": "Todo lo que revelan las primeras imágenes de la temporada 5 de ‘Bridgerton’",
@@ -1792,7 +1855,7 @@
    "via": "",
    "also": [],
    "id": "758b3adc30d2",
-   "score": 5.0
+   "score": 4.6
   },
   {
    "title": "A guide to employment law in 2027",
@@ -1813,7 +1876,7 @@
    "via": "",
    "also": [],
    "id": "2aa477752708",
-   "score": 6.19
+   "score": 5.79
   },
   {
    "title": "Isabel Marant returns to creative helm as Kim Bekker steps down",
@@ -1834,7 +1897,7 @@
    "via": "",
    "also": [],
    "id": "445fd852c5cf",
-   "score": 6.74
+   "score": 6.34
   },
   {
    "title": "TEAM Group unveils third Sustainability Report, plans 1 MW of new solar",
@@ -1855,7 +1918,7 @@
    "via": "",
    "also": [],
    "id": "8bbeff0bd3bf",
-   "score": 5.26
+   "score": 4.86
   },
   {
    "title": "Jone: An Apparel Brand That Creates Handmade Designs In Collaboration With Indian Artisans",
@@ -1876,7 +1939,7 @@
    "via": "",
    "also": [],
    "id": "2042200d2b8c",
-   "score": 5.9
+   "score": 5.5
   },
   {
    "title": "Epyllion Group unveils first-ever Sustainability Footprint Report 2024",
@@ -1897,7 +1960,7 @@
    "via": "",
    "also": [],
    "id": "89283302e818",
-   "score": 5.26
+   "score": 4.86
   },
   {
    "title": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
@@ -1918,7 +1981,7 @@
    "via": "",
    "also": [],
    "id": "3fdf9b3c96ea",
-   "score": 6.2
+   "score": 5.8
   },
   {
    "title": "From Hermès to Chopova Lowena: London’s Standout 2026 Retail Openings",
@@ -1939,7 +2002,7 @@
    "via": "",
    "also": [],
    "id": "1e6a535314ba",
-   "score": 7.15
+   "score": 6.75
   },
   {
    "title": "Diseñador salvadoreño Charlie Mendoza sorprende con su moda escultórica en México",
@@ -1960,28 +2023,7 @@
    "via": "elsalvador.com",
    "also": [],
    "id": "c33e1da76886",
-   "score": 4.8
-  },
-  {
-   "title": "Kim Bekker Exits Isabel Marant",
-   "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
-   "excerpt": "Isabel Marant will return to the creative leadership of the house.",
-   "image": "https://assets.vogue.com/photos/6b33b9382f899e4b7084da5f/master/pass/Kim%20Bekker_Robin%20Galiegue.jpg",
-   "published": "2026-12-29T13:48:44Z",
-   "source": "Vogue",
-   "source_name": "Vogue",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "64a8a3844c71",
-   "score": 6.74
+   "score": 4.4
   },
   {
    "title": "Fashionista's December Shopping List: 19 Items Our Editors Love",
@@ -2002,7 +2044,7 @@
    "via": "",
    "also": [],
    "id": "9af00c2b7adc",
-   "score": 6.0
+   "score": 5.6
   },
   {
    "title": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
@@ -2023,7 +2065,7 @@
    "via": "",
    "also": [],
    "id": "19c3bee76f9c",
-   "score": 6.7
+   "score": 6.3
   },
   {
    "title": "Italian consumer group calls for Gucci investigation after CEO says brand ‘cheated’ customers",
@@ -2044,7 +2086,7 @@
    "via": "",
    "also": [],
    "id": "148d93020964",
-   "score": 6.74
+   "score": 6.34
   },
   {
    "title": "Mientras los mexicanos compran calzones rojos y amarillos para recibir Año Nuevo, en Italia algunas tradiciones recomiendan desechar la ropa interior roja después del 1 de enero",
@@ -2065,7 +2107,7 @@
    "via": "",
    "also": [],
    "id": "a81d0cded34f",
-   "score": 4.85
+   "score": 4.45
   },
   {
    "title": "In Review 2026: 10 of the best fashion collaborations of the year",
@@ -2086,7 +2128,7 @@
    "via": "",
    "also": [],
    "id": "ff9a4ef1b132",
-   "score": 6.24
+   "score": 5.84
   },
   {
    "title": "Boxing Day footfall drops 15.5% on UK high streets as rain may have deterred shoppers",
@@ -2107,7 +2149,7 @@
    "via": "",
    "also": [],
    "id": "eab28f834a56",
-   "score": 7.14
+   "score": 6.74
   },
   {
    "title": "Gucci ‘cheated’ customers on handbag prices, CEO admits",
@@ -2128,7 +2170,7 @@
    "via": "",
    "also": [],
    "id": "61d5af4243c1",
-   "score": 6.39
+   "score": 5.99
   },
   {
    "title": "Footfall tumbles in ‘subdued’ Boxing Day",
@@ -2149,7 +2191,7 @@
    "via": "",
    "also": [],
    "id": "c2c12741225d",
-   "score": 6.79
+   "score": 6.39
   },
   {
    "title": "The 6 biggest fashion and luxury controversies of 2026",
@@ -2215,27 +2257,6 @@
    "score": 5.13
   },
   {
-   "title": "India imposes up to $140/ton countervailing duty on Bangladeshi jute products for five years",
-   "link": "https://textiletoday.com.bd/india-imposes-up-to-140ton-countervailing-duty-on-bangladeshi-jute-products-for-five-years",
-   "excerpt": "India has imposed a definitive countervailing duty (CVD) of up to $140.04 per ton on specified jute products imported from Bangladesh for five years. An investigation found that subsidized imports had caused material injury to…",
-   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu62400095821798516887927_17985168878860.jpg",
-   "published": "2026-12-29T04:05:33Z",
-   "source": "Textile Today",
-   "source_name": "Textile Today",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 2.8,
-   "lang": "en",
-   "region": "bd",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "701c79a56aec",
-   "score": 5.26
-  },
-  {
    "title": "Aduanas realizó 124 embargos en el sector textil por presunta subvaluación de mercancías en 2026",
    "link": "https://www.infobae.com/mexico/2026/12/28/aduanas-realizo-124-embargos-en-el-sector-textil-por-presunta-subvaluacion-de-mercancias-en-2026/",
    "excerpt": "78 de los procedimientos involucraron mercancías con valor superior a 51 millones de pesos",
@@ -2276,216 +2297,6 @@
    "also": [],
    "id": "342aab621009",
    "score": 6.75
-  },
-  {
-   "title": "¿Cómo hacer el video viral de la pasarela de modas con IA? PASO A PASO para unirte al trend",
-   "link": "https://www.telediario.mx/tendencias/ia-fashion-show-trend-como-hacer-video-viral-pasarela-modas",
-   "excerpt": "Descubre cómo hacer el video viral de la pasarela de modas con inteligencia artificial que triunfa en TikTok. Te compartimos una guía paso a paso.",
-   "image": "https://cdn2.telediario.mx/uploads/media/2026/12/28/ai-fashion-show-trend-permite.jpg",
-   "published": "2026-12-28T20:30:00Z",
-   "source": "Fashion shows",
-   "source_name": "Fashion shows México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "Telediario",
-   "also": [],
-   "id": "d3270ee41488",
-   "score": 4.6
-  },
-  {
-   "title": "Mike George Returns to QVC Group, What’s His Mission?",
-   "link": "https://wwd.com/business-news/retail/mike-george-qvc-group-turnaround-strategy-1239510142/",
-   "excerpt": "He's leading a turnaround that is concentrating on streaming, social commerce and proprietary brands to offset losses in sales tied to linear television.",
-   "image": "",
-   "published": "2026-12-28T19:36:31Z",
-   "source": "WWD",
-   "source_name": "WWD Business",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.5,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "981f88abb5d9",
-   "score": 6.95
-  },
-  {
-   "title": "Allumeuse, the Italy-Based Agency That Created Community Across Hospitality, Fashion and Food, Eyes Growth",
-   "link": "https://wwd.com/business-news/business-features/allumeuse-luxury-pr-fashion-hospitality-growth-1239513074/",
-   "excerpt": "Alessandra Montana, who founded the public relations firm in 2016, talks to WWD about the importance of bringing industries together.",
-   "image": "",
-   "published": "2026-12-28T18:59:42Z",
-   "source": "WWD",
-   "source_name": "WWD Business",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.5,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "149bb52e37e2",
-   "score": 6.95
-  },
-  {
-   "title": "Cómo hacer tu video de ‘AI Fashion Show Trend’, la tendencia que famosos como Aaron Mercury y Kim Shantal aplican",
-   "link": "https://www.infobae.com/video/entretenimiento-mexico/como-hacer-tu-video-de-ai-fashion-show-trend-la-tendencia-que-famosos-como-aaron-mercury-y-kim-shantal-aplican/LzKXqWut/",
-   "excerpt": "El efecto anima el rostro, acerca la cámara y coloca al usuario entre invitados de un desfile",
-   "image": "https://cdn.jwplayer.com/v2/media/LzKXqWut/poster.jpg?width=1280",
-   "published": "2026-12-28T18:32:49Z",
-   "source": "Fashion shows",
-   "source_name": "Fashion shows México",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 3.0,
-   "lang": "es",
-   "region": "mx",
-   "tags": [
-    "industria"
-   ],
-   "via": "Infobae",
-   "also": [],
-   "id": "6c19d105394d",
-   "score": 4.7
-  },
-  {
-   "title": "Why 50-Plus Influencers Are Fashion and Beauty’s Hottest Ticket",
-   "link": "https://www.businessoffashion.com/news/marketing-pr/why-50-plus-influencers-are-fashion-and-beautys-hottest-ticket/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-28T17:50:58Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "belleza"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "cbfe733c50f8",
-   "score": 6.25
-  },
-  {
-   "title": "Rieter SERVOpack: Sistema Modular para un Embalaje Eficiente",
-   "link": "https://textilespanamericanos.com/textiles-panamericanos/2026/12/rieter-servopack-sistema-modular-para-un-embalaje-eficiente/",
-   "excerpt": "El sistema de embalaje inteligente y económico SERVOpack reduce la carga de trabajo al mínimo y disminuye los costos de operación. E l concepto de hilandería totalmente automatizada de Rieter ofrece la máxima eficiencia con…",
-   "image": "https://tpa.textileworld.com/wp-content/uploads/2026/12/Rieter-ServoPack-1.jpg",
-   "published": "2026-12-28T15:58:17Z",
-   "source": "Textiles Panam.",
-   "source_name": "Textiles Panamericanos",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.6,
-   "lang": "es",
-   "region": "latam",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "dd017ccc87af",
-   "score": 5.42
-  },
-  {
-   "title": "Gucci Responds to Codacons Antitrust Complaint",
-   "link": "https://wwd.com/business-news/business-features/gucci-responds-antitrust-complaint-bellettini-video-1239513140/",
-   "excerpt": "The Italian brand said that \"taken in isolation,\" comments made by president and CEO Francesca Bellettini on the price and leather costs of the GG Marmont bag \"do not reflect the substance or spirit of the discussion.\"",
-   "image": "",
-   "published": "2026-12-28T15:27:29Z",
-   "source": "WWD",
-   "source_name": "WWD Business",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.5,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "67ad96b672a1",
-   "score": 6.35
-  },
-  {
-   "title": "Which Fashion Jobs Pay the Most? (Best of 2026)",
-   "link": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
-   "excerpt": "As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in July. Curious what your ideal fashion job pays? Or perhaps…",
-   "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5OTI0/fashion-job-salaries-pay-2026.jpg?profile=rss",
-   "published": "2026-12-28T15:00:00Z",
-   "source": "Fashionista",
-   "source_name": "Fashionista",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "de5b516ba06f",
-   "score": 5.9
-  },
-  {
-   "title": "Worldwide news - Página 917",
-   "link": "https://es.fashionnetwork.com/news-worldwide/?page=917",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-28T13:35:03Z",
-   "source": "FashionNetwork",
-   "source_name": "FashionNetwork España",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 4.0,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "industria"
-   ],
-   "via": "FashionNetwork España",
-   "also": [],
-   "id": "88b3d23c328e",
-   "score": 5.2
-  },
-  {
-   "title": "La inversión en belleza que merece la pena hacer esta Navidad para olvidarse de la depilación durante más tiempo",
-   "link": "https://www.harpersbazaar.com/es/belleza/piel-belleza/a74695336/braun-luz-pulsada-intensa/",
-   "excerpt": "Si hay algo que nos gustaría recibir esta Navidad es más tiempo para nosotras mismas. Por eso, los dispositivos de luz pulsada (IPL) de Braun se han ganado un puesto protagonista en nuestra lista de deseos navideños. Te contamos…",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/83e3a4ad-9398-46f2-8b76-c858dcef7b04.jpg",
-   "published": "2026-12-28T09:40:30Z",
-   "source": "Bazaar ES",
-   "source_name": "Harper's Bazaar ES",
-   "kind": "consumer",
-   "mirror": false,
-   "weight": 3.3,
-   "lang": "es",
-   "region": "es",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "8cf5ecccd20f",
-   "score": 5.86
   }
  ]
 }
