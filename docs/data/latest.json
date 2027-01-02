@@ -1,12 +1,97 @@
 {
- "generated": "2027-01-02T00:26:20.680555Z",
+ "generated": "2027-01-02T07:23:13.147589Z",
  "days": 4,
- "count": 106,
- "sources_ok": 57,
+ "count": 92,
+ "sources_ok": 56,
  "sources_failed": [
+  "Drapers",
   "Hypebeast"
  ],
  "items": [
+  {
+   "title": "Metallic Shoes at the Golden Globes, From Christian Louboutin to Aldo",
+   "link": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-golden-globes-trend-louboutin-aldo-1239504012/",
+   "excerpt": "Amanda Seyfried, Taylor Swift, Lupita Nyong'o and many more stars have embraced the shining shoe trend through the years.",
+   "image": "",
+   "published": "2027-01-02T06:00:00Z",
+   "source": "WWD",
+   "source_name": "WWD",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "us",
+   "tags": [
+    "calzado"
+   ],
+   "via": "",
+   "also": [],
+   "id": "1b9dffceda06",
+   "score": 8.55
+  },
+  {
+   "title": "India targets $60 billion textile exports by FY28, plans to add 10,000 exporters",
+   "link": "https://textiletoday.com.bd/india-targets-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters",
+   "excerpt": "India is targeting $60 billion in textile and apparel exports by FY28, up from an expected $45 billion in FY27. The government plans to add around 10,000 exporters and expand export activities across districts to achieve the…",
+   "image": "https://textiletoday.com.bd/storage/uploads/2027/1/mceu81991068811798865697434_17988656982314.jpg",
+   "published": "2027-01-02T04:58:00Z",
+   "source": "Textile Today",
+   "source_name": "Textile Today",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 2.8,
+   "lang": "en",
+   "region": "bd",
+   "tags": [
+    "negocio"
+   ],
+   "via": "",
+   "also": [],
+   "id": "e9d889598004",
+   "score": 7.26
+  },
+  {
+   "title": "Can we produce sustainable yarn without sacrificing quality?",
+   "link": "https://textiletoday.com.bd/can-we-produce-sustainable-yarn-without-sacrificing-quality",
+   "excerpt": "The textile industry is rapidly becoming more circular, and recycled fibers are a key component of this transformation. Manufacturers are trying to rely less on virgin inputs and are focusing on recycled cotton and polyester as…",
+   "image": "https://textiletoday.com.bd/storage/uploads/2027/1/mceu74423861431798862530375_17988625303320.jpg",
+   "published": "2027-01-02T03:56:00Z",
+   "source": "Textile Today",
+   "source_name": "Textile Today",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 2.8,
+   "lang": "en",
+   "region": "bd",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "c7cac5a800db",
+   "score": 6.86
+  },
+  {
+   "title": "EU digital passport rules expose traceability gaps in Bangladesh’s garment supply chain",
+   "link": "https://textiletoday.com.bd/eu-digital-passport-rules-expose-traceability-gaps-in-bangladeshs-garment-supply-chain",
+   "excerpt": "Key insights The EU is expected to enforce mandatory textile Digital Product Passport (DPP) rules around 2029, not 2027. The EU alone accounted for $19.71 billion (50%) of Bangladesh's garment exports in FY25, with another $4.35…",
+   "image": "https://textiletoday.com.bd/storage/uploads/2027/1/mceu62683515411798861291833_17988612937095.png",
+   "published": "2027-01-02T03:42:00Z",
+   "source": "Textile Today",
+   "source_name": "Textile Today",
+   "kind": "trade",
+   "mirror": false,
+   "weight": 2.8,
+   "lang": "en",
+   "region": "bd",
+   "tags": [
+    "sostenibilidad"
+   ],
+   "via": "",
+   "also": [],
+   "id": "59215117f7c1",
+   "score": 6.86
+  },
   {
    "title": "From Hilary Duff & Rita Ora to Chaka Khan – The Best of New Year’s Eve Footwear",
    "link": "https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683/",
@@ -26,7 +111,7 @@
    "via": "",
    "also": [],
    "id": "7fbaa2cfe115",
-   "score": 8.55
+   "score": 7.95
   },
   {
    "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
@@ -110,7 +195,7 @@
    "via": "",
    "also": [],
    "id": "b6b9561cba83",
-   "score": 8.75
+   "score": 8.25
   },
   {
    "title": "CTG Port sets new record, handling over 3.5mn TEUs in 2026",
@@ -131,7 +216,7 @@
    "via": "",
    "also": [],
    "id": "2807289ee4f6",
-   "score": 6.66
+   "score": 6.16
   },
   {
    "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
@@ -152,7 +237,7 @@
    "via": "",
    "also": [],
    "id": "679e11aa4473",
-   "score": 6.53
+   "score": 6.03
   },
   {
    "title": "A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s Yunnan Province",
@@ -173,7 +258,7 @@
    "via": "",
    "also": [],
    "id": "b15a89aed011",
-   "score": 8.14
+   "score": 7.64
   },
   {
    "title": "Sarah Harris Shares Her 7 Wardrobe Resolutions For 2027",
@@ -279,6 +364,27 @@
    "also": [],
    "id": "cf4aff0d0fcd",
    "score": 5.36
+  },
+  {
+   "title": "Jobs in London (Greater)",
+   "link": "https://www.businessoffashion.com/careers/jobs/london-greater-/",
+   "excerpt": "",
+   "image": "",
+   "published": "2026-12-31T23:45:48Z",
+   "source": "BoF",
+   "source_name": "Business of Fashion",
+   "kind": "trade",
+   "mirror": true,
+   "weight": 5.0,
+   "lang": "en",
+   "region": "global",
+   "tags": [
+    "industria"
+   ],
+   "via": "The Business of Fashion",
+   "also": [],
+   "id": "7bf608869669",
+   "score": 7.3
   },
   {
    "title": "Kylie Jenner and Alix Earle Bring Two Takes on Winter Shade to the Slopes in Aspen",
@@ -404,28 +510,7 @@
    "via": "",
    "also": [],
    "id": "60a757a25abe",
-   "score": 8.05
-  },
-  {
-   "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More",
-   "link": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
-   "excerpt": "See how the actress and model's style has evolved over the last few years.",
-   "image": "",
-   "published": "2026-12-31T18:24:54Z",
-   "source": "WWD",
-   "source_name": "WWD",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "cultura"
-   ],
-   "via": "",
-   "also": [],
-   "id": "465a8ab94eff",
-   "score": 7.25
+   "score": 7.55
   },
   {
    "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
@@ -446,7 +531,7 @@
    "via": "",
    "also": [],
    "id": "6af098858a3a",
-   "score": 7.6
+   "score": 7.1
   },
   {
    "title": "The 11 Best Air Jordans of 2026",
@@ -467,7 +552,7 @@
    "via": "",
    "also": [],
    "id": "74bf0265ab34",
-   "score": 6.21
+   "score": 5.71
   },
   {
    "title": "John Lewis Chair and former Schuh boss among fashion figures in New Year Honours",
@@ -488,7 +573,7 @@
    "via": "",
    "also": [],
    "id": "fe89c18c1dc6",
-   "score": 7.84
+   "score": 7.34
   },
   {
    "title": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
@@ -509,28 +594,7 @@
    "via": "",
    "also": [],
    "id": "02a7c1325dee",
-   "score": 6.81
-  },
-  {
-   "title": "Jobs in London (Greater)",
-   "link": "https://www.businessoffashion.com/careers/jobs/london-greater-/",
-   "excerpt": "",
-   "image": "",
-   "published": "2026-12-31T15:12:53Z",
-   "source": "BoF",
-   "source_name": "Business of Fashion",
-   "kind": "trade",
-   "mirror": true,
-   "weight": 5.0,
-   "lang": "en",
-   "region": "global",
-   "tags": [
-    "industria"
-   ],
-   "via": "The Business of Fashion",
-   "also": [],
-   "id": "7bf608869669",
-   "score": 7.3
+   "score": 6.31
   },
   {
    "title": "Puma, Allbirds and More Brand Deals That Made Headlines in 2026",
@@ -551,7 +615,7 @@
    "via": "",
    "also": [],
    "id": "a3e8d1565b74",
-   "score": 7.01
+   "score": 6.51
   },
   {
    "title": "Worldwide news - Página 537",
@@ -572,7 +636,7 @@
    "via": "FashionNetwork España",
    "also": [],
    "id": "52450149f36e",
-   "score": 6.1
+   "score": 5.6
   },
   {
    "title": "Brunello Cucinelli confirms data theft after receiving ransom demand",
@@ -593,7 +657,7 @@
    "via": "",
    "also": [],
    "id": "f3cc9f38baab",
-   "score": 7.04
+   "score": 6.54
   },
   {
    "title": "The Great Retail Shakeup",
@@ -614,7 +678,7 @@
    "via": "The Business of Fashion",
    "also": [],
    "id": "8d81ea7c27fd",
-   "score": 7.9
+   "score": 7.4
   },
   {
    "title": "Multifabs and EMS Apparels launch Sustainability Reports 2024 with deep cuts in energy and emissions",
@@ -678,69 +742,6 @@
    "also": [],
    "id": "5838d4c57917",
    "score": 4.46
-  },
-  {
-   "title": "Kering chief apologises for Gucci client and staff remarks",
-   "link": "https://www.drapersonline.com/news/kering-chief-apologises-for-gucci-client-and-staff-remarks",
-   "excerpt": "Kering CEO Luca de Meo said he “went too far” after leaked Gucci town hall footage showed him calling its top clients “crazies” whom the business milked “like cows until exhaustion”. The post Kering chief apologises for Gucci…",
-   "image": "",
-   "published": "2026-12-31T08:38:47Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "1f13005ce3c1",
-   "score": 6.39
-  },
-  {
-   "title": "John Lewis and Schuh bosses recognised in New Year Honours",
-   "link": "https://www.drapersonline.com/news/john-lewis-and-schuh-bosses-recognised-in-new-year-honours",
-   "excerpt": "John Lewis Partnership chair Jason Tarry has been made a CBE in the King's New Year 2027 Honours List, while long-serving Schuh boss Colin Temple and leather goods maker Robert Ettinger received OBEs. The post John Lewis and…",
-   "image": "",
-   "published": "2026-12-31T08:20:28Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "fb6c625c5977",
-   "score": 6.99
-  },
-  {
-   "title": "Poundstretcher on the verge of administration",
-   "link": "https://www.drapersonline.com/news/poundstretcher-on-the-verge-of-administration",
-   "excerpt": "Poundstretcher has filed a notice of intention to appoint administrators, casting doubt over the future of around 3,000 employees. The post Poundstretcher on the verge of administration appeared first on Drapers .",
-   "image": "",
-   "published": "2026-12-31T08:06:54Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "b2b12fb21556",
-   "score": 6.99
   },
   {
    "title": "In Review 2026: Top 10 fashion features of the year",
@@ -1249,48 +1250,6 @@
    "score": 5.91
   },
   {
-   "title": "Nike’s Classic Air Max Got a Limited-edition Patchwork Leather Update — but It’s Only Available From Select Stores",
-   "link": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-qs-patchwork-release-date-iu4569-900-1239516117/",
-   "excerpt": "Here's where to find the new Air Max 90 QS release.",
-   "image": "",
-   "published": "2026-12-30T16:38:21Z",
-   "source": "FN",
-   "source_name": "Footwear News",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.8,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "1e79fb338b13",
-   "score": 6.31
-  },
-  {
-   "title": "How are suppliers approaching 2027?",
-   "link": "https://www.drapersonline.com/news/how-are-suppliers-approaching-2027",
-   "excerpt": "As the new year fast approaches, suppliers share their plans and predictions for 2027. The post How are suppliers approaching 2027? appeared first on Drapers .",
-   "image": "",
-   "published": "2026-12-30T16:00:53Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "388f17370342",
-   "score": 6.59
-  },
-  {
    "title": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
    "link": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
    "excerpt": "As 2026 draws to a close, we’re revisiting the best stories Fashionista published this year (at least in our editors’ opinions). The below was originally published in August. When One Direction launched their debut fragrance Our…",
@@ -1585,69 +1544,6 @@
    "score": 6.24
   },
   {
-   "title": "Irish retailer Dunnes Stores hit by cyber-attack",
-   "link": "https://www.drapersonline.com/news/irish-retailer-dunnes-stores-hit-by-cyber-attack",
-   "excerpt": "Irish retail chain Dunnes Stores has reportedly been hit by a cyber-attack, warning that personal details such as credit card information may have been accessed. The post Irish retailer Dunnes Stores hit by cyber-attack appeared…",
-   "image": "",
-   "published": "2026-12-30T08:21:38Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "cd1d3b50abf4",
-   "score": 6.79
-  },
-  {
-   "title": "Isabel Marant resumes creative direction of her label",
-   "link": "https://www.drapersonline.com/news/isabel-marant-resumes-creative-direction-of-her-label",
-   "excerpt": "Isabel Marant has reportedly revealed that Kim Bekker is stepping down from her position as artistic director and will be replaced by the founder of the French womenswear label. The post Isabel Marant resumes creative direction…",
-   "image": "",
-   "published": "2026-12-30T08:20:05Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "pasarela"
-   ],
-   "via": "",
-   "also": [],
-   "id": "85d635ac4847",
-   "score": 6.09
-  },
-  {
-   "title": "Drapers daily news 30/12/2026",
-   "link": "https://www.drapersonline.com/news/drapers-daily-news-15-09-2026",
-   "excerpt": "Here are today's key fashion retail news stories… - Isabel Marant resumes creative direction of her label drapersonline.com/272z - Irish retailer Dunnes Stores hit by cyber-attack drapersonline.com/6y4j - The Wonderful Websites…",
-   "image": "",
-   "published": "2026-12-30T08:00:25Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "f46ca210f338",
-   "score": 6.64
-  },
-  {
    "title": "Batliboi targets global textile markets with energy-efficient air engineering and automation",
    "link": "https://textiletoday.com.bd/batliboi-targets-global-textile-markets-with-energy-efficient-air-engineering-and-automation",
    "excerpt": "As rising energy costs and growing demand for automation reshape the global textile industry, machinery manufacturers are increasingly focusing on energy-efficient technologies and cost-effective engineering solutions. Batliboi…",
@@ -1687,7 +1583,7 @@
    "via": "",
    "also": [],
    "id": "35610e9e5f94",
-   "score": 5.66
+   "score": 5.26
   },
   {
    "title": "Government issues gazette raising garment workers’ minimum wage to Tk 17,000",
@@ -1708,7 +1604,7 @@
    "via": "",
    "also": [],
    "id": "df47355b16d1",
-   "score": 5.26
+   "score": 4.86
   },
   {
    "title": "Glossy+ Research: How content formats shape creator campaign performance",
@@ -1729,7 +1625,7 @@
    "via": "",
    "also": [],
    "id": "7c51c315be98",
-   "score": 5.73
+   "score": 5.33
   },
   {
    "title": "Why fashion and beauty executives jumped to other categories in 2026",
@@ -1750,28 +1646,7 @@
    "via": "",
    "also": [],
    "id": "e3c1c653a537",
-   "score": 5.53
-  },
-  {
-   "title": "Bangladesh’s apparel industry shows signs of recovery amid challenges in 2026",
-   "link": "https://textiletoday.com.bd/bangladeshs-apparel-industry-shows-signs-of-recovery-amid-challenges-in-2026",
-   "excerpt": "Bangladesh’s ready-made garment (RMG) industry demonstrated resilience in 2026, recording 2% export growth during the first 11 months despite rising production costs, energy shortages, tariff uncertainty and subdued global…",
-   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu73049290611798605981627_17986059824423.jpg",
-   "published": "2026-12-30T04:49:07Z",
-   "source": "Textile Today",
-   "source_name": "Textile Today",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 2.8,
-   "lang": "en",
-   "region": "bd",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "be267fe9c414",
-   "score": 5.66
+   "score": 5.13
   },
   {
    "title": "How Mielle Organics Founder Monique Rodriguez Went From Nursing to Running a Million-Dollar Hair Care Business",
@@ -1837,27 +1712,6 @@
    "score": 4.6
   },
   {
-   "title": "A guide to employment law in 2027",
-   "link": "https://www.drapersonline.com/insight/comment/a-guide-to-employment-law-in-2027",
-   "excerpt": "Employment law partner David Williams of Fox Williams sums up the year’s biggest legal changes for fashion retailers and brands, and highlights what is coming down the track in 2027. The post A guide to employment law in 2027…",
-   "image": "",
-   "published": "2026-12-29T16:00:44Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "2aa477752708",
-   "score": 5.79
-  },
-  {
    "title": "Isabel Marant returns to creative helm as Kim Bekker steps down",
    "link": "https://www.theindustry.fashion/isabel-marant-returns-creative-helm/",
    "excerpt": "Paris fashion house Isabel Marant has announced that Kim Bekker is stepping down as Artistic Director, with founder Isabel Marant returning to oversee the design and creative direction of its collections. By October 2025, Marant…",
@@ -1879,27 +1733,6 @@
    "score": 6.34
   },
   {
-   "title": "TEAM Group unveils third Sustainability Report, plans 1 MW of new solar",
-   "link": "https://textiletoday.com.bd/team-group-unveils-third-sustainability-report-plans-1-mw-of-new-solar",
-   "excerpt": "TEAM Group has unveiled its third Sustainability Report, “Carrying the Legacy Forward”, and announced plans to install 1 megawatt (MW) of solar panels at 4A Yarn Dyeing Ltd. from next year. The report was launched on 28 December…",
-   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu4454985131798558562365_17985585625671.jpg",
-   "published": "2026-12-29T15:38:00Z",
-   "source": "Textile Today",
-   "source_name": "Textile Today",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 2.8,
-   "lang": "en",
-   "region": "bd",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "8bbeff0bd3bf",
-   "score": 4.86
-  },
-  {
    "title": "Jone: An Apparel Brand That Creates Handmade Designs In Collaboration With Indian Artisans",
    "link": "https://fashionista.com/2026/12/jone-apparel-brand",
    "excerpt": "HQ: London, UK Founder: Shannon Jones Social: Instagram Category: Apparel and Accessories E-comm: jone.store Price Range: $105-$375 Hero Product: Atara Skirt ($350) PR Representation: Orréa PR How to get in touch…",
@@ -1919,27 +1752,6 @@
    "also": [],
    "id": "2042200d2b8c",
    "score": 5.5
-  },
-  {
-   "title": "Epyllion Group unveils first-ever Sustainability Footprint Report 2024",
-   "link": "https://textiletoday.com.bd/epyllion-group-unveils-first-ever-sustainability-footprint-report-2024",
-   "excerpt": "Epyllion Group has officially unveiled its first-ever Sustainability Footprint Report 2024, marking a significant milestone in its journey towards responsible manufacturing, transparency and long-term sustainability. Figure…",
-   "image": "https://textiletoday.com.bd/storage/uploads/2026/12/mceu39996466211798557701204_17985577015094.jpg",
-   "published": "2026-12-29T15:14:00Z",
-   "source": "Textile Today",
-   "source_name": "Textile Today",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 2.8,
-   "lang": "en",
-   "region": "bd",
-   "tags": [
-    "sostenibilidad"
-   ],
-   "via": "",
-   "also": [],
-   "id": "89283302e818",
-   "score": 4.86
   },
   {
    "title": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
@@ -2129,111 +1941,6 @@
    "also": [],
    "id": "eab28f834a56",
    "score": 6.74
-  },
-  {
-   "title": "Gucci ‘cheated’ customers on handbag prices, CEO admits",
-   "link": "https://www.drapersonline.com/news/gucci-cheated-customers-on-handbag-prices-ceo-admits",
-   "excerpt": "Gucci CEO Francesca Bellettini has reportedly admitted the Italian luxury fashion house \"cheated\" its customers by increasing prices of handbags, despite the price of leather falling. The post Gucci ‘cheated’ customers on handbag…",
-   "image": "",
-   "published": "2026-12-29T08:38:58Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "personas"
-   ],
-   "via": "",
-   "also": [],
-   "id": "61d5af4243c1",
-   "score": 5.99
-  },
-  {
-   "title": "Footfall tumbles in ‘subdued’ Boxing Day",
-   "link": "https://www.drapersonline.com/news/footfall-tumbles-in-subdued-boxing-day",
-   "excerpt": "Footfall on the historically busy Boxing Day Sales shopping day fell 11% across all UK retail destinations year on year by 5pm, new data from MRI Software has revealed. The post Footfall tumbles in ‘subdued’ Boxing Day appeared…",
-   "image": "",
-   "published": "2026-12-29T08:14:02Z",
-   "source": "Drapers",
-   "source_name": "Drapers",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 4.2,
-   "lang": "en",
-   "region": "uk",
-   "tags": [
-    "retail"
-   ],
-   "via": "",
-   "also": [],
-   "id": "c2c12741225d",
-   "score": 6.39
-  },
-  {
-   "title": "The 6 biggest fashion and luxury controversies of 2026",
-   "link": "https://www.glossy.co/fashion/biggest-fashion-luxury-controversies-2026/",
-   "excerpt": "From Shein’s acquisition of Everlane to a $300 million fashion technology fraud, fashion businesses faced a lot of scrutiny over their operations, ownership and marketing practices in 2026. A fashion brand built on transparency…",
-   "image": "",
-   "published": "2026-12-29T05:00:00Z",
-   "source": "Glossy",
-   "source_name": "Glossy",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.9,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "negocio"
-   ],
-   "via": "",
-   "also": [],
-   "id": "5b97ad73bc0f",
-   "score": 6.23
-  },
-  {
-   "title": "How Uniqlo grew its North American business by 35% in 2026",
-   "link": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026/",
-   "excerpt": "This story was originally part of the 2026 Glossy 50 feature. Click here to see all of this year’s honorees. Uniqlo, the Japanese purveyor of affordable, high-quality apparel, has become a household name for many in the U.S.…",
-   "image": "",
-   "published": "2026-12-29T05:00:00Z",
-   "source": "Glossy",
-   "source_name": "Glossy",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.9,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "industria"
-   ],
-   "via": "",
-   "also": [],
-   "id": "7c24fdf31cd7",
-   "score": 5.43
-  },
-  {
-   "title": "How mini beauty became big business",
-   "link": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/",
-   "excerpt": "At Beautyspace’s “Little Luxuries” store in New York City’s bustling Union Square, you can find many of the same luxury beauty products stocked at other beauty retailers, like the Oribe Gold Lust Masque, Kat Burki Vitamin C Face…",
-   "image": "",
-   "published": "2026-12-29T05:00:00Z",
-   "source": "Glossy",
-   "source_name": "Glossy",
-   "kind": "trade",
-   "mirror": false,
-   "weight": 3.9,
-   "lang": "en",
-   "region": "us",
-   "tags": [
-    "belleza"
-   ],
-   "via": "",
-   "also": [],
-   "id": "e07975254182",
-   "score": 5.13
   }
  ]
 }
